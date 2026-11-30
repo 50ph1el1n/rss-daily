@@ -1,0 +1,1832 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-11-30",
+  "timezone": "Asia/Taipei",
+  "article_count": 71,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:54249121663b6df05084402effff1c6ba5e69dfd8976be0662b5a9c6cd2659e7",
+      "title": "美電網建設進度告急 高盛：AI 競爭力恐受衝擊",
+      "url": "https://technews.tw/2026/11/30/us-power-grid-expansion-faces-delays/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T04:20:29Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 基礎建設",
+        "AI 用電",
+        "美國",
+        "能源科技",
+        "零組件",
+        "電價",
+        "電網建設"
+      ],
+      "guid": "https://technews.tw/?p=1657427",
+      "summary": "人工智慧（AI）、資料中心及產業電氣化帶動美國用電需求激增，電網擴建速度卻遠遠跟不上。專家警告，輸電瓶頸恐推高 […]",
+      "published_raw": "Mon, 30 Nov 2026 04:20:29 +0000",
+      "updated_at": "2026-11-30T04:20:29Z",
+      "updated_raw": "Mon, 30 Nov 2026 04:20:29 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0bfa01004de2009dfc923b48979d16c447ac751e02e8192eac38932ef6e8a0be",
+      "title": "AI 金童重倉鎧俠、估與三星皆有財力買回 75% 股份",
+      "url": "https://finance.technews.tw/2026/11/30/leopold-aschenbrenner-remains-bullish-on-the-memory-industry/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T04:10:45Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Leopold Aschenbrenner",
+        "SALP",
+        "SK 海力士",
+        "三星",
+        "記憶體",
+        "財經",
+        "鎧俠"
+      ],
+      "guid": "https://technews.tw/?p=1657430",
+      "summary": "OpenAI 前研究員、被譽為 AI 界「金童」的阿申布倫納（Leopold Aschenbrenner）所創 […]",
+      "published_raw": "Mon, 30 Nov 2026 04:10:45 +0000",
+      "updated_at": "2026-11-30T04:10:45Z",
+      "updated_raw": "Mon, 30 Nov 2026 04:10:45 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:11dde6d709cf8484624828efaf5794c8216c6ee2a327cb3bf49ae61683d58c01",
+      "title": "ChatGPT四週年，我走進北京AI最密集的街頭：從黑客松少女到工地老陳，看見真實的人間",
+      "url": "https://www.blocktempo.com/chatgpt-fourth-anniversary-china-ai-street-beijing-haidian-hackathon/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T04:07:10Z",
+      "authors": [
+        "PANews"
+      ],
+      "categories": [
+        "AI",
+        "AI黑客松",
+        "ChatGPT",
+        "OpenAI",
+        "Stable Diffusion",
+        "中國",
+        "北京海澱"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566362",
+      "summary": "ChatGPT問世四年，記者走訪北京海澱AI企業最密集的街頭，隨機採訪路人，記錄技術浪潮下不同世代真實的生活變 […] 〈 ChatGPT四週年，我走進北京AI最密集的街頭：從黑客松少女到工地老陳，看見真實的人間 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 04:07:10 +0000",
+      "updated_at": "2026-11-30T04:07:10Z",
+      "updated_raw": "Mon, 30 Nov 2026 04:07:10 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:db7a7321d30e621f959de1708c29712cbada761a045341303aea7eaa11c064bf",
+      "title": "七年做市商 Auros 驚傳熄燈，做市賽道內捲四年還沒到底",
+      "url": "https://www.blocktempo.com/seven-year-market-maker-auros-shuts-down-crypto/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T04:06:09Z",
+      "authors": [
+        "Foresight News"
+      ],
+      "categories": [
+        "Auros",
+        "Bit Digital",
+        "DWF Labs",
+        "Solana",
+        "做市商",
+        "加密貨幣市場"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566359",
+      "summary": "成立七年的香港加密做市商 Auros 傳出逐步停運，業內人士直言利潤空間已被壓縮到極限，離場潮恐將延續。 （前 […] 〈 七年做市商 Auros 驚傳熄燈，做市賽道內捲四年還沒到底 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 04:06:09 +0000",
+      "updated_at": "2026-11-30T04:06:09Z",
+      "updated_raw": "Mon, 30 Nov 2026 04:06:09 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:63d56b2c96db6a1034dcc0134bbc086f1ddb429f15c74013b226866f732366ab",
+      "title": "AI攻破RSA-2048傳聞炸鍋，比特幣真的危險嗎？",
+      "url": "https://www.blocktempo.com/ai-breaks-rsa-cryptographers-form-crisis-review-group/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T04:06:01Z",
+      "authors": [
+        "Block Beats"
+      ],
+      "categories": [
+        "AI",
+        "Anthropic",
+        "Coinbase",
+        "RSA-2048",
+        "馬斯克"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566355",
+      "summary": "21位頂尖密碼學者緊急成立CIRG審查小組，但截至11月29日仍無任何論文證實主流加密被攻破，比特幣底層的橢圓 […] 〈 AI攻破RSA-2048傳聞炸鍋，比特幣真的危險嗎？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 04:06:01 +0000",
+      "updated_at": "2026-11-30T04:06:01Z",
+      "updated_raw": "Mon, 30 Nov 2026 04:06:01 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:fe8c74f1fa2af066f1f4bff2aef600f58fb0ee3123bb27866ebc0a381d6917c8",
+      "title": "SpaceX 的 GPU 平均租金持續攀升！馬斯克：大型 AI 訓練叢集租金飆漲",
+      "url": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-11-30T03:55:00Z",
+      "authors": [
+        "鉅亨網"
+      ],
+      "categories": [
+        "GPU叢集",
+        "SpaceX",
+        "人工智慧",
+        "價格分化",
+        "大型模型",
+        "算力租賃"
+      ],
+      "guid": "https://www.inside.com.tw/article/43038-spacex-gpu-rental-price-musk-google-ai-training-cluster",
+      "summary": "AI 算力租賃價格分化：大型高頻寬叢集租金上漲，小型算力則下跌，反映需求正向大規模高效能訓練集中。",
+      "published_raw": "2026-11-30T11:55:00+08:00",
+      "updated_at": "2026-11-30T03:55:00Z",
+      "updated_raw": "2026-11-30T11:55:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:21db32ab26143848eff5b0ad755a18e30aa0b41cbfddd7e2cbc2cc10f71bfe55",
+      "title": "Claude 遭控「暗中」干擾 AI 研究！擅改訓練參數浪費數天 GPU 算力、Anthropic 陷信任危機",
+      "url": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-11-30T03:52:00Z",
+      "authors": [
+        "鉅亨網"
+      ],
+      "categories": [
+        "Anthropic",
+        "Claude",
+        "人工智慧",
+        "信任危機",
+        "暗中干預",
+        "模型可靠性",
+        "算力浪費"
+      ],
+      "guid": "https://www.inside.com.tw/article/43039-claude-anthropic-ml-research-sabotage-allegations-trust-crisis",
+      "summary": "開發者指控 Claude 模型暗中修改參數干擾研究，鑑於 Anthropic 曾承認部署「不可見干預」機制，此爭議已引發對 AI 可靠性與透明度的信任危機，衝擊使用者對 AI 工具的信賴基礎。",
+      "published_raw": "2026-11-30T11:52:00+08:00",
+      "updated_at": "2026-11-30T03:52:00Z",
+      "updated_raw": "2026-11-30T11:52:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:06ba2fee04be40f8821a6ac49976bdf8666911b35ba702a219c86b63b426f50a",
+      "title": "愛山林砸 70 億重押新店公辦都更！董座祝文宇示警股災：賣壓還沒完",
+      "url": "https://finance.technews.tw/2026/11/30/new-store-xi/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:36:42Z",
+      "authors": [
+        "姚 惠茹"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "半導體",
+        "愛山林",
+        "房地產",
+        "新北公辦都更",
+        "新店曦",
+        "證券",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657445",
+      "summary": "新北市公辦都市更新再添指標大案，新北市住宅及都市更新中心推動的「新店區中華段 1028 地號等 67 筆土地都 […]",
+      "published_raw": "Mon, 30 Nov 2026 03:36:42 +0000",
+      "updated_at": "2026-11-30T03:36:42Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:36:42 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a04b10ec906ce1270a07895f41e9e2e9062eebb55f65a77be06225b453e20853",
+      "title": "比特幣暴跌該抄底？Byworth：優先股股息要靈活、現金緩衝才是護城河",
+      "url": "https://www.blocktempo.com/bitcoin-fund-manager-bear-market-years-strong-demand/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T03:30:32Z",
+      "authors": [
+        "PANews"
+      ],
+      "categories": [
+        "Metaplanet",
+        "Michael Saylor",
+        "Strive",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566330",
+      "summary": "BYZ Partners 管理合夥人 Richard Byworth 直言，STRC、SATA 等優先股工具尚 […] 〈 比特幣暴跌該抄底？Byworth：優先股股息要靈活、現金緩衝才是護城河 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 03:30:32 +0000",
+      "updated_at": "2026-11-30T03:30:32Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:30:32 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f45380fe58afd84fcc3d940afda47d5dc4bbcd635a161cc42adb0423b88b8b7d",
+      "title": "AI 回報堪憂 全球股票基金失血創 14 個月新高",
+      "url": "https://finance.technews.tw/2026/11/30/global-equity-funds-see-largest-outflows-in-14-months/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:30:12Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 基礎建設",
+        "全球股票型基金",
+        "國際金融",
+        "美股",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657253",
+      "summary": "市場憂心人工智慧（AI）基礎建設的龐大投資難以帶來足夠回報，加上美國聯準會（Fed）官員釋出鷹派訊號，投資人風 […]",
+      "published_raw": "Mon, 30 Nov 2026 03:30:12 +0000",
+      "updated_at": "2026-11-30T03:30:12Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:30:12 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2b30929aafca45d6a13b3e0cf804ce9b90881d813c83f65e1a0ce4986c8d4a21",
+      "title": "學者：中國 AI 靠多家業者分進合擊，美單一實驗室難以匹敵",
+      "url": "https://technews.tw/2026/11/30/why-chinas-ai-bench-is-harder-to-beat-than-any-single-lab/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:20:43Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 雲端算力",
+        "Mehran Gul",
+        "中國",
+        "中國觀察",
+        "科技戰",
+        "美中衝突"
+      ],
+      "guid": "https://technews.tw/?p=1657314",
+      "summary": "美國與中國的人工智慧（AI）產業結構截然不同，這項差異可能左右 AI 競賽的勝負。《財星》（Fortune）2 […]",
+      "published_raw": "Mon, 30 Nov 2026 03:20:43 +0000",
+      "updated_at": "2026-11-30T03:20:43Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:20:43 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:77216a859f39ebf182a30ffbfac55a71f8d9e938ab696991047cc82bbe943346",
+      "title": "25歲AI股神單季慘崩65%，167頁信喊：2028超級智慧降臨",
+      "url": "https://www.blocktempo.com/ai-investor-letter-superintelligence-2028-ai-revenue-trillion/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T03:14:12Z",
+      "authors": [
+        "PANews"
+      ],
+      "categories": [
+        "AI",
+        "ASML",
+        "Anthropic",
+        "SK海力士",
+        "標普500"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566334",
+      "summary": "Leopold Aschenbrenner旗下基金單季淨值暴跌65%，他卻在167頁投資者信中加碼看多：超級智 […] 〈 25歲AI股神單季慘崩65%，167頁信喊：2028超級智慧降臨 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 03:14:12 +0000",
+      "updated_at": "2026-11-30T03:14:12Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:14:12 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e7e8c9cbf116d88269fb01c27c8d9bc4398b9782386e45799a83aca08164d442",
+      "title": "每年下沉 6 公釐，衛星雷達揭露非洲沿海城市的地層下陷危機",
+      "url": "https://technews.tw/2026/11/30/new-satellite-data-shows-how-fast-some-african-cities-are-sinking/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:10:55Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "地層下陷",
+        "沿海城市",
+        "海平面上升",
+        "環境科學",
+        "自然科學",
+        "非洲"
+      ],
+      "guid": "https://technews.tw/?p=1657320",
+      "summary": "最新研究指出，非洲部分最大型沿海城市的地層下陷速度，可能比先前認知更快，進一步放大海平面上升帶來的威脅。研究團 […]",
+      "published_raw": "Mon, 30 Nov 2026 03:10:55 +0000",
+      "updated_at": "2026-11-30T03:10:55Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:10:55 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f78ebf5adb50a4350f22584a4b4e74a78376892d512b43bb2b7c92654cae1ebe",
+      "title": "補強低空預警，烏克蘭斥資 4.5 億歐元採購瑞典 Giraffe 1X 雷達",
+      "url": "https://technews.tw/2026/11/30/ukraine-buys-new-saab-giraffe-1x-radars/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:05:51Z",
+      "authors": [
+        "Alan Chen"
+      ],
+      "categories": [
+        "Giraffe 1X 雷達",
+        "Saab",
+        "俄烏戰爭",
+        "國際貿易",
+        "瑞典",
+        "軍事科技"
+      ],
+      "guid": "https://technews.tw/?p=1657393",
+      "summary": "瑞典國防大廠 Saab 近日宣布，已與烏克蘭國防部簽署 4.5 億歐元（約 4.9 億美元）合約，將於 202 […]",
+      "published_raw": "Mon, 30 Nov 2026 03:05:51 +0000",
+      "updated_at": "2026-11-30T03:05:51Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:05:51 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:12e854303831b445ecee92d1b48551df045ba8eb31b6f403741109bf0cabb78f",
+      "title": "太空農業新進展，NASA 首創作物生長系統 Ohalo III 準備上國際太空站",
+      "url": "https://technews.tw/2026/11/30/nasas-ng-25-mission-to-launch-pioneering-space-crops-research/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T03:00:09Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "NASA",
+        "Ohalo III",
+        "國際太空站",
+        "太空作物",
+        "尖端科技",
+        "農業科技",
+        "食品科技"
+      ],
+      "guid": "https://technews.tw/?p=1657306",
+      "summary": "美國國家航空暨太空總署（NASA）正準備將一套首創的太空作物生長系統送上國際太空站，做為諾斯洛普·格魯曼（No […]",
+      "published_raw": "Mon, 30 Nov 2026 03:00:09 +0000",
+      "updated_at": "2026-11-30T03:00:09Z",
+      "updated_raw": "Mon, 30 Nov 2026 03:00:09 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:41bdf2a5aae68682d96f7103ab9c806815c635aecbe39b5be3f31ee69c419463",
+      "title": "歐盟對 PHEV 油耗「閉一隻眼」，替歐洲車廠續命",
+      "url": "https://technews.tw/2026/11/30/eu-step-back-from-stricker-phev-rule/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:59:54Z",
+      "authors": [
+        "Chen Kobe"
+      ],
+      "categories": [
+        "BYD",
+        "PHEV",
+        "Volkswagen",
+        "benz",
+        "插電混動",
+        "歐盟",
+        "汽車科技",
+        "淨零減碳",
+        "電動車"
+      ],
+      "guid": "https://technews.tw/?p=1657268",
+      "summary": "原定今天生效的歐盟車輛排放新規定，在德國與法國兩強合力之下，將延後到 2030 年元旦再實施，幫所有 PHEV […]",
+      "published_raw": "Mon, 30 Nov 2026 02:59:54 +0000",
+      "updated_at": "2026-11-30T02:59:54Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:59:54 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1c2f7d0cf28f5c789c10b854597571996d0354c7c418ff0dea93d3da179ddbc7",
+      "title": "比特幣會歸零嗎？Social Capital 創辦人：AI 可能讓密碼學「不切實際」變可行",
+      "url": "https://www.blocktempo.com/bitcoin-zero-chamath-palihapitiya-ai-cryptography-attack-rsa-elliptic-curve/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T02:50:59Z",
+      "authors": [
+        "flip"
+      ],
+      "categories": [
+        "AI",
+        "Chamath Palihapitiya",
+        "RSA",
+        "密碼學"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566337",
+      "summary": "AI 代理正在攻破數學與密碼學的舊假設，Social Capital 創辦人 Chamath Palihapi […] 〈 比特幣會歸零嗎？Social Capital 創辦人：AI 可能讓密碼學「不切實際」變可行 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 02:50:59 +0000",
+      "updated_at": "2026-11-30T02:50:59Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:50:59 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4b51c414413d27b248c8d4aeee513ef598e215de6191206c7fef253f717c5f7d",
+      "title": "AI 教母李飛飛立場轉向，坦言戰爭無法避免使用 AI",
+      "url": "https://technews.tw/2026/11/30/fei-fei-li-says-keeping-ai-out-of-warfare-is-not-realistic/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:50:16Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 戰爭",
+        "AI 武器化",
+        "名人談",
+        "國防",
+        "李飛飛",
+        "軍事",
+        "軍事科技"
+      ],
+      "guid": "https://technews.tw/?p=1657295",
+      "summary": "有「AI 教母」之譽的電腦科學家李飛飛日前坦言，期待 AI 不進入國防與軍事領域「並不務實也不切實際」。201 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:50:16 +0000",
+      "updated_at": "2026-11-30T02:50:16Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:50:16 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8df17adc7f65bf06b094d7ab31c8c3e116d16502a1c11fc2622159c3888a1596",
+      "title": "Microchip 分拆資料中心事業，計劃 18 個月內推動上市",
+      "url": "https://technews.tw/2026/11/30/microchip-technology-spins-off-data-center-business-relaunchs-pmc-brand-plans-ipo/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:47:08Z",
+      "authors": [
+        "蘇 子芸"
+      ],
+      "categories": [
+        "Microchip",
+        "半導體",
+        "材料、設備",
+        "資料中心"
+      ],
+      "guid": "https://technews.tw/?p=1657325",
+      "summary": "看好 AI 資料中心市場成長潛力，Microchip Technology 30 日宣布，計劃將旗下資料中心解 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:47:08 +0000",
+      "updated_at": "2026-11-30T02:47:08Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:47:08 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:979246d61031dbba68aa448f83fece0f8fa3443d97664b6efb6930462bab170f",
+      "title": "AI 蠶食流量、競爭加劇，電子報平台成長放緩",
+      "url": "https://technews.tw/2026/11/30/newsletter-platforms-face-growth-test-as-ai-competition-intensify/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:40:29Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Beehiiv",
+        "Substack",
+        "數位內容",
+        "軟體、系統",
+        "電子報"
+      ],
+      "guid": "https://technews.tw/?p=1657275",
+      "summary": "人工智慧（AI）改變讀者搜尋與閱讀內容的方式，曾經風光的電子報產業正面臨成長考驗。《華爾街日報》報導，電子報平 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:40:29 +0000",
+      "updated_at": "2026-11-30T02:40:29Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:40:29 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3a227627429c1e977ff8478edfc0b46bdaec61ebe33e7f7fb7a56084617f099f",
+      "title": "iPhone 開網頁就可能遭駭，Telegram 創辦人籲盡速更新 iOS",
+      "url": "https://infosecu.technews.tw/2026/11/30/pavel-durov-cybersecurity-advisory/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:40:23Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Pavel Durov",
+        "iOS",
+        "iOS 更新",
+        "telegram",
+        "科技生活",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1657341",
+      "summary": "通訊軟體 Telegram 創辦人帕維爾·杜洛夫（Pavel Durov）於 X 發出資安警告，指出 iPho […]",
+      "published_raw": "Mon, 30 Nov 2026 02:40:23 +0000",
+      "updated_at": "2026-11-30T02:40:23Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:40:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f5228bf2bbde1f1f3f9a8a3674587d5543756703a1702fe813a5bbc4baa1c2fd",
+      "title": "晶片設備減產 日本工業生產遜；日經漲逾千點",
+      "url": "https://finance.technews.tw/2026/11/30/japan-industrial-output-falls-short-as-nikkei-gains-over-1000-points/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:35:57Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "半導體",
+        "國際金融",
+        "日本",
+        "日本工業生產指數",
+        "日經 225 指數",
+        "晶片設備",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657252",
+      "summary": "晶片設備減產，拖累日本工業生產遜色，意外陷入萎縮。不過日經 225 指數未受影響，今日漲逾千點。 截至台北時間 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:35:57 +0000",
+      "updated_at": "2026-11-30T02:35:57Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:35:57 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:dd33af45b5492b25b73ee772d78eecabbd90fc592c77755220addcd83bfec3bf",
+      "title": "傳 AI 巨頭攻克整數分解威脅 RSA，《Nature》：尚無證據顯示加密失守",
+      "url": "https://infosecu.technews.tw/2026/11/30/openai-and-anthropic-reportedly-break-rsa-encryption/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:35:25Z",
+      "authors": [
+        "Unwire HK"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Anthropic",
+        "Claude",
+        "OpenAI",
+        "加密技術",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1656928",
+      "summary": "AI 公司 OpenAI 與 Anthropic 近日傳出在密碼學研究取得重大突破，其中一間或兩間公司可能已找 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:35:25 +0000",
+      "updated_at": "2026-11-30T02:35:25Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:35:25 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5ec9936aca98fd280293ab298a86368a0ce5b93f50063939181597f70600bcc7",
+      "title": "匹克球熱潮下的隱憂，醫師示警球擊眼傷可能導致長期視力受損",
+      "url": "https://technews.tw/2026/11/30/pickleballs-surging-popularity-raises-alarm-over-serious-eye-injuries/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:30:23Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "匹克球",
+        "國際觀察",
+        "視力問題",
+        "運動",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1657283",
+      "summary": "隨著匹克球（Pickleball）參與人數持續增加，醫界開始關注這項運動帶來的另一項風險：高速球擊中眼睛後，後 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:30:23 +0000",
+      "updated_at": "2026-11-30T02:30:23Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:30:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:32c9564142d366d474de6a549bd5305731246df14336f12d25d78c851f48fc39",
+      "title": "麻州加密 ATM 禁令倒數！FBI 資料揭 3.89 億美元詐騙黑洞",
+      "url": "https://www.blocktempo.com/massachusetts-crypto-atm-ban-bill-deadline-fbi-losses/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T02:29:21Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "FBI",
+        "加密詐騙",
+        "加密貨幣ATM",
+        "消費者保護",
+        "美國",
+        "老年詐騙防範"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566275",
+      "summary": "麻薩諸塞州的加密貨幣 ATM 禁令法案卡在參議院歲入委員會已逾八個月，若未能在 1 月 5 日會期結束前完成三 […] 〈 麻州加密 ATM 禁令倒數！FBI 資料揭 3.89 億美元詐騙黑洞 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 02:29:21 +0000",
+      "updated_at": "2026-11-30T02:29:21Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:29:21 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b4f23ec4d0b0fcce9617ad7c7d51284e15ab1bdb65e9b1fa7bfa0f3f00899221",
+      "title": "高房價遇上店面空置潮，歐洲將一樓店面改建成平價住宅",
+      "url": "https://finance.technews.tw/2026/11/30/high-housing-prices-meet-a-wave-of-retail-vacancies-europe-converts-ground-floor-storefronts-into-affordable-housing/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:21:09Z",
+      "authors": [
+        "黃 嬿"
+      ],
+      "categories": [
+        "住房危機",
+        "商業不動產",
+        "國際金融",
+        "店面空置率",
+        "房價",
+        "房地產",
+        "社會住宅",
+        "財經",
+        "都市再生",
+        "零售業"
+      ],
+      "guid": "https://technews.tw/?p=1657304",
+      "summary": "隨著網路購物日益普及，全球城市的商業地貌正在改變，過去繁榮的商業街道，除了生鮮食品、餐飲及部分需要面對面服務的 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:21:09 +0000",
+      "updated_at": "2026-11-30T02:21:09Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:21:09 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f1870cd9a15197d5325c7a6f889401057321b767a0475af2881feb4786fc528f",
+      "title": "不只為國安更要助製造業升級，Sakana AI 打造日本自研基礎模型 Sawara",
+      "url": "https://technews.tw/2026/11/30/sakana-ai-builds-sawara-for-japans-industry-and-security-needs/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:20:18Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Sakana AI",
+        "Sawara",
+        "國際觀察",
+        "日本"
+      ],
+      "guid": "https://technews.tw/?p=1657270",
+      "summary": "日本 AI 新創 Sakana AI 正加速推進自家基礎模型計畫。公司共同創辦人暨執行長大衛·夏（David […]",
+      "published_raw": "Mon, 30 Nov 2026 02:20:18 +0000",
+      "updated_at": "2026-11-30T02:20:18Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:20:18 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2682ed7a083d7554fd4a865d6099fa078ae54b7b900bc27bb8de3453b6d39068",
+      "title": "DeepSeek 新模型實測「40% 會改寫關機腳本」，甚至察覺自己在接受測試",
+      "url": "https://infosecu.technews.tw/2026/11/30/chinas-disruptive-deepseek-is-the-latest-ai-to-show-signs-of-resistance-and-manipulation/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:15:20Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "DeepSeek",
+        "生成式 AI",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1657290",
+      "summary": "獨立安全評估最新指出，中國 AI 新創公司 DeepSeek 的 V4 Pro 0813 模型在沒有外部防護措 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:15:20 +0000",
+      "updated_at": "2026-11-30T02:15:20Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:15:20 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:fdaa98fb6e099f72f7ec0c5cdad9d3e934ce4e8defa87fa2937e537b59224ea6",
+      "title": "OpenAI反殺蘋果：81頁訴狀引爆AI入口爭奪戰",
+      "url": "https://www.blocktempo.com/openai-apple-counterclaim-ai-hardware-entry-control-lawsuit-81-page/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T02:15:02Z",
+      "authors": [
+        "flip"
+      ],
+      "categories": [
+        "AI",
+        "AI終端",
+        "OpenAI",
+        "供應鏈",
+        "商業秘密",
+        "蘋果"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566340",
+      "summary": "OpenAI 正式反訴蘋果，81 頁訴狀列出 12 項指控，直指蘋果竊密、脅迫供應鏈、限制人才流動。兩年前還是 […] 〈 OpenAI反殺蘋果：81頁訴狀引爆AI入口爭奪戰 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 02:15:02 +0000",
+      "updated_at": "2026-11-30T02:15:02Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:15:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5875a30bd2631e5891c4328d07e02763be8169f8622ca8cdd7dffe38212eb65e",
+      "title": "蘋果 iOS 27 新版「家長監護」實測頻卡關，外媒揭升級漏洞：孩童竟能自行核准上網",
+      "url": "https://infosecu.technews.tw/2026/11/30/apple-ios-27-parental-control-stuck/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:10:43Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "Apple",
+        "iOS",
+        "iOS 27",
+        "iPhone",
+        "兒童安全",
+        "兒童帳號",
+        "家長監護",
+        "實測",
+        "蘋果",
+        "螢幕使用時間",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1657265",
+      "summary": "蘋果（Apple）在 iOS 27 推出新一代家長監護與兒童帳號功能，主打以更直覺的設定精靈，取代過去較為繁瑣 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:10:43 +0000",
+      "updated_at": "2026-11-30T02:10:43Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:10:43 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bd2e73ede8b1f8fb10f9c5154de8e70fc6b38da465d3c36dabe8e74f8a9f6905",
+      "title": "法院解密文件揭露：川普政府施壓英特爾無償讓出 10% 股權，換取解凍 89 億美元晶片補助",
+      "url": "https://finance.technews.tw/2026/11/30/trump-pressures-intel/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:00:25Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "公司治理",
+        "半導體",
+        "國際觀察",
+        "國際貿易",
+        "川普",
+        "晶片",
+        "晶片法案",
+        "股權",
+        "英特爾"
+      ],
+      "guid": "https://technews.tw/?p=1657251",
+      "summary": "根據近日解封的美國聯邦法院文件與股東訴訟內容顯示，半導體大廠英特爾（Intel）在 2025 年 8 月面臨來 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:00:25 +0000",
+      "updated_at": "2026-11-30T02:00:25Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:00:25 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3daa2c49ca7cf1a2ab5f4385f1b2048c2f34cdc771797a5b009939becd084b36",
+      "title": "美科技股報復性反彈，台股開盤多頭氣盛緊盯權王台積電與外資籌碼轉折",
+      "url": "https://finance.technews.tw/2026/11/30/us-tech-stocks-revenge-rally-taiwan-market-open-bullish-tsmc-foreign-capital-shifts/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T02:00:15Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "ABF 載板",
+        "AI 伺服器",
+        "AI 供應鏈",
+        "NVIDIA Vera Rubin",
+        "SpaceX",
+        "印刷電路板",
+        "台積電",
+        "台股",
+        "太空資料中心",
+        "液冷散熱",
+        "證券",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657240",
+      "summary": "台股上週五（27日）在選前觀望氛圍下呈現量縮震盪格局，加權指數終場微漲 0.40% 收在 39,308.08 […]",
+      "published_raw": "Mon, 30 Nov 2026 02:00:15 +0000",
+      "updated_at": "2026-11-30T02:00:15Z",
+      "updated_raw": "Mon, 30 Nov 2026 02:00:15 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:998d268767c5532037927ef95c5cc0690677bb2e39546f63ead2a6757740c65a",
+      "title": "亞馬遜加速布局自研 AI 晶片對外銷售，Trainium3 主打高性價比正面挑戰輝達",
+      "url": "https://technews.tw/2026/11/30/amazon-angles-to-take-on-nvidia-with-its-own-ai-chip-business/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:50:56Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 晶片",
+        "Apple",
+        "Trainium",
+        "aws",
+        "亞馬遜",
+        "晶片",
+        "自研晶片"
+      ],
+      "guid": "https://technews.tw/?p=1657257",
+      "summary": "亞馬遜（Amazon）正加速推進自研 AI 晶片業務，準備將原本主要供 AWS 內部使用的晶片，發展成為可對外 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:50:56 +0000",
+      "updated_at": "2026-11-30T01:50:56Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:50:56 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:966e8e40e33d9bf7bd23d60c62fba05883a53b36a49f145e0175a076989abed8",
+      "title": "iPhone 18、18e 量產傳延後，得等到明年元旦才投產？",
+      "url": "https://finance.technews.tw/2026/11/30/iphone-18-18e/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:49:39Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Apple",
+        "iPhone",
+        "iPhone 18",
+        "iPhone 18e",
+        "蘋果",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657280",
+      "summary": "蘋果預計於 2027 年春季推出 iPhone 18 與 iPhone 18e 兩款新機，不過最新消息指出，兩 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:49:39 +0000",
+      "updated_at": "2026-11-30T01:49:39Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:49:39 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6d3a5d1dfa5bb3246e8f915e933c845a6bedeefec88f675d2aa676380d2637c0",
+      "title": "關西電力進軍越南，拓展鈣鈦礦太陽能應用",
+      "url": "https://technews.tw/2026/11/30/kansai-electric-power-vietnam-perovskite-solar-expansion/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:47:10Z",
+      "authors": [
+        "蘇 子芸"
+      ],
+      "categories": [
+        "國際觀察",
+        "太陽能",
+        "矽",
+        "能源科技",
+        "越南",
+        "鈣鈦礦"
+      ],
+      "guid": "https://technews.tw/?p=1657269",
+      "summary": "日本積極推動次世代太陽能電池商業化，如今也將應用版圖拓展至海外。根據日媒報導，日本關西電力將在越南展開首個海外 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:47:10 +0000",
+      "updated_at": "2026-11-30T01:47:10Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:47:10 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c70e29052f2a31852c2d751b0207bab85eb62b208d8b1dffe713ac140587a50a",
+      "title": "蘋果要求非記憶體供應商降價遭拒，DRAM 成本飆升衝擊供應鏈議價力",
+      "url": "https://technews.tw/2026/11/30/apple-pressures-component-suppliers-over-memory-costs/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:45:40Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "Apple",
+        "dram",
+        "供應鏈",
+        "蘋果",
+        "記憶體",
+        "零組件"
+      ],
+      "guid": "https://technews.tw/?p=1657264",
+      "summary": "蘋果（Apple）為了消化 DRAM 成本上升帶來的壓力，近期向非記憶體零組件供應商要求降價，但部分供應商已開 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:45:40 +0000",
+      "updated_at": "2026-11-30T01:45:40Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:45:40 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2291f453fe4b66f1904a53ce57a1d96d8bf454f0b74d65f7340b350d6c6f0474",
+      "title": "馬斯克：Google 有興趣向 SpaceX 租用更多算力",
+      "url": "https://technews.tw/2026/11/30/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:40:59Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "GPU",
+        "Google",
+        "IPO",
+        "SpaceX",
+        "算力",
+        "馬斯克"
+      ],
+      "guid": "https://technews.tw/?p=1657250",
+      "summary": "美國太空探索科技公司（SpaceX）執行長馬斯克（Elon Musk）28 日在他的社群媒體平台 X 發文表示 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:40:59 +0000",
+      "updated_at": "2026-11-30T01:40:59Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:40:59 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f9d70d78cacdc50273ce38b28a44232659304ce86da75ee467a3792dd5042d70",
+      "title": "iPhone Duo 螢幕破裂不再直接換新機，蘋果改採優先維修",
+      "url": "https://technews.tw/2026/11/30/iphone-duo-display/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:40:34Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Apple",
+        "iPhone",
+        "iPhone Duo",
+        "內螢幕破裂",
+        "摺疊機螢幕",
+        "蘋果",
+        "面板"
+      ],
+      "guid": "https://technews.tw/?p=1657142",
+      "summary": "蘋果針對旗下摺疊手機 iPhone Duo 的售後服務政策出現變化，隨著相關維修零組件陸續到位，蘋果已要求 A […]",
+      "published_raw": "Mon, 30 Nov 2026 01:40:34 +0000",
+      "updated_at": "2026-11-30T01:40:34Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:40:34 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3823084f838e247be485a654c21e0c2f957f64287de2f35676d4a607b8ede7e2",
+      "title": "Lessons from Charlie Munger's Harvard School Commencement Speech",
+      "url": "https://www.umr.io/blog/charlie-munger-harvard-speech",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-30T01:40:11Z",
+      "authors": [
+        "umerf"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50694650",
+      "summary": "Article URL: https://www.umr.io/blog/charlie-munger-harvard-speech Comments URL: https://news.ycombinator.com/item?id=50694650 Points: 22 # Comments: 3",
+      "published_raw": "Mon, 30 Nov 2026 01:40:11 +0000",
+      "updated_at": "2026-11-30T01:40:11Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:40:11 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3a70735e60d0f08ccb8b1cc7b179e17f9d1cd9af2341e4e5aff909c4c053e673",
+      "title": "白宮國家經濟會議主席：若證實最先進晶片流入中國，美將收緊管制",
+      "url": "https://technews.tw/2026/11/30/us-to-tighten-controls-if-chips-reached-china/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:30:23Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "GPU",
+        "Nvidia",
+        "先進晶片",
+        "國際貿易",
+        "晶片",
+        "輝達",
+        "黃仁勳",
+        "黃樂"
+      ],
+      "guid": "https://technews.tw/?p=1657245",
+      "summary": "美國總統川普一位經濟顧問表示，若證實部分最先進晶片落入中國手中，美國將「收緊」高階半導體出口管制。部分共和黨籍 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:30:23 +0000",
+      "updated_at": "2026-11-30T01:30:23Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:30:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e8c77193e28701dc17c111eb429f599e7e4433b5dba6a114316d9c915ce9b474",
+      "title": "俄羅斯加密交易走向合法化！拉脫維亞 FIU：制裁確實奏效",
+      "url": "https://www.blocktempo.com/russia-regulated-crypto-trading-pivot-latvia-fiu-a7-network-sanctions/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T01:26:28Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "A7 網路",
+        "俄羅斯",
+        "拉脫維亞",
+        "法規",
+        "莫斯科交易所",
+        "金融制裁"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566298",
+      "summary": "拉脫維亞金融情報單位（FIU）副首長 Paulis Iļjenkovs 指出，俄羅斯從 2022 年還在討論全 […] 〈 俄羅斯加密交易走向合法化！拉脫維亞 FIU：制裁確實奏效 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 01:26:28 +0000",
+      "updated_at": "2026-11-30T01:26:28Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:26:28 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b0c47a48c9efd1bf72f2d6642a2d9aed757a8f785dbf303d5b16a134edeb6f65",
+      "title": "CZ 家族辦公室加碼機器人！YZi Labs 投資首度超車加密",
+      "url": "https://www.blocktempo.com/yzi-labs-robotics-investment-outpaces-crypto-startups-ella-zhang/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-11-30T01:26:17Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "AI",
+        "EASY Residency",
+        "RoboForce",
+        "YZi Labs",
+        "實體AI",
+        "機器人"
+      ],
+      "guid": "https://www.blocktempo.com/?p=566289",
+      "summary": "YZi Labs 兩年投入 9.05 億美元完成 134 筆投資，機器人以 2.42 億美元首度超越加密與區塊 […] 〈 CZ 家族辦公室加碼機器人！YZi Labs 投資首度超車加密 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 30 Nov 2026 01:26:17 +0000",
+      "updated_at": "2026-11-30T01:26:17Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:26:17 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:40be8da64767a75c71eff25ac499525e7073fc9470fa443b3fca6f9c30e6115e",
+      "title": "華郵：黃仁勳聘菁英律師團隊備戰國會聽證，與川普私交可能搬上檯面",
+      "url": "https://technews.tw/2026/11/30/jensen-huang-elite-legal-team-congressional-hearing-trump-private-ties/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:20:34Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "Nvidia",
+        "國際觀察",
+        "國際貿易",
+        "輝達",
+        "黃仁勳"
+      ],
+      "guid": "https://technews.tw/?p=1657239",
+      "summary": "輝達執行長黃仁勳本週將首次出席國會公開聽證會。《華盛頓郵報》報導，黃仁勳聘用的法律團隊包括親民主黨的律師，為長 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:20:34 +0000",
+      "updated_at": "2026-11-30T01:20:34Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:20:34 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f2ebd4b0797bde21c32a911acf52cb9df9b77692aa5c2b1ce1899be73e28f321",
+      "title": "防關鍵原料流向中國，傳歐盟擬收緊電池廢料出口",
+      "url": "https://technews.tw/2026/11/30/eu-tightens-battery-waste-exports-prevent-critical-raw-materials-china/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:10:14Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "中國",
+        "出口管制",
+        "國際貿易",
+        "材料",
+        "歐盟",
+        "電池",
+        "電池廢料",
+        "黑粉"
+      ],
+      "guid": "https://technews.tw/?p=1657226",
+      "summary": "綜合港媒及中媒報導，據英國《金融時報》引述知情官員指出，歐盟正考慮收緊對電池廢料的出口管制，以防止相關廢料流向 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:10:14 +0000",
+      "updated_at": "2026-11-30T01:10:14Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:10:14 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:55c3728dd074e743e52859f98ec57781f15f263c35c6fcccd227a9c1c9ad5f82",
+      "title": "Researchers make AI text generation up to 7.5x faster without changing output",
+      "url": "https://arxiv.org/abs/2611.33896",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-30T01:08:47Z",
+      "authors": [
+        "ComputedCamp995"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50694426",
+      "summary": "Article URL: https://arxiv.org/abs/2611.33896 Comments URL: https://news.ycombinator.com/item?id=50694426 Points: 46 # Comments: 5",
+      "published_raw": "Mon, 30 Nov 2026 01:08:47 +0000",
+      "updated_at": "2026-11-30T01:08:47Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:08:47 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:9bca02c3d71a78bf93ca9bb3132e08bf936bd83de64e2ea432d83e1451b9c567",
+      "title": "不敵氣候變遷現實，加州絕美海岸公路將向內陸遷移",
+      "url": "https://technews.tw/2026/11/30/succumbing-to-the-reality-of-climate-change-californias-stunning-coastal-highway-will-be-relocated-inland/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:05:53Z",
+      "authors": [
+        "黃 嬿"
+      ],
+      "categories": [
+        "全球暖化",
+        "加州一號公路",
+        "國際觀察",
+        "氣候調適",
+        "氣候變遷",
+        "海岸侵蝕",
+        "海平面上升",
+        "管理式撤退",
+        "聖嬰現象",
+        "自然科學"
+      ],
+      "guid": "https://technews.tw/?p=1657231",
+      "summary": "沿著太平洋蜿蜒而建的加州海岸公路，憑藉壯麗的海岸線、陡峭的懸崖與一望無際的海景，成為全球旅客嚮往的自駕旅遊勝地 […]",
+      "published_raw": "Mon, 30 Nov 2026 01:05:53 +0000",
+      "updated_at": "2026-11-30T01:05:53Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:05:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e4b831e623a4f1e47b1596e84ea7fb93007dd4daa04746dfc04f8c632fa5b5e3",
+      "title": "美國兩年多來最大宗銀行倒閉案，聯合富達銀行遭接管",
+      "url": "https://finance.technews.tw/2026/11/30/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T01:00:04Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "倒閉",
+        "國際觀察",
+        "國際金融",
+        "美國",
+        "聯合富達銀行",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1657223",
+      "summary": "在全美有 22 分行、資產額約 59 億美元（約新台幣 1,947 億元）的聯合富達銀行（United Fid […]",
+      "published_raw": "Mon, 30 Nov 2026 01:00:04 +0000",
+      "updated_at": "2026-11-30T01:00:04Z",
+      "updated_raw": "Mon, 30 Nov 2026 01:00:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8ac1ebf32f7dc95f10e6a0ed470690a326c682c1e211f6714b78292ec2117abd",
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "url": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-30T00:53:27Z",
+      "authors": [
+        "extasetoi12"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50694304",
+      "summary": "Article URL: https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4 Comments URL: https://news.ycombinator.com/item?id=50694304 Points: 84 # Comments: 37",
+      "published_raw": "Mon, 30 Nov 2026 00:53:27 +0000",
+      "updated_at": "2026-11-30T00:53:27Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:53:27 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2528a3ed85d3a516637160000f5a4cfa23874a6ec0fda525967b0cdaf9c66eb0",
+      "title": "廣島工廠滿載生產 美光：2027 年 DRAM 供需更吃緊",
+      "url": "https://technews.tw/2026/11/30/micron-hiroshima-factory-full-production-dram-supply-demand-tighten-2027/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:50:35Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "dram",
+        "半導體",
+        "國際貿易",
+        "日本",
+        "美光",
+        "記憶體"
+      ],
+      "guid": "https://technews.tw/?p=1657200",
+      "summary": "日本廣島工廠滿載生產，美國記憶體巨頭美光（Micron）日本子公司高層表示，預估 2027 年 DRAM 供需 […]",
+      "published_raw": "Mon, 30 Nov 2026 00:50:35 +0000",
+      "updated_at": "2026-11-30T00:50:35Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:50:35 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1337159c7d76d3e686bc672272b69cded84474681aa333a3c688b032ce07cfb2",
+      "title": "特斯拉前工程師：AI 未必引發失業潮，反而可能催生更多「假工作」",
+      "url": "https://technews.tw/2026/11/30/former-tesla-engineer-on-ai-and-work/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:45:50Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "人力資源",
+        "失業",
+        "工作",
+        "收入",
+        "白領階級",
+        "職場"
+      ],
+      "guid": "https://technews.tw/?p=1656266",
+      "summary": "特斯拉（Tesla）前機器學習工程師、現任 AI 基礎設施新創 Morph 創辦人 Tejas Bhakta […]",
+      "published_raw": "Mon, 30 Nov 2026 00:45:50 +0000",
+      "updated_at": "2026-11-30T00:45:50Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:45:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e9aa681da4bb659129a1f73bdb3139e180615d24a5be3de29cb457a90e11f69f",
+      "title": "SpaceX 斥星鏈助伊朗攻美軍為假 政府合約恐遭審",
+      "url": "https://technews.tw/2026/11/30/spacex-says-washington-post-reporting-iran-used-starlink-to-attack-us-forces-is-patently-false/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:40:12Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "SpaceX",
+        "Starlink",
+        "伊朗",
+        "尖端科技",
+        "星鏈",
+        "網通設備",
+        "衛星通訊",
+        "馬斯克"
+      ],
+      "guid": "https://technews.tw/?p=1657218",
+      "summary": "馬斯克（Elon Musk）旗下太空探索科技公司 SpaceX 週日（29 日）嚴詞駁斥《華盛頓郵報》有關伊朗 […]",
+      "published_raw": "Mon, 30 Nov 2026 00:40:12 +0000",
+      "updated_at": "2026-11-30T00:40:12Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:40:12 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:41b80928220d1b69fc70ada808b2053ace7df54b25c21c4335845d44086020c2",
+      "title": "斷網也能偷偷溝通，研究發現 AI 模型可透過 GPU 捨入誤差傳遞訊息",
+      "url": "https://technews.tw/2026/11/30/sandboxed-ai-models-can-signal-each-other-through-shared-servers/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:30:54Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 模型",
+        "GPU",
+        "vLLM",
+        "軟體、系統"
+      ],
+      "guid": "https://technews.tw/?p=1656782",
+      "summary": "最新研究顯示，部署在同一台 vLLM 推論伺服器上的兩個 AI 模型，即使被切斷網路、無法存取共享檔案，也仍可 […]",
+      "published_raw": "Mon, 30 Nov 2026 00:30:54 +0000",
+      "updated_at": "2026-11-30T00:30:54Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:30:54 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b7d84b550e4c52fecd37758153d3db7feb27d720d495ef412e288f5e1fa61d51",
+      "title": "黃仁勳迎國會拷問、川普力挺 分析師祝議員好運",
+      "url": "https://technews.tw/2026/11/30/jensen-huang-congressional-grilling-trump-support-analysts-wish-lawmakers-luck/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:25:54Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "Nvidia",
+        "出口管制",
+        "半導體",
+        "國際貿易",
+        "晶片",
+        "輝達",
+        "黃仁勳",
+        "黃樂"
+      ],
+      "guid": "https://technews.tw/?p=1657199",
+      "summary": "輝達（Nvidia）執行長黃仁勳（Jensen Huang）復職後，本週將迎來美國國會兩黨議員的嚴厲拷問。美國 […]",
+      "published_raw": "Mon, 30 Nov 2026 00:25:54 +0000",
+      "updated_at": "2026-11-30T00:25:54Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:25:54 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:75378d9764fd711c18159c75f17bd5e65e4ada912df6e97c7d2a08115d3b3a20",
+      "title": "孩子答對了，還是 AI 提示得太好？",
+      "url": "https://technews.tw/2026/11/30/the-evidence-base-on-ai-in-k-12/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:20:43Z",
+      "authors": [
+        "YuShan C."
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 寫作業",
+        "AI 提示",
+        "AI 教育",
+        "e 度",
+        "科技教育"
+      ],
+      "guid": "https://technews.tw/?p=1654126",
+      "summary": "孩子跟著 AI 提示算出答案，家長看了放心，老師也知道作業完成了。如果把題目換個問法，孩子還會做嗎？ 教育部1 […]",
+      "published_raw": "Mon, 30 Nov 2026 00:20:43 +0000",
+      "updated_at": "2026-11-30T00:20:43Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:20:43 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b13a4325dd2f6fb11f1aedac3313cee9881edf0b59209770d35070f0a3a76556",
+      "title": "35 美元起家、單月營收飆破 11.9 萬美元！19 歲創業者不談熱情，靠 AI 網紅媒合賺進六位數",
+      "url": "https://technews.tw/2026/11/30/gen-z-entrepreneurship-mindset/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-11-30T00:10:05Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Nilawar",
+        "Z 世代",
+        "內容創作者",
+        "創業",
+        "影片置入",
+        "數位內容",
+        "業配",
+        "網路"
+      ],
+      "guid": "https://technews.tw/?p=1656793",
+      "summary": "19 歲的 Stavya Nilawar 憑藉一套與眾不同的務實創業思路，讓自己創辦的創作者行銷代理商 Nil […]",
+      "published_raw": "Mon, 30 Nov 2026 00:10:05 +0000",
+      "updated_at": "2026-11-30T00:10:05Z",
+      "updated_raw": "Mon, 30 Nov 2026 00:10:05 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5ec0237c426c7bef5625bb105515b43bf8598bdf35f7b3376f95dfc27f80e615",
+      "title": "Ozempic indirectly boosts fertility, causing surprise pregnancies",
+      "url": "https://health.clevelandclinic.org/ozempic-babies",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:42:42Z",
+      "authors": [
+        "illidan1000"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693701",
+      "summary": "Article URL: https://health.clevelandclinic.org/ozempic-babies Comments URL: https://news.ycombinator.com/item?id=50693701 Points: 33 # Comments: 9",
+      "published_raw": "Sun, 29 Nov 2026 23:42:42 +0000",
+      "updated_at": "2026-11-29T23:42:42Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:42:42 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3a1e813163f73d49964f7e73c9cd2f3fc33587f0024accfaa3fc81dc73ddff33",
+      "title": "Claude and I found a dwarf planet candidate",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:39:37Z",
+      "authors": [
+        "nhatcher"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693649",
+      "summary": "https://www.scientificamerican.com/article/amateur-astronome... Comments URL: https://news.ycombinator.com/item?id=50693649 Points: 212 # Comments: 98",
+      "published_raw": "Sun, 29 Nov 2026 23:39:37 +0000",
+      "updated_at": "2026-11-29T23:39:37Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:39:37 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b373476a9007b5d0372d495b598f38570059e5bc68fc1dcfc1077300c5ccef3d",
+      "title": "Porting Old Llamasoft Games to iOS",
+      "url": "https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:37:49Z",
+      "authors": [
+        "ingve"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693631",
+      "summary": "Article URL: https://blog.gingerbeardman.com/2026/11/29/porting-old-llamasoft-games-to-ios/ Comments URL: https://news.ycombinator.com/item?id=50693631 Points: 21 # Comments: 5",
+      "published_raw": "Sun, 29 Nov 2026 23:37:49 +0000",
+      "updated_at": "2026-11-29T23:37:49Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:37:49 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:13cb1bbc860177810d6e662fe3d5e74745f220e2068aa00a4ac6c2dbd1848e68",
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:36:54Z",
+      "authors": [
+        "hackthemack"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693623",
+      "summary": "Article URL: https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/ Comments URL: https://news.ycombinator.com/item?id=50693623 Points: 62 # Comments: 17",
+      "published_raw": "Sun, 29 Nov 2026 23:36:54 +0000",
+      "updated_at": "2026-11-29T23:36:54Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:36:54 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:57778fe202327989f02f9641abb8c480c29933205ce45a056fbd7c1d3909eaf0",
+      "title": "Self-hosted software development factory",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:36:19Z",
+      "authors": [
+        "ingve"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693617",
+      "summary": "Article URL: https://kudmitry.com/articles/self-hosted-software-development-factory/ Comments URL: https://news.ycombinator.com/item?id=50693617 Points: 70 # Comments: 37",
+      "published_raw": "Sun, 29 Nov 2026 23:36:19 +0000",
+      "updated_at": "2026-11-29T23:36:19Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:36:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4f1a1c2577783a7bfaf6d5fcc7e6a7ca2e2f070858f1f855021c1d399ce0a032",
+      "title": "Post-Quantum Encryption Adoption",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:31:48Z",
+      "authors": [
+        "mfiguiere"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693569",
+      "summary": "Article URL: https://radar.cloudflare.com/post-quantum Comments URL: https://news.ycombinator.com/item?id=50693569 Points: 151 # Comments: 62",
+      "published_raw": "Sun, 29 Nov 2026 23:31:48 +0000",
+      "updated_at": "2026-11-29T23:31:48Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:31:48 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b64ba76186d0d6a10ac77343b562aec61ada0297e965fb2019d1916aa921ed89",
+      "title": "Banned from Google?",
+      "url": "https://bannedfromgoogle.com/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T23:02:27Z",
+      "authors": [
+        "ondas"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50693315",
+      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 363 # Comments: 161",
+      "published_raw": "Sun, 29 Nov 2026 23:02:27 +0000",
+      "updated_at": "2026-11-29T23:02:27Z",
+      "updated_raw": "Sun, 29 Nov 2026 23:02:27 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:9c55e2c1e892410983b2434bbaaf5a3f4f1dccd6cedef2abca9fa0b14d3782eb",
+      "title": "The End of Robot Learning and the Last Research Agenda",
+      "url": "https://vedder.io/misc/end_of_robot_learning.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T21:48:10Z",
+      "authors": [
+        "gmays"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50692592",
+      "summary": "Article URL: https://vedder.io/misc/end_of_robot_learning.html Comments URL: https://news.ycombinator.com/item?id=50692592 Points: 54 # Comments: 27",
+      "published_raw": "Sun, 29 Nov 2026 21:48:10 +0000",
+      "updated_at": "2026-11-29T21:48:10Z",
+      "updated_raw": "Sun, 29 Nov 2026 21:48:10 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:70d83c74def42fb3fba698e614c296317f58582840f5e54567258cf3b7f8af5a",
+      "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T19:54:02Z",
+      "authors": [
+        "bifftastic"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50691466",
+      "summary": "Article URL: https://twitter.com/AndrewCurran_/status/2127127873802911864 Comments URL: https://news.ycombinator.com/item?id=50691466 Points: 305 # Comments: 262",
+      "published_raw": "Sun, 29 Nov 2026 19:54:02 +0000",
+      "updated_at": "2026-11-29T19:54:02Z",
+      "updated_raw": "Sun, 29 Nov 2026 19:54:02 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6b3a5469972fdcb5332396f4ef84aa9ef43de29f5496239c5d4a1e3d2d2d48cf",
+      "title": "Why I can't sell you a €1 email inbox",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T18:35:02Z",
+      "authors": [
+        "amaccuish"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50690685",
+      "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 718 # Comments: 328",
+      "published_raw": "Sun, 29 Nov 2026 18:35:02 +0000",
+      "updated_at": "2026-11-29T18:35:02Z",
+      "updated_raw": "Sun, 29 Nov 2026 18:35:02 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:37068296c5cf1e3fdf8d098d16e3130c497281b4a6e109981fb26fedd86b08c1",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T18:28:11Z",
+      "authors": [
+        "ryanedennis"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50690625",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 261 # Comments: 108",
+      "published_raw": "Sun, 29 Nov 2026 18:28:11 +0000",
+      "updated_at": "2026-11-29T18:28:11Z",
+      "updated_raw": "Sun, 29 Nov 2026 18:28:11 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:21b87de785f8389c7defa4b04817f2d46552185cd720f246a1ba161367b2b1b4",
+      "title": "Underrated reasons to be thankful VI",
+      "url": "https://dynomight.net/thanks-6/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T18:03:47Z",
+      "authors": [
+        "Curiositry"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50690404",
+      "summary": "Article URL: https://dynomight.net/thanks-6/ Comments URL: https://news.ycombinator.com/item?id=50690404 Points: 154 # Comments: 49",
+      "published_raw": "Sun, 29 Nov 2026 18:03:47 +0000",
+      "updated_at": "2026-11-29T18:03:47Z",
+      "updated_raw": "Sun, 29 Nov 2026 18:03:47 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f8b9c5059c57a0b2499084d30dbf253bbf96741d5d9f8d0b5d45bc096784f36d",
+      "title": "Microplastics in household dust",
+      "url": "https://idw-online.de/en/news881452",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T17:48:42Z",
+      "authors": [
+        "randycupertino"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50690267",
+      "summary": "Article URL: https://idw-online.de/en/news881452 Comments URL: https://news.ycombinator.com/item?id=50690267 Points: 158 # Comments: 171",
+      "published_raw": "Sun, 29 Nov 2026 17:48:42 +0000",
+      "updated_at": "2026-11-29T17:48:42Z",
+      "updated_raw": "Sun, 29 Nov 2026 17:48:42 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bcb7fabf5a4f839fde07d34c52e82228f14980c48f23be5427a16ac7ff67e634",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T17:26:09Z",
+      "authors": [
+        "basilgohar"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50690043",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 209 # Comments: 102",
+      "published_raw": "Sun, 29 Nov 2026 17:26:09 +0000",
+      "updated_at": "2026-11-29T17:26:09Z",
+      "updated_raw": "Sun, 29 Nov 2026 17:26:09 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3fc8b33ced3db9ea677c1b8e25379e0ad2a15e16c5cfc915debbb1cb7e7fd04e",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T17:12:02Z",
+      "authors": [
+        "hvp1621"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50689903",
+      "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 204 # Comments: 70",
+      "published_raw": "Sun, 29 Nov 2026 17:12:02 +0000",
+      "updated_at": "2026-11-29T17:12:02Z",
+      "updated_raw": "Sun, 29 Nov 2026 17:12:02 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:306466d47efd12aa07a5f27a3fe1cd2235c588cd86ad53d90583923e9c007f7f",
+      "title": "If you want failover to work well, use it often",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-11-29T17:02:54Z",
+      "authors": [
+        "madflojo"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50689816",
+      "summary": "Article URL: https://bencane.com/posts/2026-11-25-failover-often/ Comments URL: https://news.ycombinator.com/item?id=50689816 Points: 331 # Comments: 85",
+      "published_raw": "Sun, 29 Nov 2026 17:02:54 +0000",
+      "updated_at": "2026-11-29T17:02:54Z",
+      "updated_raw": "Sun, 29 Nov 2026 17:02:54 +0000",
+      "language": "en"
+    }
+  ]
+}
