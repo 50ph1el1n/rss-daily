@@ -1,18 +1,25 @@
 {
   "schema_version": "1.0.0",
-  "total_days": 130,
-  "total_articles": 5604,
+  "total_days": 131,
+  "total_articles": 5653,
   "years": [
     {
       "year": "2026",
-      "day_count": 130,
-      "article_count": 5604,
+      "day_count": 131,
+      "article_count": 5653,
       "months": [
         {
           "month": "12",
-          "day_count": 2,
-          "article_count": 177,
+          "day_count": 3,
+          "article_count": 226,
           "days": [
+            {
+              "collection_date": "2026-12-05",
+              "status": "success",
+              "article_count": 49,
+              "digest_path": "data/2026/12/05/articles.json",
+              "markdown_path": "data/2026/12/05/README.md"
+            },
             {
               "collection_date": "2026-12-04",
               "status": "success",
