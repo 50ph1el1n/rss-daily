@@ -1,0 +1,1081 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-12-06",
+  "timezone": "Asia/Taipei",
+  "article_count": 45,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bd9bfd95d9bda200a80396c89532002f14fdbe2c8e5200c62d418fa126cffc0f",
+      "title": "一單沒賣的 GPT 拿下 AI 開公司實驗第一名",
+      "url": "https://www.blocktempo.com/andon-labs-ai-agents-start-fifteen-businesses-all-lose-money/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T04:01:35Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "AI",
+        "Andon Labs",
+        "Claude",
+        "Gemini",
+        "MMM-Bench",
+        "即時新聞"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569157",
+      "summary": "AI 研究公司 Andon Labs 讓 Claude、GPT、Gemini 三個模型各開 5 家真公司，每家 […] 〈 一單沒賣的 GPT 拿下 AI 開公司實驗第一名 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 04:01:35 +0000",
+      "updated_at": "2026-12-06T04:01:35Z",
+      "updated_raw": "Sun, 06 Dec 2026 04:01:35 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f173bcb62a21bc97d8b22e4c1bd7c8f967505e89585f144d167037babb23a708",
+      "title": "美國財政部暫緩 MEXC 斷金流令 30 天，生效日延至 2027 年 1 月",
+      "url": "https://www.blocktempo.com/fincen-delays-mexc-9714-transfer-ban-30-days/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T03:35:21Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "FinCEN",
+        "MEXC",
+        "制裁",
+        "即時新聞",
+        "反洗錢",
+        "法規",
+        "美國財政部"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569113",
+      "summary": "美國財政部 FinCEN 把針對 MEXC Global 的斷金流命令延後 30 天，生效日從 12 月 10 […] 〈 美國財政部暫緩 MEXC 斷金流令 30 天，生效日延至 2027 年 1 月 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 03:35:21 +0000",
+      "updated_at": "2026-12-06T03:35:21Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:35:21 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0c938abd7a80140eae0ec95f247953fc7f3969931af62d58e43f60a3437c7ef3",
+      "title": "低軌衛星移頻尚無共識，中華電簡志誠：與遠傳仍有協調空間",
+      "url": "https://finance.technews.tw/2026/12/06/cht-fetnet-leo-satellite/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T03:34:41Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "5G",
+        "Amazon Leo",
+        "中華電信",
+        "移頻",
+        "衛星通訊",
+        "財經",
+        "遠傳電信"
+      ],
+      "guid": "https://technews.tw/?p=1660693",
+      "summary": "亞馬遜旗下低軌衛星服務 Amazon Leo 布局台灣市場，也讓國內 5G 毫米波與低軌衛星的頻譜配置成為電信 […]",
+      "published_raw": "Sun, 06 Dec 2026 03:34:41 +0000",
+      "updated_at": "2026-12-06T03:34:41Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:34:41 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a178a0238659e797d3d8571c7c0fbf9b309777c2471c0ea8c867bd12706e9aa0",
+      "title": "美國會擬傳喚輝達董事會：問清楚誰讓黃仁勳 11 天就回任 CEO？",
+      "url": "https://www.blocktempo.com/nvidia-board-subpoena-senate-banking-committee-huang-reinstatement-warren-timing/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T03:31:55Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "AI",
+        "出口管制",
+        "法規",
+        "美國",
+        "美國國會",
+        "董事會",
+        "輝達",
+        "黃仁勳"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569125",
+      "summary": "參議院銀行委員會兩黨都想對輝達董事會發傳票，但時間點還沒定，可能要等到 2027 年民主黨接掌參院。國會想弄清 […] 〈 美國會擬傳喚輝達董事會：問清楚誰讓黃仁勳 11 天就回任 CEO？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 03:31:55 +0000",
+      "updated_at": "2026-12-06T03:31:55Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:31:55 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:362a157f341279b0a2285ad9d6c0cf1d6b5a7c53413de5099b336a508d2dfccd",
+      "title": "美軍抓走馬杜羅將滿一年，審判進度？委內瑞拉現況？",
+      "url": "https://www.blocktempo.com/maduro-capture-one-year-trial-immunity-hearing-venezuela-rodriguez-elections/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T03:21:51Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "USDT",
+        "委內瑞拉",
+        "川普",
+        "犯罪",
+        "美國",
+        "馬杜羅"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569131",
+      "summary": "馬杜羅現仍關在紐約，正式審判排在 2027 年 6 月 14 日，12 月 17 日先辯論豁免權。而委內瑞拉目 […] 〈 美軍抓走馬杜羅將滿一年，審判進度？委內瑞拉現況？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 03:21:51 +0000",
+      "updated_at": "2026-12-06T03:21:51Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:21:51 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:57187b65882a43b1dad6525e6a4033fe96d3475ef017bd891636e376ec4ea87b",
+      "title": "AI × Web3 新創想找投資人？Consensus 香港週 Demo Day 開放申請",
+      "url": "https://www.blocktempo.com/backersstage-institutional-intelligence-summit-consensus-hong-kong-demo-day-rwa/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T03:15:04Z",
+      "authors": [
+        "BT宙域"
+      ],
+      "categories": [
+        "BackersStage",
+        "Consensus Hong Kong",
+        "RWA",
+        "Token2049",
+        "區塊鏈活動",
+        "香港"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569142",
+      "summary": "BackersStage 與 Luvon Labs 宣布，將在 Consensus 香港週首日、2027 年 […] 〈 AI × Web3 新創想找投資人？Consensus 香港週 Demo Day 開放申請 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 03:15:04 +0000",
+      "updated_at": "2026-12-06T03:15:04Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:15:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4e9e859c07f59ffbdcb0635055115df21aa4693dbb54e582b5792a092dd1bfc5",
+      "title": "比特幣跌到 4 萬美元，微策略會被迫賣幣嗎？",
+      "url": "https://www.blocktempo.com/strategy-mstr-bitcoin-40000-forced-selling-risk-convertible-notes-strc/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T03:04:47Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "MSTR",
+        "Michael Saylor",
+        "STRC",
+        "Strategy",
+        "市場分析",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569122",
+      "summary": "比特幣逼近 4 萬美元，Strategy 的比特幣沒有抵押，短期不會被強制平倉；真正可能逼它賣幣的是托住 ST […] 〈 比特幣跌到 4 萬美元，微策略會被迫賣幣嗎？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 03:04:47 +0000",
+      "updated_at": "2026-12-06T03:04:47Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:04:47 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:55efc6ac70f3313ab8eef5ca6e31fb3d1eb989003b8aa39d087e5f7035cc6ecc",
+      "title": "Practical Quantum Safe Bitcoin",
+      "url": "https://github.com/EspressoSystems/PQSB",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T03:01:19Z",
+      "authors": [
+        "jv22222"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50780464",
+      "summary": "Article URL: https://github.com/EspressoSystems/PQSB Comments URL: https://news.ycombinator.com/item?id=50780464 Points: 8 # Comments: 1",
+      "published_raw": "Sun, 06 Dec 2026 03:01:19 +0000",
+      "updated_at": "2026-12-06T03:01:19Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:01:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4f1da060a8cd20c52f8028f36c211cdbb432fee97e367aeed1f6aaa0fd9a6318",
+      "title": "年營收抵五個寶雅！韓國美妝霸主 Olive Young 如何從被大廠斷貨逆襲，決定哪個品牌能爆紅",
+      "url": "https://finance.technews.tw/2026/12/06/olive-young-korean-beauty-giant-success-strategy/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T03:00:51Z",
+      "authors": [
+        "經理人月刊"
+      ],
+      "categories": [
+        "CJ 集團",
+        "Olive Young",
+        "公司治理",
+        "品牌",
+        "國際觀察",
+        "國際貿易",
+        "實體通路",
+        "美妝",
+        "財經",
+        "韓國"
+      ],
+      "guid": "https://technews.tw/?p=1659561",
+      "summary": "走進台灣的康是美，你可能會發現一區寫著韓文的專櫃，那是韓國最大美妝通路 Olive Young 的自有品牌，去 […]",
+      "published_raw": "Sun, 06 Dec 2026 03:00:51 +0000",
+      "updated_at": "2026-12-06T03:00:51Z",
+      "updated_raw": "Sun, 06 Dec 2026 03:00:51 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b2288f58dcba33744d6717d3f7d92b4e6936608df94e50e8b8c700653811b3c2",
+      "title": "美股延長交易明 (12/7) 上路，台灣白天也能買：注意什麼？如何參與？",
+      "url": "https://www.blocktempo.com/nasdaq-overnight-trading-launch-taiwan-investors-brokers-limit-orders-risks/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T02:53:40Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "台灣",
+        "美國",
+        "美股",
+        "複委託",
+        "那斯達克",
+        "金管會",
+        "金融市場"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569117",
+      "summary": "美股明天起一天交易 23 小時，台灣白天也能下單，首日 4 家複委託券商同步開通。夜盤僅收限價單、成交量少、價 […] 〈 美股延長交易明 (12/7) 上路，台灣白天也能買：注意什麼？如何參與？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 02:53:40 +0000",
+      "updated_at": "2026-12-06T02:53:40Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:53:40 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cfbc7e17ddb4c0cae9484e7a40f197b78f8074fd890f3fa33d6b1bef488cc2da",
+      "title": "除了記憶體漲價，iPhone 18 量產延後傳與 Ternus 決策有關",
+      "url": "https://finance.technews.tw/2026/12/06/iphone-18-mass-production-delay/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T02:43:56Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Apple",
+        "iPhone",
+        "iPhone 18",
+        "公司治理",
+        "蘋果"
+      ],
+      "guid": "https://technews.tw/?p=1660689",
+      "summary": "蘋果預計於 2027 年春季推出標準版 iPhone 18，不過近期頻傳量產時程延後。據微博爆料人士「定焦數碼 […]",
+      "published_raw": "Sun, 06 Dec 2026 02:43:56 +0000",
+      "updated_at": "2026-12-06T02:43:56Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:43:56 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4e9fdd2e1908c57b8faa9ee23cba009078fb1bc35b03dd58307a0c0e4726aa85",
+      "title": "庫克現身台積電美國廠動土典禮，重申台積電合作布局",
+      "url": "https://finance.technews.tw/2026/12/06/tim-cook-tsmc/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T02:33:09Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Apple",
+        "亞利桑那州",
+        "公司治理",
+        "台積電",
+        "晶片",
+        "美國投資",
+        "蘋果"
+      ],
+      "guid": "https://technews.tw/?p=1660687",
+      "summary": "台積電美國亞利桑那州晶片製造園區第五期工程正式動土，蘋果執行董事長庫克（Tim Cook）也親自出席典禮。庫克 […]",
+      "published_raw": "Sun, 06 Dec 2026 02:33:09 +0000",
+      "updated_at": "2026-12-06T02:33:09Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:33:09 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4a59ec06616e8b35c3b8e7aac5490255d3251d8ca059444a09e42f389bd6ec55",
+      "title": "xAI 三創辦成員創立 Epochal，用 30 年網路史打造預測決策模型",
+      "url": "https://technews.tw/2026/12/06/former-xai-founders-are-launching-a-predictive-ai-startup-called-epochal/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T02:30:15Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理",
+        "Epochal",
+        "XAI",
+        "新創",
+        "科技趣聞",
+        "預測未來",
+        "馬斯克"
+      ],
+      "guid": "https://technews.tw/?p=1655714",
+      "summary": "三名曾參與馬斯克（Elon Musk）旗下人工智慧公司 xAI 創立的成員，11 月 24 日宣布成立新創公司 […]",
+      "published_raw": "Sun, 06 Dec 2026 02:30:15 +0000",
+      "updated_at": "2026-12-06T02:30:15Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:30:15 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:36f4974f4cbd8e4dba2bfcf260416e713f9a7fc2fbe5b35e7fd42b896267646e",
+      "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+      "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T02:30:00Z",
+      "authors": [
+        "tomrod"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50780294",
+      "summary": "Article URL: https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key Comments URL: https://news.ycombinator.com/item?id=50780294 Points: 19 # Comments: 0",
+      "published_raw": "Sun, 06 Dec 2026 02:30:00 +0000",
+      "updated_at": "2026-12-06T02:30:00Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:30:00 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:fddca0a64d92285ecf14cc42eee65feb9bc407d4d7b601ae5145d5de7cdf2d15",
+      "title": "JetBrains 推出自願離職方案，執行長稱 AI 改變開發方式，公司將縮編",
+      "url": "https://www.inside.com.tw/article/43105-jetbrains-voluntary-departure-support-programme-smaller-team-air-ai-agents",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-06T02:30:00Z",
+      "authors": [
+        "INSIDE 硬塞的網路趨勢觀察"
+      ],
+      "categories": [
+        "ADE",
+        "AI Agent",
+        "AI 代理人",
+        "IDE",
+        "人工智慧",
+        "開發者"
+      ],
+      "guid": "https://www.inside.com.tw/article/43105-jetbrains-voluntary-departure-support-programme-smaller-team-air-ai-agents",
+      "summary": "JetBrains 12 月 1 日宣布推出自願離職與支援方案，符合資格的員工可選擇領取資遣補償離開。執行長 Kirill Skrygan 表示 AI 正在改變軟體開發，公司整體團隊將變小，IDE、JetBrains Air 與 Kotlin 仍會持續投入。",
+      "published_raw": "2026-12-06T10:30:00+08:00",
+      "updated_at": "2026-12-06T02:30:00Z",
+      "updated_raw": "2026-12-06T10:30:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f37c00d6a302ed860cf1939687044fc037d1daed1229c022b5deeff7ac1382c0",
+      "title": "NSF – Accelerated Bachelor's to PhD (AccelPhD)",
+      "url": "https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T02:29:31Z",
+      "authors": [
+        "aanet"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50780292",
+      "summary": "Article URL: https://www.nsf.gov/funding/opportunities/accelphd-accelerated-bachelors-phd Comments URL: https://news.ycombinator.com/item?id=50780292 Points: 31 # Comments: 32",
+      "published_raw": "Sun, 06 Dec 2026 02:29:31 +0000",
+      "updated_at": "2026-12-06T02:29:31Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:29:31 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:432d0ac8262abbb7f809fc2a1b709019c068d0db880b023e1215c1f5c8ea73f7",
+      "title": "AI量測步態免穿戴 助攻精準醫療掌握復健進度",
+      "url": "https://www.cna.com.tw/news/afe/202612060025.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-06T02:28:19Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-06/202612060025",
+      "summary": "（中央社記者趙敏雅台北6日電）人工智慧（AI）助攻精準醫療，資策會攜手國立陽明交通大學團隊研發AI無標記動作捕捉系統，僅需4台高解析度相機，受測者無須穿戴感測器，就能量測步態。目前動作捕捉準確率達97%，已導入醫院，協助醫療團隊精準掌握脊椎術後、中風等患者的復健進度。",
+      "published_raw": "Sun, 06 Dec 2026 10:28:19 +0800",
+      "updated_at": "2026-12-06T02:28:19Z",
+      "updated_raw": "Sun, 06 Dec 2026 10:28:19 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:db28540578c447199108d902152083b21b8574882f1a8b5189eef68c2d6e846e",
+      "title": "1011 內幕巨鯨轉入幣安 65 萬枚 UNI，價值縮水 56%",
+      "url": "https://www.blocktempo.com/garrett-jin-linked-wallet-deposits-uni-to-binance-steep-loss/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T02:24:42Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "Bitforex",
+        "Garrett Jin",
+        "ONDO",
+        "即時新聞",
+        "幣安"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569098",
+      "summary": "被鏈上分析師標記為 Garrett Jin 關聯地址的錢包，昨晚（12/5）把 65 萬枚 UNI 轉進幣安， […] 〈 1011 內幕巨鯨轉入幣安 65 萬枚 UNI，價值縮水 56% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 02:24:42 +0000",
+      "updated_at": "2026-12-06T02:24:42Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:24:42 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:095ce821becee87b8df06f46d35ba4ae034c975342abd25150e9fb03e05487ae",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T02:14:12Z",
+      "authors": [
+        "rexbee"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50780204",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 25 # Comments: 0",
+      "published_raw": "Sun, 06 Dec 2026 02:14:12 +0000",
+      "updated_at": "2026-12-06T02:14:12Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:14:12 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e3e9045b6020e0bbd81b10fa4f398476e87040969bab383597fec739837f674c",
+      "title": "Open Music Theory",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T02:03:12Z",
+      "authors": [
+        "gregsadetsky"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50780145",
+      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 54 # Comments: 9",
+      "published_raw": "Sun, 06 Dec 2026 02:03:12 +0000",
+      "updated_at": "2026-12-06T02:03:12Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:03:12 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b44e9f17a611001e411b5fda76a201184c29c9746e732ea76f101f2da2c98202",
+      "title": "有 AI 就不用再死記了？劍橋學者堅持要學生「背書」的理由是這個",
+      "url": "https://technews.tw/2026/12/06/cambridge-professor-explains-why-students-need-facts-in-the-ai-era/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T02:00:31Z",
+      "authors": [
+        "商業周刊"
+      ],
+      "categories": [
+        "AI",
+        "AI 人工智慧",
+        "Henry Shevlin",
+        "事實性知識",
+        "知識",
+        "科技教育",
+        "背書",
+        "領域知識"
+      ],
+      "guid": "https://technews.tw/?p=1659565",
+      "summary": "「我們不用再背東西了吧？反正都 Google 得到」，2016 年，謝夫林（Henry Shevlin）在紐約 […]",
+      "published_raw": "Sun, 06 Dec 2026 02:00:31 +0000",
+      "updated_at": "2026-12-06T02:00:31Z",
+      "updated_raw": "Sun, 06 Dec 2026 02:00:31 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3c8c8d2cac98482a37d108a18febdee8e3d918edf4d27ec5cd72e619ac4acba6",
+      "title": "富爸爸宣布清倉加密貨幣：怕 AI 破解、大蕭條或許已到",
+      "url": "https://www.blocktempo.com/robert-kiyosaki-sells-all-crypto-cites-ai-hacking-fears-gold/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T01:54:50Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "Anthropic",
+        "Robert Kiyosaki",
+        "即時新聞",
+        "富爸爸窮爸爸"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569087",
+      "summary": "《富爸爸，窮爸爸》作者羅伯特清崎（Robert Kiyosaki）今天（12/6）上午在 X 宣布，已經 10 […] 〈 富爸爸宣布清倉加密貨幣：怕 AI 破解、大蕭條或許已到 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 01:54:50 +0000",
+      "updated_at": "2026-12-06T01:54:50Z",
+      "updated_raw": "Sun, 06 Dec 2026 01:54:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1dedc04a30eaa55f324b26a6501c02526c24dfc61ae2725604e365cab9a3c8d8",
+      "title": "美眾院 12/10 開聽證，審前沿 AI 帶來的加密風險",
+      "url": "https://www.blocktempo.com/us-house-homeland-hearing-frontier-ai-encryption-risks-anthropic-lattice/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-06T01:43:23Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "Andy Ogles",
+        "Anthropic",
+        "Dragos",
+        "ML-KEM",
+        "即時新聞",
+        "美國眾議院"
+      ],
+      "guid": "https://www.blocktempo.com/?p=569083",
+      "summary": "美國眾議院國土安全委員會轄下的網路安全與基礎設施保護小組委員會，將在美東時間 12/10 上午 10 時（台北 […] 〈 美眾院 12/10 開聽證，審前沿 AI 帶來的加密風險 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sun, 06 Dec 2026 01:43:23 +0000",
+      "updated_at": "2026-12-06T01:43:23Z",
+      "updated_raw": "Sun, 06 Dec 2026 01:43:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ea579ed9611383caa43fee9d38f6725c5c7bac7bb3df50862afd56132f960c69",
+      "title": "《刺胳針》大型試驗揭曉：機器人輔助換膝關節與傳統手術無顯著差異，首年不具成本效益",
+      "url": "https://technews.tw/2026/12/06/worlds-largest-trial-of-robotic-knee-replacement-reveals-surprising-results/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T01:30:08Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "手術",
+        "機器人",
+        "機器人手術輔助",
+        "膝關節",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1656833",
+      "summary": "英國 RACER-Knee 隨機對照試驗發表於《刺胳針》，339 名病患術後 12 個月，機器人輔助組與傳統手 […]",
+      "published_raw": "Sun, 06 Dec 2026 01:30:08 +0000",
+      "updated_at": "2026-12-06T01:30:08Z",
+      "updated_raw": "Sun, 06 Dec 2026 01:30:08 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:93a2e26d947f0f3838c67e71034eeaff0f6ca3c4ef26120c92d54a11f866a089",
+      "title": "美國封鎖境外算力！AI 新雲風暴來襲，台廠供應鏈如何接招？",
+      "url": "https://technews.tw/2026/12/06/nvidia-general-counsel-attends-closed-door-congressional-hearing/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T01:00:06Z",
+      "authors": [
+        "財訊"
+      ],
+      "categories": [
+        "AI 資料中心",
+        "中國",
+        "半導體",
+        "國際貿易",
+        "川普",
+        "晶片",
+        "晶片禁令",
+        "算力出租限制",
+        "雲端"
+      ],
+      "guid": "https://technews.tw/?p=1660070",
+      "summary": "美國川普政府祭出新政，對高階晶片流向中國再拉高層級，金融市場也因美中晶片大戰升級再引發一波震盪。由於此次美國出 […]",
+      "published_raw": "Sun, 06 Dec 2026 01:00:06 +0000",
+      "updated_at": "2026-12-06T01:00:06Z",
+      "updated_raw": "Sun, 06 Dec 2026 01:00:06 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c691c6d37876042cb72f8ab9ff7bfac02dcca963885845bd6011466c0898cc60",
+      "title": "Linux 7.3 on a stock 4 MB Macintosh Plus",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T00:37:45Z",
+      "authors": [
+        "hochmartinez"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50779630",
+      "summary": "Article URL: https://github.com/ActionRetro/nugget-linux Comments URL: https://news.ycombinator.com/item?id=50779630 Points: 79 # Comments: 21",
+      "published_raw": "Sun, 06 Dec 2026 00:37:45 +0000",
+      "updated_at": "2026-12-06T00:37:45Z",
+      "updated_raw": "Sun, 06 Dec 2026 00:37:45 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:80cba65a682b09cb364f5557e8fae824d47f3f1c9e62eb0eb699ca6f20107b5e",
+      "title": "長輩突然變憂鬱要注意！新研究揭密：阿茲海默症相關蛋白恐在「失智前」就先影響情緒",
+      "url": "https://technews.tw/2026/12/06/depression-may-be-an-early-warning-sign-of-alzheimers-disease/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T00:30:53Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "tau 蛋白",
+        "大腦",
+        "憂鬱症",
+        "生物科技",
+        "認知功能",
+        "醫療科技",
+        "阿茲海默症"
+      ],
+      "guid": "https://technews.tw/?p=1655797",
+      "summary": "布蘭戴斯大學（Brandeis University）團隊分析阿茲海默症神經影像計畫資料發現，認知功能正常的長 […]",
+      "published_raw": "Sun, 06 Dec 2026 00:30:53 +0000",
+      "updated_at": "2026-12-06T00:30:53Z",
+      "updated_raw": "Sun, 06 Dec 2026 00:30:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3561fcda74bc5ab3724f6d51c9433c3757d80744189f7713b75cb51fd2c8c1b1",
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T00:06:28Z",
+      "authors": [
+        "tosh"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50779419",
+      "summary": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 168 # Comments: 55",
+      "published_raw": "Sun, 06 Dec 2026 00:06:28 +0000",
+      "updated_at": "2026-12-06T00:06:28Z",
+      "updated_raw": "Sun, 06 Dec 2026 00:06:28 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2407512af472096731145bb899930cc10d2adc3a7cf3ca6605f9cd2919b0132e",
+      "title": "Claude Coke: Would Al agents buy cocaine from the dark web?",
+      "url": "https://ghollbeck.github.io/claude-coke-blog/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-06T00:06:27Z",
+      "authors": [
+        "flawn"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50779417",
+      "summary": "Article URL: https://ghollbeck.github.io/claude-coke-blog/ Comments URL: https://news.ycombinator.com/item?id=50779417 Points: 25 # Comments: 16",
+      "published_raw": "Sun, 06 Dec 2026 00:06:27 +0000",
+      "updated_at": "2026-12-06T00:06:27Z",
+      "updated_raw": "Sun, 06 Dec 2026 00:06:27 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:379fc90e27ec3228c744942c94be76a4233ac06b99edc52701858c6bcc7d429a",
+      "title": "營收創次高、股價卻腰斬！聯電 2026 雲霄飛車背後，為何市場對 2027 轉型仍存疑慮？",
+      "url": "https://finance.technews.tw/2026/12/06/umc-stock-price-volatility-operations-2027-transformation-challenges/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-06T00:00:05Z",
+      "authors": [
+        "今周刊"
+      ],
+      "categories": [
+        "AI 供應鏈",
+        "先進封裝",
+        "半導體",
+        "晶圓",
+        "晶片",
+        "消費性電子",
+        "營收",
+        "矽光子",
+        "聯電",
+        "股價",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1658770",
+      "summary": "今年以來，聯電股價經歷巨大波動，一度寫下 37 年來新高。但如今股價腰斬，市場對於聯電目前轉型的各項發展，也有 […]",
+      "published_raw": "Sun, 06 Dec 2026 00:00:05 +0000",
+      "updated_at": "2026-12-06T00:00:05Z",
+      "updated_raw": "Sun, 06 Dec 2026 00:00:05 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5b0186b5994d353e62fb3a511fa83506dcccdaff16ef23ce519ca4cc93ccffb7",
+      "title": "Secret Elliptic Curveballs",
+      "url": "https://www.netmeister.org/blog/curveballs.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T23:29:00Z",
+      "authors": [
+        "zdw"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50779126",
+      "summary": "Article URL: https://www.netmeister.org/blog/curveballs.html Comments URL: https://news.ycombinator.com/item?id=50779126 Points: 44 # Comments: 9",
+      "published_raw": "Sat, 05 Dec 2026 23:29:00 +0000",
+      "updated_at": "2026-12-05T23:29:00Z",
+      "updated_raw": "Sat, 05 Dec 2026 23:29:00 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:88648f8c79836560459042fdb1110d779ddb99b182777182e449259e6317d2b8",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T23:13:03Z",
+      "authors": [
+        "oleksg"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50778976",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 80 # Comments: 20",
+      "published_raw": "Sat, 05 Dec 2026 23:13:03 +0000",
+      "updated_at": "2026-12-05T23:13:03Z",
+      "updated_raw": "Sat, 05 Dec 2026 23:13:03 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:13452e33a074a8be48a6687590698527d595794a132ffee501434046b6564e55",
+      "title": "“I know better than you”: Evaluating silent instruction overrides",
+      "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T22:28:18Z",
+      "authors": [
+        "extraextra"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50778581",
+      "summary": "Article URL: https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612 Comments URL: https://news.ycombinator.com/item?id=50778581 Points: 44 # Comments: 27",
+      "published_raw": "Sat, 05 Dec 2026 22:28:18 +0000",
+      "updated_at": "2026-12-05T22:28:18Z",
+      "updated_raw": "Sat, 05 Dec 2026 22:28:18 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:44be810bead24c09ac0e30bb6c7f972908a9838f4f2ffb4ba3a266adf1196bde",
+      "title": "RSS Still Works",
+      "url": "https://toolbox.rss.here.now/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T21:37:19Z",
+      "authors": [
+        "DeepLogin"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50778105",
+      "summary": "Article URL: https://toolbox.rss.here.now/ Comments URL: https://news.ycombinator.com/item?id=50778105 Points: 276 # Comments: 94",
+      "published_raw": "Sat, 05 Dec 2026 21:37:19 +0000",
+      "updated_at": "2026-12-05T21:37:19Z",
+      "updated_raw": "Sat, 05 Dec 2026 21:37:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:73b7ed982ef7193ded658812caf0fe22806329a8162784e4519b03f5e59b9962",
+      "title": "Royal Society Publishing Photography Competition Finalists 2026",
+      "url": "https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T21:37:08Z",
+      "authors": [
+        "gnabgib"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50778103",
+      "summary": "Article URL: https://royalsociety.org/journals/publishing-activities/photo-competition/2026-winners-runners-up/ Comments URL: https://news.ycombinator.com/item?id=50778103 Points: 59 # Comments: 3",
+      "published_raw": "Sat, 05 Dec 2026 21:37:08 +0000",
+      "updated_at": "2026-12-05T21:37:08Z",
+      "updated_raw": "Sat, 05 Dec 2026 21:37:08 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:d5c43e03eafc1601122cba430fad6cbf3ac100f580f8b6f2bd629bfa61f5e23e",
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T21:31:51Z",
+      "authors": [
+        "starkparker"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50778049",
+      "summary": "Article URL: https://www.openbridge.no Comments URL: https://news.ycombinator.com/item?id=50778049 Points: 225 # Comments: 39",
+      "published_raw": "Sat, 05 Dec 2026 21:31:51 +0000",
+      "updated_at": "2026-12-05T21:31:51Z",
+      "updated_raw": "Sat, 05 Dec 2026 21:31:51 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f208496d6f98442ee357290e567ce8f3fbccaa623c1fccfad316c45573dddfd6",
+      "title": "I'm Archiving the GTK Bindings",
+      "url": "https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T21:14:57Z",
+      "authors": [
+        "ht_th"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50777899",
+      "summary": "Article URL: https://forum.crystal-lang.org/t/im-archiving-the-gtk-bindings/9601 Comments URL: https://news.ycombinator.com/item?id=50777899 Points: 68 # Comments: 47",
+      "published_raw": "Sat, 05 Dec 2026 21:14:57 +0000",
+      "updated_at": "2026-12-05T21:14:57Z",
+      "updated_raw": "Sat, 05 Dec 2026 21:14:57 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:928e6b4fe720253a798d59376ce97a0c34a8a4b3ea525a9d8db5288fce42c93c",
+      "title": "Science fiction for people who hate science fiction",
+      "url": "https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T21:10:19Z",
+      "authors": [
+        "rdmuser"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50777858",
+      "summary": "Article URL: https://classicsofsciencefiction.com/2026/12/05/science-fiction-for-people-who-hate-science-fiction/ Comments URL: https://news.ycombinator.com/item?id=50777858 Points: 87 # Comments: 149",
+      "published_raw": "Sat, 05 Dec 2026 21:10:19 +0000",
+      "updated_at": "2026-12-05T21:10:19Z",
+      "updated_raw": "Sat, 05 Dec 2026 21:10:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1b211f52af94ba3e16c7e3392ea5e60f13eb080a031fafaad377770e8422cce1",
+      "title": "密碼安全受威脅 Anthropic、OpenAI加速升級防護",
+      "url": "https://www.cna.com.tw/news/ait/202612060006.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-05T20:19:31Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-06/202612060006",
+      "summary": "（中央社5日綜合外電報導）人工智慧（AI）巨頭Anthropic與OpenAI今天表示，正加速為旗下商用及內部使用的AI模型導入防護措施，以防模型被用來攻擊保護網路安全的密碼技術。這兩家公司先前在測試中，發現用於編碼、確保資料安全的密碼技術存在弱點。",
+      "published_raw": "Sun, 06 Dec 2026 04:19:31 +0800",
+      "updated_at": "2026-12-05T20:19:31Z",
+      "updated_raw": "Sun, 06 Dec 2026 04:19:31 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f16ba41b9f46d2835121bea1892d2f46a4c6a6bbb5e284397dd84459108b77fd",
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T19:30:07Z",
+      "authors": [
+        "brazukadev"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50776982",
+      "summary": "Article URL: https://blog.ovalerio.net/archives/3359 Comments URL: https://news.ycombinator.com/item?id=50776982 Points: 161 # Comments: 121",
+      "published_raw": "Sat, 05 Dec 2026 19:30:07 +0000",
+      "updated_at": "2026-12-05T19:30:07Z",
+      "updated_raw": "Sat, 05 Dec 2026 19:30:07 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:28184cbedae5d59e8395cb4766f4c73a19d12ddfb4f4e14c0c70939ab6b1d525",
+      "title": "DKIM was introduced at a unlucky time; or, happy 20 years of CVE-2008-0166",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T19:12:56Z",
+      "authors": [
+        "robinpie"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50776787",
+      "summary": "Article URL: https://dreamstation.systems/personal/dkimdebian.html Comments URL: https://news.ycombinator.com/item?id=50776787 Points: 188 # Comments: 31",
+      "published_raw": "Sat, 05 Dec 2026 19:12:56 +0000",
+      "updated_at": "2026-12-05T19:12:56Z",
+      "updated_raw": "Sat, 05 Dec 2026 19:12:56 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2e1b86b51f2ecbc5a2bb6bfccf097bfef69ffdfe68a8b6b57b7a28a169d46dfb",
+      "title": "Yes, P-256 is probably cooked",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T17:37:21Z",
+      "authors": [
+        "int08h"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50775795",
+      "summary": "Article URL: https://www.int08h.com/post/how-cooked-are-your-keys/ Comments URL: https://news.ycombinator.com/item?id=50775795 Points: 253 # Comments: 139",
+      "published_raw": "Sat, 05 Dec 2026 17:37:21 +0000",
+      "updated_at": "2026-12-05T17:37:21Z",
+      "updated_raw": "Sat, 05 Dec 2026 17:37:21 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b022e46cff99133a584ef1b3e93e750d1e84f863e5388271b5643dd56f6c69a5",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-05T17:22:31Z",
+      "authors": [
+        "aghuang"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50775641",
+      "summary": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 975 # Comments: 694",
+      "published_raw": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "updated_at": "2026-12-05T17:22:31Z",
+      "updated_raw": "Sat, 05 Dec 2026 17:22:31 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b695d5f0329625e2afb57a71b7b464ca6b335afe9841245bdb3848afcf992570",
+      "title": "ALMA 捕捉恆星最後一次「心跳」，紅巨星告別前留下巨大氣體環",
+      "url": "https://technews.tw/2026/12/06/thermal-pulses-before-a-star-death/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-05T16:00:35Z",
+      "authors": [
+        "台北 天文館"
+      ],
+      "categories": [
+        "ALMA",
+        "天文",
+        "恆星",
+        "紅巨星",
+        "自然科學",
+        "行星狀星雲"
+      ],
+      "guid": "https://technews.tw/?p=1658577",
+      "summary": "天文學家利用阿塔卡馬大型毫米及次毫米波陣列（ALMA），在麒麟座方向一顆距地球約 12,000 光年的恆星周圍 […]",
+      "published_raw": "Sat, 05 Dec 2026 16:00:35 +0000",
+      "updated_at": "2026-12-05T16:00:35Z",
+      "updated_raw": "Sat, 05 Dec 2026 16:00:35 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4dca05bfcd9ea63191e9238be84dd8440120638c7569d4aa83df1fd033197ebd",
+      "title": "打一針效果持續數週，美國團隊開發退化性關節炎新型水凝膠",
+      "url": "https://technews.tw/2026/12/06/a-single-injection-could-lubricate-joints-and-fight-osteoarthritis-for-weeks/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-05T16:00:18Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "水凝膠",
+        "生物科技",
+        "退化性關節炎",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1657348",
+      "summary": "美國紐約州立大學水牛城分校（University at Buffalo）研究團隊開發出一種新型可注射水凝膠，目 […]",
+      "published_raw": "Sat, 05 Dec 2026 16:00:18 +0000",
+      "updated_at": "2026-12-05T16:00:18Z",
+      "updated_raw": "Sat, 05 Dec 2026 16:00:18 +0000",
+      "language": "zh-TW"
+    }
+  ]
+}
