@@ -1,0 +1,2067 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-12-10",
+  "timezone": "Asia/Taipei",
+  "article_count": 84,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c7f0e38bdf5397c02b9635e7a80c159d54f1843288339f60c213d9133ffb1517",
+      "title": "超速男繼承信義區 3 千多萬房產！欠 61 萬罰鍰，房仲當場代墊",
+      "url": "https://www.blocktempo.com/taipei-branch-seizes-inherited-xinyi-house-realtor-pays-traffic-fines/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T11:07:45Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "信義區",
+        "即時新聞",
+        "台北分署",
+        "台灣",
+        "拒絕酒測",
+        "行政執行署",
+        "道路交通管理處罰條例"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570955",
+      "summary": "台北市 48 歲邱姓男子積欠 61 萬餘元交通罰鍰，他和手足繼承的信義區房地談妥以 3 千多萬元出售，11 月 […] 〈 超速男繼承信義區 3 千多萬房產！欠 61 萬罰鍰，房仲當場代墊 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 11:07:45 +0000",
+      "updated_at": "2026-12-10T11:07:45Z",
+      "updated_raw": "Thu, 10 Dec 2026 11:07:45 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:85cdc193791e23aa6c69a9730f87403282977cb546acd5e1824bc1c748531806",
+      "title": "創浦擴大台灣團隊！與 ASML 深化 EUV 合作，技術藍圖直指 8~10 年",
+      "url": "https://technews.tw/2026/12/10/trumpf-taiwan-patrick-kemnitz/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T11:06:49Z",
+      "authors": [
+        "林 妤柔"
+      ],
+      "categories": [
+        "CPO",
+        "TRUMPF",
+        "人造鑽石",
+        "創浦",
+        "半導體",
+        "材料、設備"
+      ],
+      "guid": "https://technews.tw/?p=1664564",
+      "summary": "全球工業雷射技術領導廠商創浦（TRUMPF）今（10 日）舉辦媒體交流會，談到 ASML 今年擴張快速，台灣創 […]",
+      "published_raw": "Thu, 10 Dec 2026 11:06:49 +0000",
+      "updated_at": "2026-12-10T11:06:49Z",
+      "updated_raw": "Thu, 10 Dec 2026 11:06:49 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bf4ea1fcbbb5b0ae0fe5b74800cdca5bd1920fbe6f720e6e41fdc5dde217ca93",
+      "title": "新世界砸 308 億韓元簽球星，韓國星巴克工會：充滿剝奪感與憤怒",
+      "url": "https://www.blocktempo.com/shinsegae-ssg-landers-koo-jawook-contract-starbucks-korea-union-backlash/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T11:05:53Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "SSG 登陸者",
+        "亞太",
+        "具滋昱",
+        "即時新聞",
+        "新世界集團",
+        "鄭溶鎮",
+        "韓國星巴克"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570958",
+      "summary": "新世界集團旗下職棒隊 SSG 登陸者 12 月 3 日以 8 年 308 億韓元簽下具滋昱，創韓國職棒最高合約 […] 〈 新世界砸 308 億韓元簽球星，韓國星巴克工會：充滿剝奪感與憤怒 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 11:05:53 +0000",
+      "updated_at": "2026-12-10T11:05:53Z",
+      "updated_raw": "Thu, 10 Dec 2026 11:05:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:84e1c11ff54b03fe19206895ca0f3a4895cbfebdb464f1e773d48e5ff22fc624",
+      "title": "麻吉大哥：要拍「愛情毀滅全球經濟」電影，我跟黃仁勳剛好同姓",
+      "url": "https://www.blocktempo.com/machi-big-brother-movie-love-destroys-global-economy-jensen-huang/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T11:02:12Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "THREADS",
+        "即時新聞",
+        "台灣",
+        "輝達",
+        "麻吉大哥",
+        "黃仁勳",
+        "黃立成"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570968",
+      "summary": "藝人出身的加密貨幣巨鯨「麻吉大哥」黃立成 12 月 10 日在 Threads 發文，說要拍一部「愛情毀滅全球 […] 〈 麻吉大哥：要拍「愛情毀滅全球經濟」電影，我跟黃仁勳剛好同姓 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 11:02:12 +0000",
+      "updated_at": "2026-12-10T11:02:12Z",
+      "updated_raw": "Thu, 10 Dec 2026 11:02:12 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:05bd2007ccf2b5f9dd9cd19807d22846b8ba9d46306df8289670f58a04bb6e51",
+      "title": "澎恰恰還債抖音賣水果，直播只有 62 人在看",
+      "url": "https://www.blocktempo.com/peng-chia-chia-debt-douyin-livestream-fruit-sales-62-viewers/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T10:55:03Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "即時新聞",
+        "台灣",
+        "廈門",
+        "抖音",
+        "林秉文",
+        "澎恰恰",
+        "超級夜總會"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570971",
+      "summary": "2020 年宣布負債 2.4 億元的資深藝人澎恰恰，近年到中國廈門做抖音直播帶貨還債。有網友在 Threads […] 〈 澎恰恰還債抖音賣水果，直播只有 62 人在看 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 10:55:03 +0000",
+      "updated_at": "2026-12-10T10:55:03Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:55:03 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:38e11a3e619ddb564a3f237558c4239c2e4485702a628a36d2d23f4bd68cdd4e",
+      "title": "Nvidia 季報稱台灣出貨「有可能」違反出口規定面臨大額罰款",
+      "url": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T10:32:00Z",
+      "authors": [
+        "INSIDE 硬塞的網路趨勢觀察"
+      ],
+      "categories": [
+        "NVIDIA",
+        "出口管制",
+        "半導體",
+        "技嘉",
+        "科技政策與法律"
+      ],
+      "guid": "https://www.inside.com.tw/article/43135-nvidia-10-q-taiwan-shipments-review-fines-reasonably-possible-material-megaspeed-sec-doj-commerce",
+      "summary": "Nvidia 12 月 9 日補交延後的 10-Q 財報，說明正檢視台灣部分受管制產品出貨是否符合美國規定，可能面臨的罰款屬重大，但目前無法估計損失，SEC、司法部與商務部也在調查 Megaspeed 等相關事項。",
+      "published_raw": "2026-12-10T18:32:00+08:00",
+      "updated_at": "2026-12-10T10:32:00Z",
+      "updated_raw": "2026-12-10T18:32:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a357ad030159a2bdde0a175d9a72472d7517a75a219b9342de1f6829b3a6c717",
+      "title": "首次突破千萬輛，中國汽車 1~11 月出口量年增 62.4%",
+      "url": "https://technews.tw/2026/12/10/china-auto-exports-exceed-10-million-up-62-percent/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T10:20:54Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "中南美洲",
+        "中國新能源汽車",
+        "中國觀察",
+        "中國電動車",
+        "內銷",
+        "內需市場",
+        "國際貿易",
+        "外銷",
+        "汽車科技",
+        "電動車"
+      ],
+      "guid": "https://technews.tw/?p=1664547",
+      "summary": "中國汽車工業協會最新統計資料顯示，今年 1~11 月中國汽車出口量達 1,030.3 萬輛，較去年同期成長 6 […]",
+      "published_raw": "Thu, 10 Dec 2026 10:20:54 +0000",
+      "updated_at": "2026-12-10T10:20:54Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:20:54 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:368c5445d18e419956310109d48ba6e14b67550c3124294d82a4b7164c51dcb9",
+      "title": "AI 衝擊真人劇，中國演員收入銳減日薪掉到 3,000 元",
+      "url": "https://technews.tw/2026/12/10/ai-impacts-live-action-chinese-actors-income-plummets/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T10:10:56Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 劇",
+        "AI 時代",
+        "中國觀察",
+        "人力資源",
+        "影視業",
+        "數位內容",
+        "演員",
+        "片酬"
+      ],
+      "guid": "https://technews.tw/?p=1664538",
+      "summary": "在短劇、AI 劇的競爭下，有中國演員透露自己片酬已從以往的日薪約人民幣數千元滑落至短劇時代的日薪 2,000 […]",
+      "published_raw": "Thu, 10 Dec 2026 10:10:56 +0000",
+      "updated_at": "2026-12-10T10:10:56Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:10:56 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b689fb0c5d136264b83f78fd07247452bb647b78414e99c599b242c37529fdae",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T10:10:33Z",
+      "authors": [
+        "janee"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50836021",
+      "summary": "Article URL: https://blog.cloudflare.com/1111-withdrawal-from-belgium/ Comments URL: https://news.ycombinator.com/item?id=50836021 Points: 194 # Comments: 114",
+      "published_raw": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "updated_at": "2026-12-10T10:10:33Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:10:33 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:44360f110571f1ba86b84b0ed35428afc62c83fa58678ab4e95ea96d1eaeedd4",
+      "title": "台灣大11月營收276.74 億元",
+      "url": "https://finance.technews.tw/2026/12/10/twm-3045-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T10:10:05Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/twm-3045-202611-financial-report/",
+      "summary": "台灣大（3045）今（10）日公布 11 月營收，達 276.74 億元，較 10 月成長 62.2%，較去年 […]",
+      "published_raw": "Thu, 10 Dec 2026 10:10:05 +0000",
+      "updated_at": "2026-12-10T10:10:05Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:10:05 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0f66fba6b339971988b6dae9dba93437cb3a7113dc4c02c413ad49884b904885",
+      "title": "漢唐11月營收90.96 億元",
+      "url": "https://finance.technews.tw/2026/12/10/uis-2404-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T10:10:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/uis-2404-202611-financial-report/",
+      "summary": "漢唐（2404）今（10）日公布 11 月營收，達 90.96 億元，較 10 月成長 -7.0%，較去年同期 […]",
+      "published_raw": "Thu, 10 Dec 2026 10:10:04 +0000",
+      "updated_at": "2026-12-10T10:10:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:10:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:9dcad0da1d9111e591ae808f5834b1199eedf7a1bf31b9dc38f4456c4a0ce463",
+      "title": "Why Postgres synchronous replication doesn't have to cost 3x",
+      "url": "https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T10:04:07Z",
+      "authors": [
+        "tee-es-gee"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50835970",
+      "summary": "Article URL: https://clickhouse.com/blog/why-postgres-synchronous-replication-doesnt-have-to-cost-3x Comments URL: https://news.ycombinator.com/item?id=50835970 Points: 9 # Comments: 1",
+      "published_raw": "Thu, 10 Dec 2026 10:04:07 +0000",
+      "updated_at": "2026-12-10T10:04:07Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:04:07 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:dd02f45412c343506010deec23cb656c98b6ae3f0b7029d2aa9b63e645876092",
+      "title": "把 AI 錄音放進耳機盒！Nothing Ear (note) ，美國售價 199 美元起，訂閱方案同步公布",
+      "url": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T10:03:00Z",
+      "authors": [
+        "INSIDE 硬塞的網路趨勢觀察"
+      ],
+      "categories": [
+        "3C產品",
+        "Nothing",
+        "人工智慧",
+        "耳機"
+      ],
+      "guid": "https://www.inside.com.tw/article/43134-nothing-ear-note-ai-recording-earbuds-case-super-mic-essential-subscription-199-usd",
+      "summary": "Nothing 發表首款生產力硬體 Ear (note)，耳機充電盒內建 Super Mic 與錄音鍵，搭配 Essential 應用程式產生逐字稿與摘要，美國以 199 美元起的組合價推出，並公布 Free、Pro、Unlimited 三種訂閱方案。",
+      "published_raw": "2026-12-10T18:03:00+08:00",
+      "updated_at": "2026-12-10T10:03:00Z",
+      "updated_raw": "2026-12-10T18:03:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ef8c0642793e27bc1f9c469047dd72beda187870ed43d83d79509418133478ab",
+      "title": "政院提修法回應公投，卓榮泰：續推低碳轉型核安管制",
+      "url": "https://technews.tw/2026/12/10/executive-yuan-amendments-referendum-cho-jung-tai-low-carbon-transition-nuclear-safety/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T10:00:37Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "氣候變遷因應法",
+        "淨零排放",
+        "淨零減碳",
+        "溫室氣體",
+        "環境基本法",
+        "環境科學",
+        "生態保育",
+        "科技政策"
+      ],
+      "guid": "https://technews.tw/?p=1664536",
+      "summary": "廢除非核家園公投通過。行政院長卓榮泰今天表示，為回應公投結果及產業帶動的電力需求，已提出相關修法，盼逐步達成溫 […]",
+      "published_raw": "Thu, 10 Dec 2026 10:00:37 +0000",
+      "updated_at": "2026-12-10T10:00:37Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:00:37 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c84c8ed3cccd8e3c942972fbe0529e8570a666988a7c4c48324ebfe679f8fd02",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T10:00:28Z",
+      "authors": [
+        "walterbell"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50835942",
+      "summary": "Article URL: https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/ Comments URL: https://news.ycombinator.com/item?id=50835942 Points: 32 # Comments: 25",
+      "published_raw": "Thu, 10 Dec 2026 10:00:28 +0000",
+      "updated_at": "2026-12-10T10:00:28Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:00:28 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7d4d75b91fb89142c0cd5060c1e5c45f378debcf20c5272a52241f609fa6e302",
+      "title": "Adobe FY26 營收 266.4 億美元，AI-first 營收逾 4.5 億美元，明年訂閱業務改分三類",
+      "url": "https://www.inside.com.tw/article/43133-adobe-fy26-ai-first-revenue-450-million-fy27-three-subscription-categories-creativity-productivity-cxo",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T10:00:00Z",
+      "authors": [
+        "INSIDE 硬塞的網路趨勢觀察"
+      ],
+      "categories": [
+        "adobe",
+        "人工智慧",
+        "財報"
+      ],
+      "guid": "https://www.inside.com.tw/article/43133-adobe-fy26-ai-first-revenue-450-million-fy27-three-subscription-categories-creativity-productivity-cxo",
+      "summary": "Adobe 財報這次改分類，最直接的效果是讓投資人看到每一塊業務各自的成長速度。Adobe 給的 FY27 指引已經把三類分開寫，Creativity 訂閱營收大致持平，Productivity 預期高個位數成長。",
+      "published_raw": "2026-12-10T18:00:00+08:00",
+      "updated_at": "2026-12-10T10:00:00Z",
+      "updated_raw": "2026-12-10T18:00:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a818543202979b8be4ccb7c6c3ffb29dfc98929e14c2511aa7e554f4e583eefe",
+      "title": "物聯智慧引進印度安防龍頭 Aditya Infotech為策略股東",
+      "url": "https://www.inside.com.tw/article/43143-Aditya%20Infotech",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T10:00:00Z",
+      "authors": [
+        "美通社"
+      ],
+      "categories": [
+        "AIoT",
+        "Physical AI",
+        "智慧安防",
+        "策略投資",
+        "資安",
+        "雲端服務"
+      ],
+      "guid": "https://www.inside.com.tw/article/43143-Aditya%20Infotech",
+      "summary": "物聯智慧（TUTK）與印度安防集團 AIL 策略結盟，整合軟硬體優勢拓展全球 AIoT 市場，加速雲端服務及 Physical AI 發展，建立從裝置到應用的完整生態體系。",
+      "published_raw": "2026-12-10T18:00:00+08:00",
+      "updated_at": "2026-12-10T10:00:00Z",
+      "updated_raw": "2026-12-10T18:00:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:43ec059105996bd589f1ff44b0eda4680a3e6ff83c5b358ec4a6089eb6683fe7",
+      "title": "不想被 LINE 收集使用資料，動手檢查 4 項隱私與廣告設定",
+      "url": "https://infosecu.technews.tw/2026/12/10/privacy-and-ad-personalization-settings-on-line/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T09:49:20Z",
+      "authors": [
+        "陳 冠榮"
+      ],
+      "categories": [
+        "LINE 官方帳號",
+        "LINE 相簿",
+        "Line",
+        "app",
+        "數位廣告",
+        "社群",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1664526",
+      "summary": "近來，社群平台掀起一波 LINE 隱私設定的討論，例如有關 LINE 相簿項目資訊、網站活動紀錄與 LINE […]",
+      "published_raw": "Thu, 10 Dec 2026 09:49:20 +0000",
+      "updated_at": "2026-12-10T09:49:20Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:49:20 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:02fa09306474b15f9aa65a74e4d4b6c98947011ebd42051b2b13ffeba133f670",
+      "title": "當 AI 算力走向邊緣端，為什麼機器人仍然需要雲端？AWS 解讀 Physical AI 商機",
+      "url": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T09:43:00Z",
+      "authors": [
+        "Sisley"
+      ],
+      "categories": [
+        "AWS",
+        "實體 AI",
+        "數位模擬",
+        "晶片",
+        "機器人",
+        "邊緣運算",
+        "雲端"
+      ],
+      "guid": "https://www.inside.com.tw/article/43141-aws-reinvent-2026-physical-ai-cloud-edge-computing",
+      "summary": "隨著 AI 從數位世界走向物理世界，許多即時運算需求將轉移至邊緣端，但機器人的模型開發、模擬測試、持續學習，以及大規模部署的成本考量，仍可能為雲端服務業者創造新的成長動能。",
+      "published_raw": "2026-12-10T17:43:00+08:00",
+      "updated_at": "2026-12-10T09:43:00Z",
+      "updated_raw": "2026-12-10T17:43:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0c1957746d2956098187374838e44f0210ee85ed57e7f2574605ceec9a8fb4ef",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T09:37:38Z",
+      "authors": [
+        "mark_undoio"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50835779",
+      "summary": "Article URL: https://flit.bike/stolen-ebike-recovery-the-flit-way/ Comments URL: https://news.ycombinator.com/item?id=50835779 Points: 29 # Comments: 22",
+      "published_raw": "Thu, 10 Dec 2026 09:37:38 +0000",
+      "updated_at": "2026-12-10T09:37:38Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:37:38 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5022fe1a15482e122b1396a82bdbcc579ac12150cb925ef92ea5e1dd0e445d3f",
+      "title": "台股從高點跌掉兩成，Threads 問：全職做股票的人怎麼過？",
+      "url": "https://www.blocktempo.com/threads-full-time-traders-taiwan-stocks-slump-replies-camping-mansion/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T09:27:48Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "THREADS",
+        "加權指數",
+        "台灣",
+        "台灣股市",
+        "證交所",
+        "金融市場"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570947",
+      "summary": "一名網友 12 月 8 日在 Threads 發文，好奇全職做股票的人這幾個月怎麼度過，不到兩天累積 3,15 […] 〈 台股從高點跌掉兩成，Threads 問：全職做股票的人怎麼過？ 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 09:27:48 +0000",
+      "updated_at": "2026-12-10T09:27:48Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:27:48 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5ee2a24703ce9c8aab3057ce01bfeb8557bac6108a549a2e563f1767bd497b40",
+      "title": "比特幣跌破 5 萬，Michael Burry 說是老鼠藥、很可笑",
+      "url": "https://www.blocktempo.com/michael-burry-bitcoin-rat-poison-laughable-valuation-shorts-cybersecurity-stocks/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T09:25:17Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "Build-A-Bear",
+        "Charlie Munger",
+        "Michael Burry",
+        "Palo Alto Networks",
+        "市場分析",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570962",
+      "summary": "「大賣空」投資人 Michael Burry 12 月 5 日在 X 上稱比特幣是「老鼠藥」，說它也許正被恐慌 […] 〈 比特幣跌破 5 萬，Michael Burry 說是老鼠藥、很可笑 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 09:25:17 +0000",
+      "updated_at": "2026-12-10T09:25:17Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:25:17 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3485c50b11b4731a045a09166a7680177c4b0e2db62ad9d1776e8db68f905445",
+      "title": "聯發科11月營收月增30.0%",
+      "url": "https://finance.technews.tw/2026/12/10/mtk-2454-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T09:10:02Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/mtk-2454-202611-financial-report/",
+      "summary": "聯發科（2454）公布 11 月合併營收 715.05 億元，較上（10）月成長 30.0%，與去年同期相比為 […]",
+      "published_raw": "Thu, 10 Dec 2026 09:10:02 +0000",
+      "updated_at": "2026-12-10T09:10:02Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:10:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5885c3440739d97c9a0f46625102828dd95be4d0725dbdd0c5948996e6914f20",
+      "title": "台灣 102 歲人瑞身家 8 億要娶看護！家屬衝醫院搶人，一審判拘役",
+      "url": "https://www.blocktempo.com/taipei-court-centenarian-caregiver-marriage-family-hospital-scuffle-detention-ruling/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T09:08:33Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "即時新聞",
+        "台北地檢署",
+        "台北地院",
+        "台灣",
+        "監護宣告",
+        "過失傷害",
+        "馬偕醫院"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570920",
+      "summary": "102 歲王姓人瑞身家約 8 億元，今年 1 月與照顧他多年的賴姓看護登記結婚。2 月家屬在台北馬偕醫院把人帶 […] 〈 台灣 102 歲人瑞身家 8 億要娶看護！家屬衝醫院搶人，一審判拘役 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 09:08:33 +0000",
+      "updated_at": "2026-12-10T09:08:33Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:08:33 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ab36066d50c578e9e42770aeb46d662e1d85503c9b381dffe8af89de0b421589",
+      "title": "需求確定了，誰來付錢？｜財報解剖： Broadcom 博通 (AVGO)｜26年12月",
+      "url": "https://www.fomosoc.com/p/broadcom-avgo2612",
+      "source_feed_ids": [
+        "fomo-soc"
+      ],
+      "published_at": "2026-12-10T09:07:24Z",
+      "authors": [
+        "KP@FOMOSoc"
+      ],
+      "categories": [],
+      "guid": "https://www.fomosoc.com/p/broadcom-avgo2612",
+      "summary": "12月9日，美國聯準會升息一碼，將利率調高至 4.00% 到 4.25%，並暗示 2027 年可能再升息兩次。",
+      "published_raw": "Thu, 10 Dec 2026 09:07:24 GMT",
+      "updated_at": "2026-12-10T09:07:24Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:07:24 GMT",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8e158dbd860deaaeb88e6f7bbdaade2ea420ba40dbdb06ba58647dacbf628db8",
+      "title": "德州 1000 萬美元比特幣儲備剩一半，議員：拿稅金去賭博",
+      "url": "https://www.blocktempo.com/texas-strategic-bitcoin-reserve-ibit-loses-half-value-lawmakers-clash/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T09:03:03Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "Brian Harrison",
+        "IBIT",
+        "戰略比特幣儲備",
+        "比特幣",
+        "美國",
+        "美國德州",
+        "貝萊德"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570923",
+      "summary": "德州 2025 年撥 1,000 萬美元設立全美第一個實際出資的州級比特幣儲備，資金全數買進貝萊德比特幣 ET […] 〈 德州 1000 萬美元比特幣儲備剩一半，議員：拿稅金去賭博 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 09:03:03 +0000",
+      "updated_at": "2026-12-10T09:03:03Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:03:03 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4db22175ae91d6fdb63980119a509d40a43c03a2149e6d527eeee5d3a58ff50b",
+      "title": "PTT 鄉民做出「韭菜森林公園」，股板盤中推文變像素小人",
+      "url": "https://www.blocktempo.com/ptt-stock-board-leek-forest-park-pixel-chat-website-taiwan/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T09:00:47Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "PTT",
+        "加權指數",
+        "台灣",
+        "大安森林公園",
+        "金融市場",
+        "韭菜森林公園"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570912",
+      "summary": "PTT 股板網友 Bosantissue 12 月 10 日公開自製網站「韭菜森林公園」，把股板「盤中閒聊」推 […] 〈 PTT 鄉民做出「韭菜森林公園」，股板盤中推文變像素小人 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 09:00:47 +0000",
+      "updated_at": "2026-12-10T09:00:47Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:00:47 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cdb958ef182304405a95acb652025069b6dac98ba4f2c8b564b3a7380ce732b8",
+      "title": "宜特11月營收4.31 億元",
+      "url": "https://finance.technews.tw/2026/12/10/ist-3289-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T09:00:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/ist-3289-202611-financial-report/",
+      "summary": "宜特（3289）今（10）日公布 11 月營收，達 4.31 億元，較 10 月成長 19.5%，較去年同期成 […]",
+      "published_raw": "Thu, 10 Dec 2026 09:00:04 +0000",
+      "updated_at": "2026-12-10T09:00:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 09:00:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:74463d58f103ba94f5a43f9802a8f58557ea84a8aeb479ad551fb9486bed0cca",
+      "title": "實測 Muse 台灣版：購物比價、訂房、查高鐵都通",
+      "url": "https://www.blocktempo.com/muse-taiwan-test-nine-partners-searchable-only-klook-agoda-integrated/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-10T08:59:53Z",
+      "authors": [
+        "Joe"
+      ],
+      "categories": [
+        "AI",
+        "AI 代理",
+        "Agoda",
+        "Klook",
+        "Meta",
+        "Muse",
+        "台灣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=570882",
+      "summary": "北篇用免費帳號請 Muse 實際跑了 7 個查詢任務：名單上的服務都查得到結果，連不在名單上的高鐵也行，差別在 […] 〈 實測 Muse 台灣版：購物比價、訂房、查高鐵都通 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Thu, 10 Dec 2026 08:59:53 +0000",
+      "updated_at": "2026-12-10T08:59:53Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:59:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5170881ab11510ffd06d99593bae01efcab61de25fcbd5b2b9dd874aebf074a5",
+      "title": "宣德11月營收20.49 億元",
+      "url": "https://finance.technews.tw/2026/12/10/speed-tech-5457-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:50:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/speed-tech-5457-202611-financial-report/",
+      "summary": "宣德（5457）今（10）日公布 11 月營收，達 20.49 億元，較 10 月成長 7.9%，較去年同期成 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:50:04 +0000",
+      "updated_at": "2026-12-10T08:50:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:50:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2894447bbe2471163f01ca6af9a8c25dff6bfd4beea4b27faacadfdb4c4e5257",
+      "title": "撼訊11月營收月增47.1%",
+      "url": "https://finance.technews.tw/2026/12/10/tul-6150-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:40:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/tul-6150-202611-financial-report/",
+      "summary": "撼訊（6150）公布 11 月合併營收 11.72 億元，較上（10）月成長 47.1%，與去年同期相比為年增 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:40:04 +0000",
+      "updated_at": "2026-12-10T08:40:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:40:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:d825d09740466de9cd6d985eeb9b1c758508aee626ab5b55704b31f4abbc0d2a",
+      "title": "Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+      "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T08:34:00Z",
+      "authors": [
+        "romania1"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50835309",
+      "summary": "Article URL: https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/ Comments URL: https://news.ycombinator.com/item?id=50835309 Points: 32 # Comments: 8",
+      "published_raw": "Thu, 10 Dec 2026 08:34:00 +0000",
+      "updated_at": "2026-12-10T08:34:00Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:34:00 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:28ab0fec1b9a9ec91ad2b919f80887b00d5cc4457767bf2df6362f7dbce5db0b",
+      "title": "中國送四隻小鼠上太空，完成全球首次軌道「無線腦機介面」實驗",
+      "url": "https://technews.tw/2026/12/10/china-sends-mice-space-wireless-brain-monitoring/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:30:42Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "中國觀察",
+        "壓力",
+        "太空軌道",
+        "小鼠實驗",
+        "微重力",
+        "生物科技",
+        "睡眠",
+        "神經活動",
+        "腦機介面",
+        "航太科技",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1664427",
+      "summary": "據《南華早報》（SCMP）報導，中國將四隻小鼠送入太空軌道，研究微重力對大腦的影響；其中兩隻植入無線腦機介面， […]",
+      "published_raw": "Thu, 10 Dec 2026 08:30:42 +0000",
+      "updated_at": "2026-12-10T08:30:42Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:30:42 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bdfb17a783edf798833422ae043edd7b855497b564d6741e6fc5358250723c43",
+      "title": "瀚宇博11月營收月增4.0%",
+      "url": "https://finance.technews.tw/2026/12/10/hsb-5469-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:30:05Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/hsb-5469-202611-financial-report/",
+      "summary": "瀚宇博（5469）公布 11 月合併營收 87.17 億元，較上（10）月成長 4.0%，與去年同期相比為年增 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:30:05 +0000",
+      "updated_at": "2026-12-10T08:30:05Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:30:05 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1fb72264f7806459df3face6a111c438bfab9693bf5f0bd67142e23e83a37666",
+      "title": "美國國會將為 T-7A 紅鷹設三項門檻，空軍學員上機時程要再延後",
+      "url": "https://technews.tw/2026/12/10/us-congress-set-3-more-restrictions-on-t-7-trainer/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:23:10Z",
+      "authors": [
+        "Alan Chen"
+      ],
+      "categories": [
+        "2027 國防授權法案",
+        "T-7 紅鷹式",
+        "美國空軍",
+        "航太科技",
+        "軍事科技"
+      ],
+      "guid": "https://technews.tw/?p=1664471",
+      "summary": "美國參、眾兩院近日各自公布的 2027 財年《國防授權法案》（NDAA）草案，都納入限制飛行學員操作波音 T- […]",
+      "published_raw": "Thu, 10 Dec 2026 08:23:10 +0000",
+      "updated_at": "2026-12-10T08:23:10Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:23:10 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5b404ceae3122ff7e9ce41e6bbe1bcf8030447e0ed18b82766127c7a482829b3",
+      "title": "Gartner：多功能機器人 2029 年將超越單功能機器人，成智慧機器人市場最大宗",
+      "url": "https://finance.technews.tw/2026/12/10/gartner-robot-future-is-polyfunctional/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:20:52Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "人型機器人",
+        "單功能機器人",
+        "多功能機器人",
+        "實體 AI",
+        "機器人",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1664416",
+      "summary": "研究機構 Gartner 預估，智慧機器人市場營收 2027 年將達 540 億美元，多功能機器人將在 202 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:20:52 +0000",
+      "updated_at": "2026-12-10T08:20:52Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:20:52 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0ae122a78bfeb9f5bc31f28f83e14dbb9a86afcf5933afa3e4b08092728f93df",
+      "title": "志超11月營收月減1.6%",
+      "url": "https://finance.technews.tw/2026/12/10/tpt-8213-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:20:12Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/tpt-8213-202611-financial-report/",
+      "summary": "志超（8213）公布 11 月合併營收 22.90 億元，較上（10）月成長 -1.6%，與去年同期相比為年增 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:20:12 +0000",
+      "updated_at": "2026-12-10T08:20:12Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:20:12 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:89ce593d73a7cdcb42e8215894742d6e18c70b742744978525ef5d451a715d2f",
+      "title": "科嘉-KY11月營收1.60 億元",
+      "url": "https://finance.technews.tw/2026/12/10/ko-ja-5215-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:20:07Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/ko-ja-5215-202611-financial-report/",
+      "summary": "科嘉-KY（5215）今（10）日公布 11 月營收，達 1.60 億元，較 10 月成長 5.7%，較去年同 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:20:07 +0000",
+      "updated_at": "2026-12-10T08:20:07Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:20:07 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cc3fd60647faa649025756c309528eba1f2741592cfe1d6286bf179f66934aa5",
+      "title": "中華電11月營收月減1.7%",
+      "url": "https://finance.technews.tw/2026/12/10/cht-2412-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:20:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/cht-2412-202611-financial-report/",
+      "summary": "中華電（2412）公布 11 月合併營收 233.44 億元，較上（10）月成長 -1.7%，與去年同期相比為 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:20:04 +0000",
+      "updated_at": "2026-12-10T08:20:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:20:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c7f15d9aa9a365e5f5c0842eec037f5f9578cb8beed494ded63e573709a447e4",
+      "title": "不只得擔心烙印，OLED 電視長期使用還可能出現面板邊緣劣化",
+      "url": "https://technews.tw/2026/12/10/oled-edge-rot/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:16:30Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "OLED 電視",
+        "烙印",
+        "科技生活",
+        "電視",
+        "面板",
+        "面板邊緣劣化"
+      ],
+      "guid": "https://technews.tw/?p=1664459",
+      "summary": "OLED 電視憑藉高對比度、出色色彩表現及廣視角等優勢，成為不少追求畫質的消費者首選。隨著面板技術及散熱設計持 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:16:30 +0000",
+      "updated_at": "2026-12-10T08:16:30Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:16:30 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b6d72d7f221fe26f94e3ac3bee3bc8f1c4252a20634bc57d076f62de70503cda",
+      "title": "福斯前執行長：部分中國車廠恐撐不過價格戰，五年後「車價值近乎零」",
+      "url": "https://technews.tw/2026/12/10/chinese-evs-could-be-practically-worthless-in-five-years/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:10:32Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "中國品牌",
+        "中國車廠",
+        "國際貿易",
+        "折舊",
+        "比亞迪",
+        "汽車科技",
+        "電動車"
+      ],
+      "guid": "https://technews.tw/?p=1664412",
+      "summary": "福斯集團前執行長赫伯特·迪斯（Herbert Diess）警告歐洲消費者，部分中國車廠可能撐不過價格戰，一旦車 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:10:32 +0000",
+      "updated_at": "2026-12-10T08:10:32Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:10:32 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cabee1ffdea56ea3d2cba6820c9707285c663e118b6bfb42519dbf790f01f54f",
+      "title": "康控-KY11月營收2.34 億元",
+      "url": "https://finance.technews.tw/2026/12/10/concraft-4943-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:10:07Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/concraft-4943-202611-financial-report/",
+      "summary": "康控-KY（4943）今（10）日公布 11 月營收，達 2.34 億元，較 10 月成長 21.3%，較去年 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:10:07 +0000",
+      "updated_at": "2026-12-10T08:10:07Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:10:07 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ade57367f34ae39aa5b9a11f9c6c064820251bd4ac0179e66edd32f91b7a5cf8",
+      "title": "和碩11月營收1,341.02 億元",
+      "url": "https://finance.technews.tw/2026/12/10/pegatron-4938-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:10:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/pegatron-4938-202611-financial-report/",
+      "summary": "和碩（4938）今（10）日公布 11 月營收，達 1,341.02 億元，較 10 月成長 -28.7%，較 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:10:04 +0000",
+      "updated_at": "2026-12-10T08:10:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:10:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6a308bda340b991a4590be9b21fbdc5232ec1a5952cf2cf092504b587d242538",
+      "title": "遠傳11月營收112.12 億元",
+      "url": "https://finance.technews.tw/2026/12/10/far-eastone-4904-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:10:03Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/far-eastone-4904-202611-financial-report/",
+      "summary": "遠傳（4904）今（10）日公布 11 月營收，達 112.12 億元，較 10 月成長 -3.5%，較去年同 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:10:03 +0000",
+      "updated_at": "2026-12-10T08:10:03Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:10:03 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:dbf7a7e6f18715c8f0524275c739f8bcc0031b79018d2abc8060b0322245a655",
+      "title": "仁寶量子運算新進展 從模擬邁向真實量子電腦驗證",
+      "url": "https://www.cna.com.tw/news/afe/202612100207.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-10T08:09:53Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-10/202612100207",
+      "summary": "（中央社記者吳家豪台北10日電）代工廠仁寶今天宣布量子運算技術研發取得新進展，自主開發的CGA-QX量子應用平台，已從繪圖處理器（GPU）加速模擬延伸至真實量子硬體執行，運用輝達CUDA-Q軟體平台，經由IQM Resonance雲端服務存取IQM超導量子處理器，仁寶展現量子與傳統運算整合的技術成果。",
+      "published_raw": "Thu, 10 Dec 2026 16:09:53 +0800",
+      "updated_at": "2026-12-10T08:09:53Z",
+      "updated_raw": "Thu, 10 Dec 2026 16:09:53 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7e287fbc13f2d8baddaf70090ff1de48696133c71b0304d82b9a26cf907fa68a",
+      "title": "太陽系正處於兩個星際雲交界，IMAP 探測器發現太陽圈邊緣新結構",
+      "url": "https://technews.tw/2026/12/10/imap-filament-structure-solar-system-heliosphere/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:08:34Z",
+      "authors": [
+        "Emma stein"
+      ],
+      "categories": [
+        "IMAP",
+        "天文",
+        "太陽圈",
+        "太陽系",
+        "太陽系邊界",
+        "日球層",
+        "自然科學",
+        "航太科技"
+      ],
+      "guid": "https://technews.tw/?p=1664425",
+      "summary": "我們看見數億光年外絢爛星系，卻未摸透太陽系邊緣詳細樣貌，NASA 星際測繪與加速探測器（IMAP）便為補足這塊 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:08:34 +0000",
+      "updated_at": "2026-12-10T08:08:34Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:08:34 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5a16cc5440773a03b42d165297f6ae81d0838c874e57bee97d76ae55436f534d",
+      "title": "大啖 AI 無人化與智慧零售商機！普達系統 12/11 以底價 20.9 元競拍",
+      "url": "https://finance.technews.tw/2026/12/10/panel-pc/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:02:13Z",
+      "authors": [
+        "姚 惠茹"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "IoT 物聯網",
+        "仁寶",
+        "國際貿易",
+        "普達系統",
+        "智慧零售",
+        "證券",
+        "財經",
+        "電子商務"
+      ],
+      "guid": "https://technews.tw/?p=1660934",
+      "summary": "普達系統為配合上櫃前公開承銷作業，預計 2026 年 12 月 29 日掛牌上櫃，本次公開承銷預計對外競價拍賣 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:02:13 +0000",
+      "updated_at": "2026-12-10T08:02:13Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:02:13 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:d2bfe9f6689326b3221c54f6bd90c5ba038463470937c8be272fe532e7c9601b",
+      "title": "Anthropic 推出 Claude Explore 頁面，讓團隊取用同事打造的 AI 小工具",
+      "url": "https://technews.tw/2026/12/10/anthropics-new-explore-page-turns-claude-into-a-showroom-for-homemade-ai-apps/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T08:00:55Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Anthropic",
+        "Artifacts",
+        "Claude",
+        "Explore"
+      ],
+      "guid": "https://technews.tw/?p=1664401",
+      "summary": "人工智慧（AI）新創 Anthropic 美國時間 9 日宣布，Claude 推出「Explore」頁面，讓使 […]",
+      "published_raw": "Thu, 10 Dec 2026 08:00:55 +0000",
+      "updated_at": "2026-12-10T08:00:55Z",
+      "updated_raw": "Thu, 10 Dec 2026 08:00:55 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6287b4f2e0bee8d9a2752f5e93f8fe4bd94c36dbeb730f729e9278f76900288d",
+      "title": "5G 應用尚未全面普及，美國已開始為 6G 造勢",
+      "url": "https://finance.technews.tw/2026/12/10/usa-6g/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:56:50Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "6G",
+        "Physical AI",
+        "實體 AI",
+        "數位通訊",
+        "科技生活",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1664431",
+      "summary": "全球 5G 網路商用至今不過數年，部分市場甚至才剛開始推動 5G 獨立組網（Standalone，SA）服務， […]",
+      "published_raw": "Thu, 10 Dec 2026 07:56:50 +0000",
+      "updated_at": "2026-12-10T07:56:50Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:56:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0fd076bf2d5d5ff0f6eccc4b5bb0e95313b1db454b3789a5d4304edd8963a0d6",
+      "title": "最薄 iPhone 恐成絕響，爆料指 iPhone Air 系列可能在第二代畫下句點",
+      "url": "https://technews.tw/2026/12/10/iphone-air-3-could-get-cancelled-ending-apples-super-slim-iphone-experiment-early/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:50:35Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "Apple",
+        "iPhone",
+        "iPhone Air",
+        "手機",
+        "智慧手機",
+        "蘋果"
+      ],
+      "guid": "https://technews.tw/?p=1664408",
+      "summary": "微博爆料帳號「定焦數碼」（Fixed Focus Digital）指稱，蘋果（Apple）在 2027 與 2 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:50:35 +0000",
+      "updated_at": "2026-12-10T07:50:35Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:50:35 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f95cb667607f11256f83c7d2e4b8cca91d3f0bdc130b994af6582f051f46f028",
+      "title": "澳洲兒少社媒禁令實施週年，當局坦言成效不彰將加強執法",
+      "url": "https://technews.tw/2026/12/10/australias-social-media-ban-turns-one-but-most-teens-are-still-online/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:40:52Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "數位內容",
+        "澳洲",
+        "社群",
+        "社群媒體",
+        "網路"
+      ],
+      "guid": "https://technews.tw/?p=1664400",
+      "summary": "澳洲針對 16 歲以下兒少實施全球首創的社群媒體禁令，今天屆滿一週年。澳洲政府表示，禁令已開始發揮作用，並承諾 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:40:52 +0000",
+      "updated_at": "2026-12-10T07:40:52Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:40:52 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:96f45c622b06050d092f38303e8c55679ae6b98a7ab1d0e1fb24efc38170e556",
+      "title": "法預算僵局再掀債市賣壓 法債殖利率走高",
+      "url": "https://finance.technews.tw/2026/12/10/france-budget-standoff-fuels-fresh-bond-sell-off/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:30:33Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "公債殖利率",
+        "國際貿易",
+        "法國",
+        "法國經濟",
+        "財政赤字",
+        "財經",
+        "通膨",
+        "金融政策"
+      ],
+      "guid": "https://technews.tw/?p=1664346",
+      "summary": "法國再現預算僵局，總理援引憲法條款推動壓縮赤字的預算案，卻面臨左翼政黨反彈；投資人對法國財政狀況的疑慮轉濃，法 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:30:33 +0000",
+      "updated_at": "2026-12-10T07:30:33Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:30:33 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7eec0f6bdfe95b3dc419ccc9901e8c0621426cc7c2484eaa675558d362aec87c",
+      "title": "美國聯準會鷹式升息，中經院連賢明：台灣央行壓力增加",
+      "url": "https://finance.technews.tw/2026/12/10/us-fed-hawkish-hikes-taiwan-central-bank-pressure/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:20:30Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "CPI",
+        "Fed",
+        "升息",
+        "台灣",
+        "國際金融",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1664365",
+      "summary": "美國聯準會（Fed）升息 1 碼，預期明年仍將升息，釋放鷹派訊號。中經院院長連賢明表示，主要央行都在升息，台灣 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:20:30 +0000",
+      "updated_at": "2026-12-10T07:20:30Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:20:30 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8d4fcb80523cebe45c5f0bbd60cacfed2dfb4e5634267c1580dbd4ead631f333",
+      "title": "SEALSQ 攜手德儀攻後量子加密商機、盤後飆近 18%",
+      "url": "https://infosecu.technews.tw/2026/12/10/sealsq-texas-instruments-post-quantum-cryptography-shares-surge/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:10:11Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "SEALSQ",
+        "半導體",
+        "後量子密碼",
+        "德州儀器",
+        "財經",
+        "資訊安全",
+        "量子電腦"
+      ],
+      "guid": "https://technews.tw/?p=1664292",
+      "summary": "隨著美國政府加速推動後量子密碼技術（Post-Quantum Cryptography，PQC）轉型，專注後量 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:10:11 +0000",
+      "updated_at": "2026-12-10T07:10:11Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:10:11 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ecf6b1d1ca61cc0965b9fc3c9e9c27dcb56848925eda6c215003232560f31a62",
+      "title": "大毅11月營收5.11 億元",
+      "url": "https://finance.technews.tw/2026/12/10/ta-i-2478-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:10:02Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/ta-i-2478-202611-financial-report/",
+      "summary": "大毅（2478）今（10）日公布 11 月營收，達 5.11 億元，較 10 月成長 -10.1%，較去年同期 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:10:02 +0000",
+      "updated_at": "2026-12-10T07:10:02Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:10:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cb1cb4061aadb59d4f47a4e2566ab4f999e47f473f566dabdf488fa73440c334",
+      "title": "東生華今年前三季每股賺 4.84 元！老花眼藥水預計明年下半年取證",
+      "url": "https://finance.technews.tw/2026/12/10/presbyopia-eye-drops/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:06:46Z",
+      "authors": [
+        "姚 惠茹"
+      ],
+      "categories": [
+        "中樞神經罕病",
+        "東生華",
+        "生物科技",
+        "老花眼藥水",
+        "財報",
+        "財經",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1659566",
+      "summary": "東生華今日舉辦法說會，2026 年前三季合併營收 11.74 億元，年增 20%；營業利益 2.76 億元，年 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:06:46 +0000",
+      "updated_at": "2026-12-10T07:06:46Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:06:46 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e711cf95c090c60e55276532f7571c933eaab2dd13633dfe08b68a7ce4ae3590",
+      "title": "願花 65 萬元在世界遺產完婚嗎？英國巨石陣 2027 年限時開放 4 場民事婚禮",
+      "url": "https://technews.tw/2026/12/10/weddings-at-stonehenge/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:00:45Z",
+      "authors": [
+        "Cindy An"
+      ],
+      "categories": [
+        "世界遺產",
+        "古蹟",
+        "婚禮",
+        "巨石陣",
+        "環境科學",
+        "科技趣聞",
+        "結婚",
+        "自然科學",
+        "英國"
+      ],
+      "guid": "https://technews.tw/?p=1664288",
+      "summary": "英格蘭遺產協會（English Heritage）宣布，英國著名史前世界遺產「巨石陣」（Stonehenge） […]",
+      "published_raw": "Thu, 10 Dec 2026 07:00:45 +0000",
+      "updated_at": "2026-12-10T07:00:45Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:00:45 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a087fc1d006b6eae64b57f35024c49e2882673cc98c65e128f6e224372bf523e",
+      "title": "聯發科整合台積電 CoWoS-L 與英特爾 EMIB 技術，AI 晶片封裝進入成本與良率競賽",
+      "url": "https://technews.tw/2026/12/10/mediatek-integrates-tsmcs-cowos-l-and-intels-emib-technologies/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:00:40Z",
+      "authors": [
+        "Atkinson"
+      ],
+      "categories": [
+        "CoWoS-L",
+        "EMIB",
+        "Google",
+        "HBM",
+        "IC 設計",
+        "IC設計",
+        "先進封裝",
+        "半導體",
+        "台積電",
+        "封裝測試",
+        "晶片",
+        "聯發科",
+        "英特爾",
+        "處理器"
+      ],
+      "guid": "https://technews.tw/?p=1664373",
+      "summary": "外媒報導，IC 設計龍頭聯發科近期提交一項美國專利申請，提出將台積電 CoWoS-L 與英特爾 EMIB（Em […]",
+      "published_raw": "Thu, 10 Dec 2026 07:00:40 +0000",
+      "updated_at": "2026-12-10T07:00:40Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:00:40 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c9cd0d14ea788ea12095504a62b2364c55b7c3b2d083d673d3aaa8f11e5cd960",
+      "title": "矽力*-KY11月營收26.07 億元",
+      "url": "https://finance.technews.tw/2026/12/10/silergy-6415-202611-financial-report/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T07:00:04Z",
+      "authors": [
+        "TechNews 財報助手"
+      ],
+      "categories": [
+        "財報快訊"
+      ],
+      "guid": "https://technews.tw/2026/12/10/silergy-6415-202611-financial-report/",
+      "summary": "矽力*-KY（6415）今（10）日公布 11 月營收，達 26.07 億元，較 10 月成長 11.4%，較 […]",
+      "published_raw": "Thu, 10 Dec 2026 07:00:04 +0000",
+      "updated_at": "2026-12-10T07:00:04Z",
+      "updated_raw": "Thu, 10 Dec 2026 07:00:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f74a42f14164c2296b929a5b570350dc308f34504b5c08ba293d09251fc84394",
+      "title": "iPhone 20 Pro 設計再曝光，傳鈦金屬機身回歸、全螢幕還得等等",
+      "url": "https://technews.tw/2026/12/10/iphone-20-pro-rendering/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T06:57:36Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "Apple",
+        "iPhone",
+        "iPhone 20 Pro",
+        "全螢幕 iPhone",
+        "材料、設備",
+        "蘋果",
+        "鈦金屬"
+      ],
+      "guid": "https://technews.tw/?p=1664379",
+      "summary": "2027 年適逢 iPhone 問世 20 週年，外界普遍預期蘋果將藉此推出具備全新設計的紀念機款。不過，據爆 […]",
+      "published_raw": "Thu, 10 Dec 2026 06:57:36 +0000",
+      "updated_at": "2026-12-10T06:57:36Z",
+      "updated_raw": "Thu, 10 Dec 2026 06:57:36 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:02cd1a676b5c15099a095b4eae307c52ea4efccc31cabe07f845110673bceaeb",
+      "title": "核融合技術百家爭鳴，磁鏡技術突破 2,300 萬度",
+      "url": "https://technews.tw/2026/12/10/nuclear-fusion-magnetic-mirror-technology-23-million-degrees/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T06:56:39Z",
+      "authors": [
+        "蘇 子芸"
+      ],
+      "categories": [
+        "托卡馬克",
+        "核能",
+        "核融合",
+        "磁鏡",
+        "能源科技"
+      ],
+      "guid": "https://technews.tw/?p=1664207",
+      "summary": "美國核融合開發商 Realta Fusion 於 9 日宣布，與威斯康辛大學麥迪遜分校共同運作的高溫超導軸對稱 […]",
+      "published_raw": "Thu, 10 Dec 2026 06:56:39 +0000",
+      "updated_at": "2026-12-10T06:56:39Z",
+      "updated_raw": "Thu, 10 Dec 2026 06:56:39 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4fe9aa0fbc8f020225df4939cbd41723a365829ef273093efe21946ae9467643",
+      "title": "先進製程新品放量、成熟製程漲價生效，3Q26 全球前十大晶圓代工產值季增 13.9%",
+      "url": "https://technews.tw/2026/12/10/top-10-global-foundries-see-revenue-rise-over-13-in-3q26/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-10T06:55:49Z",
+      "authors": [
+        "TechNews"
+      ],
+      "categories": [
+        "三星",
+        "世界先進",
+        "中芯國際",
+        "先進製程",
+        "力積電",
+        "半導體",
+        "台積電",
+        "晶圓",
+        "晶圓代工",
+        "聯電"
+      ],
+      "guid": "https://technews.tw/?p=1664287",
+      "summary": "根據 TrendForce 最新晶圓代工產業研究，2026 年第三季全球前十大晶圓代工廠總產值成長至 609. […]",
+      "published_raw": "Thu, 10 Dec 2026 06:55:49 +0000",
+      "updated_at": "2026-12-10T06:55:49Z",
+      "updated_raw": "Thu, 10 Dec 2026 06:55:49 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ec0e4eb34b5bb8f6ae2eea07b92ef2949d24517aab9d6db6984bb03f8c73572c",
+      "title": "微軟總裁示警AI模型恐失控 「神經語」令人類難以理解",
+      "url": "https://www.cna.com.tw/news/ait/202612100161.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-10T06:40:15Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-10/202612100161",
+      "summary": "（中央社舊金山9日綜合外電報導）全球軟體業巨擘微軟（Microsoft）總裁史密斯（Brad Smith）警告，部分人工智慧（AI）模型開始使用人類難懂的語言「神經語」溝通，各國政府與產業界必須採取行動，避免人類失去對AI發展的掌控。",
+      "published_raw": "Thu, 10 Dec 2026 14:40:15 +0800",
+      "updated_at": "2026-12-10T06:40:15Z",
+      "updated_raw": "Thu, 10 Dec 2026 14:40:15 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ae42f80b86ceb85069d2ab56d7bbbc85f7436512b06955c1361053da5b55cd0a",
+      "title": "傳南韓最大海外併購！三星電子 145 億美元全現金收購 Modexus，瞄準全球資料中心冷卻市場",
+      "url": "https://www.inside.com.tw/article/43140-samsung-modexus-acquisition-data-center-cooling",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T06:21:00Z",
+      "authors": [
+        "Claire"
+      ],
+      "categories": [
+        "Modexus",
+        "三星電子",
+        "人工智慧",
+        "併購",
+        "投資",
+        "暖通空調",
+        "資料中心冷卻"
+      ],
+      "guid": "https://www.inside.com.tw/article/43140-samsung-modexus-acquisition-data-center-cooling",
+      "summary": "三星電子 12 月 8 日宣布以每股 267.35 美元現金收購 Modexus（前身是美國散熱廠 Modine），股權價值約 145 億美元，全數用手上現金支付，交易不附融資條件。本文從 Modexus 資料中心營收單季年增 95% 的財報數字，加上三星前一年收購 FläktGroup 的布局，拆解三星為何把暖通空調列為 DX 部門的成長引擎。",
+      "published_raw": "2026-12-10T14:21:00+08:00",
+      "updated_at": "2026-12-10T06:21:00Z",
+      "updated_raw": "2026-12-10T14:21:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:be22077056d882a17f08329b0e03de8c9f09087a6b2c47ddab0aab8bb9c741e3",
+      "title": "Simplefold2: Efficient Biomolecular Co-Folding with Transformers",
+      "url": "https://github.com/apple-aiml-research/ml-simplefold",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T06:20:01Z",
+      "authors": [
+        "ai2l"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50834275",
+      "summary": "Article URL: https://github.com/apple-aiml-research/ml-simplefold Comments URL: https://news.ycombinator.com/item?id=50834275 Points: 33 # Comments: 0",
+      "published_raw": "Thu, 10 Dec 2026 06:20:01 +0000",
+      "updated_at": "2026-12-10T06:20:01Z",
+      "updated_raw": "Thu, 10 Dec 2026 06:20:01 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6fe541765b559086cf7b80755ed276823747cb689a6e085b5ee17799d8387ee7",
+      "title": "Hyundai NEXO 單次加氫行駛 1,469 公里，打破 Toyota 保持五年的金氏世界紀錄",
+      "url": "https://www.inside.com.tw/article/43139-hyundai-nexo-fcev-record",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T06:20:00Z",
+      "authors": [
+        "Sherlock"
+      ],
+      "categories": [
+        "Hyundai",
+        "NEXO",
+        "氫燃料電池",
+        "金氏世界紀錄",
+        "電動車"
+      ],
+      "guid": "https://www.inside.com.tw/article/43139-hyundai-nexo-fcev-record",
+      "summary": "現代汽車 NEXO 氫燃料電池車於日本以單次加氫行駛 1,468.95 公里，刷新金氏世界紀錄。此項成績由未經改裝的量產車於公共道路達成，超越豐田 Mirai 先前保持的 1,360.378 公里紀錄。",
+      "published_raw": "2026-12-10T14:20:00+08:00",
+      "updated_at": "2026-12-10T06:20:00Z",
+      "updated_raw": "2026-12-10T14:20:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7bdd5244c74dc254b3d3ac8035b53aa12bd4f4616c1b882f799431019257685c",
+      "title": "Google 加入 AI Agent 可愛化戰局，但 minis 究竟長什麼樣子？",
+      "url": "https://www.inside.com.tw/article/43136-google-gemini-minis-ai-agent-workspace",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T06:18:00Z",
+      "authors": [
+        "Sisley"
+      ],
+      "categories": [
+        "AI Agent",
+        "AI 代理",
+        "Gemini",
+        "Google",
+        "Google Gemini",
+        "minis",
+        "人工智慧",
+        "企業協作",
+        "角色設計"
+      ],
+      "guid": "https://www.inside.com.tw/article/43136-google-gemini-minis-ai-agent-workspace",
+      "summary": "Meta 有 Jolly，OpenAI 有 Dots，Google 也有自己的 AI 小麻糬了？有趣的是，這群名為 minis 的 AI 代理，連長什麼樣子都還有待 Google 親自解答。",
+      "published_raw": "2026-12-10T14:18:00+08:00",
+      "updated_at": "2026-12-10T06:18:00Z",
+      "updated_raw": "2026-12-10T14:18:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e011d0cf529ee11db3663278b6636433c8653c0f9349f1533a19a35fc8331760",
+      "title": "ChatGPT 暴力對話可被強制結束、帳號停權 24 小時！Dots 同步測試替你打電話",
+      "url": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T06:17:00Z",
+      "authors": [
+        "Claire"
+      ],
+      "categories": [
+        "AI Agent",
+        "AI 代理",
+        "Dots",
+        "OpenAI"
+      ],
+      "guid": "https://www.inside.com.tw/article/43137-openai-chatgpt-violence-interventions-dots-phone-calls",
+      "summary": "OpenAI 為 ChatGPT 新增暴力干預機制，將依程度警告、結束對話或暫停帳號。同時，其 AI 代理 Dots 正小規模測試代撥電話功能，通話時將表明 AI 身分，擴展其對外互動能力。",
+      "published_raw": "2026-12-10T14:17:00+08:00",
+      "updated_at": "2026-12-10T06:17:00Z",
+      "updated_raw": "2026-12-10T14:17:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f1423998a1c07c65fc453dcfb602a010676532ea9dff89935603c9476ec2ea6f",
+      "title": "Rivian R2 光達版將於 2027 年上半年交付，自研 RAP1 自動駕駛晶片已量產",
+      "url": "https://www.inside.com.tw/article/43132-rivian-r2-lidar",
+      "source_feed_ids": [
+        "inside"
+      ],
+      "published_at": "2026-12-10T06:15:00Z",
+      "authors": [
+        "Sherlock"
+      ],
+      "categories": [
+        "R2",
+        "RAP1",
+        "Rivian",
+        "光達",
+        "智慧交通",
+        "電動車"
+      ],
+      "guid": "https://www.inside.com.tw/article/43132-rivian-r2-lidar",
+      "summary": "Rivian 公布搭載第三代自駕硬體（含光達與 RAP1 處理器）的 R2 車型，將於 2027 上半年開始交付。點對點駕駛功能將率先推送，既有 R1/R2 車型無須光達即可支援。",
+      "published_raw": "2026-12-10T14:15:00+08:00",
+      "updated_at": "2026-12-10T06:15:00Z",
+      "updated_raw": "2026-12-10T14:15:00+08:00",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ddc2737c1af1374d40e7090c8816b2e247ad35b7efedf3fec992d531bab28793",
+      "title": "Show HN: Ultra-wideband pt. 1 – how it works",
+      "url": "https://awill.co/uwb-pt1",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T05:26:16Z",
+      "authors": [
+        "aaronw122"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50833907",
+      "summary": "an introduction to magical technology known as ultra-wideband(uwb). Comments URL: https://news.ycombinator.com/item?id=50833907 Points: 37 # Comments: 15",
+      "published_raw": "Thu, 10 Dec 2026 05:26:16 +0000",
+      "updated_at": "2026-12-10T05:26:16Z",
+      "updated_raw": "Thu, 10 Dec 2026 05:26:16 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1a15bda1487a60a92cc398c589b4822cb758ce8377b1801762e70f977468539d",
+      "title": "Run iOS 27 as an App on Android",
+      "url": "https://github.com/tiann/iDroid",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T04:39:10Z",
+      "authors": [
+        "jeswin"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50833569",
+      "summary": "Article URL: https://github.com/tiann/iDroid Comments URL: https://news.ycombinator.com/item?id=50833569 Points: 312 # Comments: 117",
+      "published_raw": "Thu, 10 Dec 2026 04:39:10 +0000",
+      "updated_at": "2026-12-10T04:39:10Z",
+      "updated_raw": "Thu, 10 Dec 2026 04:39:10 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:69321f14aaae6d7bcecf1542c56e131098798298bd8650d1c430adf8bb91630e",
+      "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T04:24:35Z",
+      "authors": [
+        "freakynit"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50833479",
+      "summary": "Article URL: https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf Comments URL: https://news.ycombinator.com/item?id=50833479 Points: 351 # Comments: 249",
+      "published_raw": "Thu, 10 Dec 2026 04:24:35 +0000",
+      "updated_at": "2026-12-10T04:24:35Z",
+      "updated_raw": "Thu, 10 Dec 2026 04:24:35 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f8cb690c18d96fa136f0239f54704c1bd8c45184d741841015f32f5ffb09290c",
+      "title": "輝達：未見駭客掌握客戶員工資料 外洩資訊多來自供應商",
+      "url": "https://www.cna.com.tw/news/aopl/202612100093.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-10T04:08:49Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-10/202612100093",
+      "summary": "（中央社華盛頓9日綜合外電報導）針對有網路勒索組織上個月宣稱竊取超過32萬個輝達檔案，輝達今天表示，該網路勒索組織公布的資訊大多來自一家第三方供應商的網絡，且目前沒有跡象顯示駭客握有客戶或員工資料。",
+      "published_raw": "Thu, 10 Dec 2026 12:08:49 +0800",
+      "updated_at": "2026-12-10T04:08:49Z",
+      "updated_raw": "Thu, 10 Dec 2026 12:08:49 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ca9d030f3dc3506fbceb11ae894935bac88ff0950cf70f697d2cba1e71ecb664",
+      "title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T02:39:35Z",
+      "authors": [
+        "wondersky"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50832741",
+      "summary": "Article URL: https://github.com/facebookresearch/universal-brain Comments URL: https://news.ycombinator.com/item?id=50832741 Points: 243 # Comments: 138",
+      "published_raw": "Thu, 10 Dec 2026 02:39:35 +0000",
+      "updated_at": "2026-12-10T02:39:35Z",
+      "updated_raw": "Thu, 10 Dec 2026 02:39:35 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e8cc55d3e24fc18e988f73836b81eb97bfcae7a30a6efc1d164d3b4b053dd9e2",
+      "title": "Muse是什麼？Meta個人AI代理 可串接在地服務、連結IG整理資訊",
+      "url": "https://www.cna.com.tw/news/ait/202612100045.aspx",
+      "source_feed_ids": [
+        "cna-technology"
+      ],
+      "published_at": "2026-12-10T02:04:07Z",
+      "authors": [],
+      "categories": [],
+      "guid": "CNA/2026-12-10/202612100045",
+      "summary": "（中央社記者吳家豪台北10日電）Meta公司今天宣布，旗下個人化人工智慧（AI）代理Muse繼在美國、日本、歐盟等地上線後，即日起在台灣推出；Muse可透過自然對話協助處理日常事務，並串接momo、PChome、長榮航空等多家台灣在地及全球合作夥伴，提供購物、旅遊規劃及餐廳訂位等服務，相關體驗將陸續上線。",
+      "published_raw": "Thu, 10 Dec 2026 10:04:07 +0800",
+      "updated_at": "2026-12-10T02:04:07Z",
+      "updated_raw": "Thu, 10 Dec 2026 10:04:07 +0800",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:43cd8f8d84b7fe0c7a1d243fd5ac3fbe65a6185b7320002584b53ff2b1714fca",
+      "title": "Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)",
+      "url": "https://www.fortiguard.com/psirt/FG-IR-26-290",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T01:10:32Z",
+      "authors": [
+        "wondersky"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50831882",
+      "summary": "Article URL: https://www.fortiguard.com/psirt/FG-IR-26-290 Comments URL: https://news.ycombinator.com/item?id=50831882 Points: 186 # Comments: 40",
+      "published_raw": "Thu, 10 Dec 2026 01:10:32 +0000",
+      "updated_at": "2026-12-10T01:10:32Z",
+      "updated_raw": "Thu, 10 Dec 2026 01:10:32 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:855df418bb5a8adf1fd032aaf27656bc4cac8cab8070dbecb5fc2e0d3429abf5",
+      "title": "Oil Wells Hidden in Plain Sight in L.A",
+      "url": "https://lamag.com/technology/hidden-oil-wells/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T00:34:37Z",
+      "authors": [
+        "nixass"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50831582",
+      "summary": "Article URL: https://lamag.com/technology/hidden-oil-wells/ Comments URL: https://news.ycombinator.com/item?id=50831582 Points: 85 # Comments: 36",
+      "published_raw": "Thu, 10 Dec 2026 00:34:37 +0000",
+      "updated_at": "2026-12-10T00:34:37Z",
+      "updated_raw": "Thu, 10 Dec 2026 00:34:37 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:331bce3ecb557a379622ae5b750f7f59277a111240239869d9e32ce61371703f",
+      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
+      "url": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-10T00:10:33Z",
+      "authors": [
+        "wondersky"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50831338",
+      "summary": "Article URL: https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW Comments URL: https://news.ycombinator.com/item?id=50831338 Points: 184 # Comments: 77",
+      "published_raw": "Thu, 10 Dec 2026 00:10:33 +0000",
+      "updated_at": "2026-12-10T00:10:33Z",
+      "updated_raw": "Thu, 10 Dec 2026 00:10:33 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7f90651c2a3074b9b3e6a29e50f4551b3f5857ecd4cf3d3a88b1a276008379c4",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "url": "https://olo-desktop.com/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T21:29:44Z",
+      "authors": [
+        "akka47"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50829167",
+      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 458 # Comments: 225",
+      "published_raw": "Wed, 09 Dec 2026 21:29:44 +0000",
+      "updated_at": "2026-12-09T21:29:44Z",
+      "updated_raw": "Wed, 09 Dec 2026 21:29:44 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c1d32ab7413f2fe5b1c3dab7bc020957f1bfd6438f106d26917e131b70e528c6",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T21:16:45Z",
+      "authors": [
+        "ceejayoz"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50828982",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 622 # Comments: 298",
+      "published_raw": "Wed, 09 Dec 2026 21:16:45 +0000",
+      "updated_at": "2026-12-09T21:16:45Z",
+      "updated_raw": "Wed, 09 Dec 2026 21:16:45 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e700bb420d8a95548af1aae6f193efe0c6f4fd45fb0eaacc13be26469c6ea68b",
+      "title": ".NET Framework flaw lets unauthenticated attackers run code",
+      "url": "https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T21:03:04Z",
+      "authors": [
+        "testemailfordg2"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50828804",
+      "summary": "Article URL: https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce Comments URL: https://news.ycombinator.com/item?id=50828804 Points: 253 # Comments: 101",
+      "published_raw": "Wed, 09 Dec 2026 21:03:04 +0000",
+      "updated_at": "2026-12-09T21:03:04Z",
+      "updated_raw": "Wed, 09 Dec 2026 21:03:04 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:73e977208d20580307b313ffa473803bf104c8d14864d173d28ebd717899edae",
+      "title": "GPUI Has Its Own Repository",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T19:05:35Z",
+      "authors": [
+        "vquemener"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50827147",
+      "summary": "Article URL: https://zed.dev/blog/gpui-own-repository Comments URL: https://news.ycombinator.com/item?id=50827147 Points: 254 # Comments: 80",
+      "published_raw": "Wed, 09 Dec 2026 19:05:35 +0000",
+      "updated_at": "2026-12-09T19:05:35Z",
+      "updated_raw": "Wed, 09 Dec 2026 19:05:35 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:58cf4bc6053a677b8c663a2c716cbc6d171cd3c2684b57652f922772de8435a3",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "url": "https://twitter.com/i/trending/2130681329087906197",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T18:43:50Z",
+      "authors": [
+        "bigwheels"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50826766",
+      "summary": "https://torrentfreak.com/images/concord-anthropic-tac.pdf Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 1008 # Comments: 548",
+      "published_raw": "Wed, 09 Dec 2026 18:43:50 +0000",
+      "updated_at": "2026-12-09T18:43:50Z",
+      "updated_raw": "Wed, 09 Dec 2026 18:43:50 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6957203c55228231378ca2530e0b7bce407ede7e20afc7221bbb41fe255d6830",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-09T18:16:47Z",
+      "authors": [
+        "charlieok"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50826306",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 1119 # Comments: 433",
+      "published_raw": "Wed, 09 Dec 2026 18:16:47 +0000",
+      "updated_at": "2026-12-09T18:16:47Z",
+      "updated_raw": "Wed, 09 Dec 2026 18:16:47 +0000",
+      "language": "en"
+    }
+  ]
+}

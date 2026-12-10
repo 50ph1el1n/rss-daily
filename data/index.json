@@ -1,7 +1,14 @@
 {
   "schema_version": "1.0.0",
-  "day_count": 135,
+  "day_count": 136,
   "days": [
+    {
+      "collection_date": "2026-12-10",
+      "status": "success",
+      "article_count": 84,
+      "digest_path": "data/2026/12/10/articles.json",
+      "metadata_path": "data/2026/12/10/metadata.json"
+    },
     {
       "collection_date": "2026-12-09",
       "status": "success",
