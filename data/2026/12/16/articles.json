@@ -1,0 +1,107 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-12-16",
+  "timezone": "Asia/Taipei",
+  "article_count": 4,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3e7f75d1d64bd308b07b672217cd991d5bf553827208afdc81d322f3a143816c",
+      "title": "幣安下架 PNUT 永續合約背後：專案遷往 Robinhood Chain，逾期認領扣 10%",
+      "url": "https://www.blocktempo.com/pnut-migrates-robinhood-chain-binance-delists-perps/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-15T16:29:50Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "Binance",
+        "Peanut",
+        "Pnut",
+        "Robinhood Chain",
+        "Solana",
+        "下架",
+        "代幣遷移",
+        "加密貨幣市場",
+        "永續合約"
+      ],
+      "guid": "https://www.blocktempo.com/?p=572825",
+      "summary": "幣安合約將於台北時間 12 月 16 日 19:30 自動結算並下架 PNUTUSDT、PNUTUSDC 永續 […] 〈 幣安下架 PNUT 永續合約背後：專案遷往 Robinhood Chain，逾期認領扣 10% 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Tue, 15 Dec 2026 16:29:50 +0000",
+      "updated_at": "2026-12-15T16:29:50Z",
+      "updated_raw": "Tue, 15 Dec 2026 16:29:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:847dbeadc7d565d2d2b374e37a8ddc4c3f329d8fc78bb49866ebeab5758c43a9",
+      "title": "Amazon is stealing your voice",
+      "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-15T16:28:08Z",
+      "authors": [
+        "edbltn"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50906896",
+      "summary": "Article URL: https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/ Comments URL: https://news.ycombinator.com/item?id=50906896 Points: 24 # Comments: 5",
+      "published_raw": "Tue, 15 Dec 2026 16:28:08 +0000",
+      "updated_at": "2026-12-15T16:28:08Z",
+      "updated_raw": "Tue, 15 Dec 2026 16:28:08 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:4c99ff6e00d917af7b2faf2017493bf8e971a1d8262546c7dc80e27c27a356de",
+      "title": "Researcher releases iOS zero-day after no response from Apple",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-15T16:03:32Z",
+      "authors": [
+        "edent"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50906571",
+      "summary": "Article URL: https://github.com/lostfnm/hotd0g Comments URL: https://news.ycombinator.com/item?id=50906571 Points: 286 # Comments: 82",
+      "published_raw": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "updated_at": "2026-12-15T16:03:32Z",
+      "updated_raw": "Tue, 15 Dec 2026 16:03:32 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1d0ae005442d02758bc7ab2d9b4f72a7665c40432697103e0e4e72908ef5cee1",
+      "title": "Anthropic 首波解禁 3.03 億股！但股價仍創 131.84 美元新高",
+      "url": "https://www.blocktempo.com/anthropic-first-lockup-unlock-stock-hits-131-84/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-15T16:02:06Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "AI 股",
+        "Ant",
+        "Anthropic",
+        "Claude",
+        "IPO",
+        "lockup",
+        "禁售解禁",
+        "那斯達克100"
+      ],
+      "guid": "https://www.blocktempo.com/?p=572821",
+      "summary": "Anthropic（代號 ANT）上市後首波大規模禁售解禁日，最多約 3.03 億股可出售，股價美東週二盤中仍 […] 〈 Anthropic 首波解禁 3.03 億股！但股價仍創 131.84 美元新高 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Tue, 15 Dec 2026 16:02:06 +0000",
+      "updated_at": "2026-12-15T16:02:06Z",
+      "updated_raw": "Tue, 15 Dec 2026 16:02:06 +0000",
+      "language": "zh-TW"
+    }
+  ]
+}
