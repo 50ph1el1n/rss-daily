@@ -1,0 +1,1031 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-12-19",
+  "timezone": "Asia/Taipei",
+  "article_count": 41,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0565cd15b2287859f2df1a2680c5365ebb5f6556c1ee6da3b033312b4aacbb41",
+      "title": "AI 接手例行工作後，專家籲企業重新設計留給人的任務",
+      "url": "https://finance.technews.tw/2026/12/19/when-ai-takes-the-routine-work-redesign-what-remains/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T02:30:04Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理",
+        "人力資源",
+        "例行公事",
+        "公司治理",
+        "工作日誌",
+        "職場"
+      ],
+      "guid": "https://technews.tw/?p=1664814",
+      "summary": "AI 代理（AI agent）能在數秒內處理完例行工作，卻可能把耗時數小時的棘手案件留給專業人員。薩盧賈（Ra […]",
+      "published_raw": "Sat, 19 Dec 2026 02:30:04 +0000",
+      "updated_at": "2026-12-19T02:30:04Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:30:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3f368410f882bdc03ad6b66c8f741c79aeb1e65f905589d66800f31ba3b85b4c",
+      "title": "Google 推出 Gemini Helium 模型，稱可將部分程式開發成本降低 20% 至 30%",
+      "url": "https://technews.tw/2026/12/19/google-gemini-helium-model-cuts-dev-costs/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T02:27:24Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Gemini",
+        "Gemini Helium",
+        "Google"
+      ],
+      "guid": "https://technews.tw/?p=1668453",
+      "summary": "Google 於近日發表 Gemini Helium，鎖定除錯、多步驟辦公任務等大量工作，聲稱程式開發回合速度 […]",
+      "published_raw": "Sat, 19 Dec 2026 02:27:24 +0000",
+      "updated_at": "2026-12-19T02:27:24Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:27:24 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f10d28dfd784e7441dff4ab0dab98dc06d7b861668fe15460b24d89db6bc2eda",
+      "title": "比特幣站上 4.7 萬美元，以太坊漲逾 8%，恐懼指數 12",
+      "url": "https://www.blocktempo.com/bitcoin-rebound-46380-ethereum-1547-fear-greed-12-morning-roundup/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-19T02:11:10Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "以太坊",
+        "即時新聞",
+        "市場分析",
+        "幣價",
+        "恐懼貪婪指數",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574862",
+      "summary": "比特幣今（19）日站上 4.7 萬美元、24 小時上漲 4.53%，以太坊大漲 8.25% 至 1,563 美 […] 〈 比特幣站上 4.7 萬美元，以太坊漲逾 8%，恐懼指數 12 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sat, 19 Dec 2026 02:11:10 +0000",
+      "updated_at": "2026-12-19T02:11:10Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:11:10 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:87ba1bf049c05bf2563aed121c7e7dce4aed74adfba2d3707a13a123639c571e",
+      "title": "SEC 放行 Bullish 股票代幣化，傳統持股可即時上鏈",
+      "url": "https://www.blocktempo.com/sec-no-action-relief-bullish-equiniti-digital-share-bridge-stocks/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-19T02:05:23Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "Bullish",
+        "Equiniti",
+        "RWA",
+        "即時新聞",
+        "法規",
+        "股票代幣化"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574888",
+      "summary": "美國證券交易委員會（SEC）企業財務部在 12 月 18 日發出無異議函，放行加密交易所營運商 Bullish […] 〈 SEC 放行 Bullish 股票代幣化，傳統持股可即時上鏈 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sat, 19 Dec 2026 02:05:23 +0000",
+      "updated_at": "2026-12-19T02:05:23Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:05:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:93cb70184471629f21b142f3b9041887fead6c64efb09317aaeeb71f1984ac9e",
+      "title": "技嘉土城 AI 算力中心開幕：葉培城直球回應轉運風波，GB300 新機台與商用算力搶手滿載",
+      "url": "https://finance.technews.tw/2026/12/19/gigabyte-computing-power-rental-yeh-pei-cheng-controversy/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T02:00:54Z",
+      "authors": [
+        "商業周刊"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 算力",
+        "GPU",
+        "伺服器",
+        "技嘉",
+        "技算力",
+        "技鋼",
+        "晶片",
+        "算力租賃",
+        "財經",
+        "資料中心",
+        "輝達"
+      ],
+      "guid": "https://technews.tw/?p=1667665",
+      "summary": "技嘉旗下專攻 AI 伺服器的技鋼科技，10 日啟用位於土城的 AI 算力中心，並由新成立的子公司「技算力」負責 […]",
+      "published_raw": "Sat, 19 Dec 2026 02:00:54 +0000",
+      "updated_at": "2026-12-19T02:00:54Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:00:54 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e48fe61f455e3d5ca8a9abf4dd58f09f470f1af6c87ad0bb1d9bcb4974d4ec48",
+      "title": "中國科技大廠要求重談記憶體長約，陸行之：韓系大廠供需優勢恐面臨挑戰",
+      "url": "https://finance.technews.tw/2026/12/19/major-chinese-tech-firms-seek-to-renegotiate-long-term-memory-contracts/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T02:00:40Z",
+      "authors": [
+        "Atkinson"
+      ],
+      "categories": [
+        "IC 設計",
+        "SK海力士",
+        "三星",
+        "半導體",
+        "國際觀察",
+        "字節跳動",
+        "晶片",
+        "記憶體",
+        "證券",
+        "財經",
+        "長約",
+        "阿里巴巴",
+        "零組件",
+        "騰訊"
+      ],
+      "guid": "https://technews.tw/?p=1668449",
+      "summary": "南韓《韓國經濟新聞》（KED Global）報導指出，中國三大科技大廠阿里巴巴（Alibaba）、字節跳動（B […]",
+      "published_raw": "Sat, 19 Dec 2026 02:00:40 +0000",
+      "updated_at": "2026-12-19T02:00:40Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:00:40 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:484fc756a47240e064f9e64a673467490b529bddf61bba3c50d136f8c15fd8c2",
+      "title": "華為 AI 晶片擴產遭遇 HBM 瓶頸，客戶被要求自備記憶體",
+      "url": "https://finance.technews.tw/2026/12/19/huawei-faces-hbm-bottleneck-in-ai-chip-production-expansion/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T02:00:19Z",
+      "authors": [
+        "Atkinson"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "GPU",
+        "HBM",
+        "IC 設計",
+        "dram",
+        "中國觀察",
+        "半導體",
+        "國際觀察",
+        "晶片",
+        "華為",
+        "記憶體",
+        "財經",
+        "長鑫存儲"
+      ],
+      "guid": "https://technews.tw/?p=1668439",
+      "summary": "隨著美國持續收緊對中國高頻寬記憶體（HBM）的出口管制，加上輝達（NVIDIA）部分合規AI晶片對中國市場的出 […]",
+      "published_raw": "Sat, 19 Dec 2026 02:00:19 +0000",
+      "updated_at": "2026-12-19T02:00:19Z",
+      "updated_raw": "Sat, 19 Dec 2026 02:00:19 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5f0952da8b3e536c59d914f76ca3a9357e4d74c508219b27731aee73d03a30ed",
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-19T01:45:19Z",
+      "authors": [
+        "surprisetalk"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50960304",
+      "summary": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 20 # Comments: 7",
+      "published_raw": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "updated_at": "2026-12-19T01:45:19Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:45:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f570b07f5086b669493ff212546f48cde5c26a2b345f13cfdbba7036c9999587",
+      "title": "多倫多大學要教職員備妥紙本，防 AI 網攻離線兩個月",
+      "url": "https://www.blocktempo.com/university-of-toronto-tells-staff-prepare-work-offline-ai-cyberattacks/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-19T01:42:57Z",
+      "authors": [
+        "Mickey帽鼠"
+      ],
+      "categories": [
+        "AI",
+        "即時新聞",
+        "多倫多大學",
+        "安全",
+        "微軟",
+        "網路攻擊"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574882",
+      "summary": "加拿大最大學府多倫多大學向教職員發出內部信，要求做好未來兩個月離線工作的準備，因應 AI 驅動網路攻擊可能帶來 […] 〈 多倫多大學要教職員備妥紙本，防 AI 網攻離線兩個月 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Sat, 19 Dec 2026 01:42:57 +0000",
+      "updated_at": "2026-12-19T01:42:57Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:42:57 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:20aa3ea9af54d5fd62a5dca6228b595ec54fef21bc2ca95582d03cd2b1267520",
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-19T01:31:44Z",
+      "authors": [
+        "cwaffles"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50960211",
+      "summary": "Article URL: https://weirdware.io/aurora/cyberpunk-performance.html Comments URL: https://news.ycombinator.com/item?id=50960211 Points: 33 # Comments: 13",
+      "published_raw": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "updated_at": "2026-12-19T01:31:44Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:31:44 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8953ebcfd29da4cf89bf997c402885ecfcba1cd7a5b854510ce729e202acafad",
+      "title": "便宜 270 倍、速度快 100 倍，Memories.ai 推視覺模型套件正面挑戰 OpenAI Astra",
+      "url": "https://technews.tw/2026/12/19/robot-vision-model-breakthrough/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T01:30:22Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "Memories.ai",
+        "OpenAI Astra",
+        "尖端科技",
+        "新創",
+        "機器人",
+        "機器人訓練",
+        "視覺模型"
+      ],
+      "guid": "https://technews.tw/?p=1663322",
+      "summary": "總部位於舊金山的 AI 研究團隊 Memories.ai 於 12 月 8 日推出名為「Memories Re […]",
+      "published_raw": "Sat, 19 Dec 2026 01:30:22 +0000",
+      "updated_at": "2026-12-19T01:30:22Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:30:22 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2f588ed22933899000b71102f6e4dbd54b78437edf65bc147d96213bce50bff5",
+      "title": "Muse Video 2",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-19T01:23:13Z",
+      "authors": [
+        "handfuloflight"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50960160",
+      "summary": "Article URL: https://dev.meta.ai/models/muse-video Comments URL: https://news.ycombinator.com/item?id=50960160 Points: 35 # Comments: 18",
+      "published_raw": "Sat, 19 Dec 2026 01:23:13 +0000",
+      "updated_at": "2026-12-19T01:23:13Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:23:13 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3bc94640c6ce3508023937269a3127747335fd5a2374032728678d99d1d52e7f",
+      "title": "美國出口管制再擴大！台灣新增 10 家企業遭列實體清單",
+      "url": "https://finance.technews.tw/2026/12/19/10-more-taiwanese-companies-added-to-entity-list/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T01:00:46Z",
+      "authors": [
+        "Atkinson"
+      ],
+      "categories": [
+        "IC 設計",
+        "中國觀察",
+        "公司治理",
+        "出口管制",
+        "半導體",
+        "商務部",
+        "國際觀察",
+        "國際貿易",
+        "實體清單",
+        "晉德",
+        "機房",
+        "物流",
+        "盧特尼克",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1668434",
+      "summary": "美國商務部工業與安全局（BIS）於 18日宣布，新增47個實體列入出口管制「實體清單」（Entity List […]",
+      "published_raw": "Sat, 19 Dec 2026 01:00:46 +0000",
+      "updated_at": "2026-12-19T01:00:46Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:00:46 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2961996d93609a75be5f930e0570f84cd4c1dadc5b9545a04cd48a61431aa799",
+      "title": "AI 載板成為新瓶頸，日本百年企業揖斐電讓輝達、英特爾搶著要產能",
+      "url": "https://technews.tw/2026/12/19/ibiden-abf/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T01:00:31Z",
+      "authors": [
+        "財訊"
+      ],
+      "categories": [
+        "Google",
+        "Rubin Ultra",
+        "亞馬遜",
+        "半導體",
+        "揖斐電",
+        "材料、設備",
+        "英特爾",
+        "輝達",
+        "零組件"
+      ],
+      "guid": "https://technews.tw/?p=1668099",
+      "summary": "AI 晶片需求持續爆發，供應鏈瓶頸正延伸至 AI 載板。日本百年企業揖斐電（IBIDEN）憑 AI 載板技術， […]",
+      "published_raw": "Sat, 19 Dec 2026 01:00:31 +0000",
+      "updated_at": "2026-12-19T01:00:31Z",
+      "updated_raw": "Sat, 19 Dec 2026 01:00:31 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1618e93031a8d3dd71046ec2f23ad5fae202f0123035437649fc68ab361a747f",
+      "title": "ICEYE 雷達衛星結合 LUMI 超級電腦，加速洪災野火應變",
+      "url": "https://technews.tw/2026/12/19/covering-the-fastest-computers-in-the-world-and-the-people-who-run-them-18/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T00:30:09Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "ICEYE",
+        "LUMI",
+        "光學衛星",
+        "太空運算",
+        "氣象衛星",
+        "環境科學",
+        "生態保育",
+        "自然科學"
+      ],
+      "guid": "https://technews.tw/?p=1662087",
+      "summary": "芬蘭衛星業者 ICEYE 4 日以 SpaceX 獵鷹九號火箭再發射三顆合成孔徑雷達（SAR）衛星。擴充衛星星 […]",
+      "published_raw": "Sat, 19 Dec 2026 00:30:09 +0000",
+      "updated_at": "2026-12-19T00:30:09Z",
+      "updated_raw": "Sat, 19 Dec 2026 00:30:09 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bf68bd54764819c5fb32373bd77b2ff3883492584e96e83f072324f85e597c1c",
+      "title": "台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股",
+      "url": "https://finance.technews.tw/2026/12/19/taiwan-stock-crash-solid-stocks-order-backlogs-oversold/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-19T00:00:48Z",
+      "authors": [
+        "今周刊"
+      ],
+      "categories": [
+        "104 人力銀行",
+        "亞翔",
+        "人力資源",
+        "台股",
+        "在手訂單",
+        "材料、設備",
+        "理財",
+        "華固建設",
+        "財經"
+      ],
+      "guid": "https://technews.tw/?p=1666859",
+      "summary": "台股大跌超過萬點，市場人心惶惶，但這波無差別下殺，勢必有個股遭到錯殺。而從財報中的「在手訂單」金額觀察，則有機 […]",
+      "published_raw": "Sat, 19 Dec 2026 00:00:48 +0000",
+      "updated_at": "2026-12-19T00:00:48Z",
+      "updated_raw": "Sat, 19 Dec 2026 00:00:48 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0572161dcead3575ad293260e0aa324c65e8b00f59fdee241e25309bc2ca091f",
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T23:17:24Z",
+      "authors": [
+        "modulovalue"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50958822",
+      "summary": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 267 # Comments: 65",
+      "published_raw": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "updated_at": "2026-12-18T23:17:24Z",
+      "updated_raw": "Fri, 18 Dec 2026 23:17:24 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:363d06fc5d96cd7ded7f6b96dd9159c88c896c9f720daabfdb527adb313d0abb",
+      "title": "LePallas: Lean-Assisted Formal Verification of TPU Pallas Kernels",
+      "url": "https://arxiv.org/abs/2612.14168",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T23:14:46Z",
+      "authors": [
+        "matt_d"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50958793",
+      "summary": "Article URL: https://arxiv.org/abs/2612.14168 Comments URL: https://news.ycombinator.com/item?id=50958793 Points: 17 # Comments: 2",
+      "published_raw": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "updated_at": "2026-12-18T23:14:46Z",
+      "updated_raw": "Fri, 18 Dec 2026 23:14:46 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:899247f1ac8153069d4d0d61ee8ed890deb1bca50f5c9efab92fed8c06f1fb87",
+      "title": "Next-token prediction in 0.76 milliseconds on a single CPU core",
+      "url": "https://arxiv.org/abs/2612.28930",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T22:32:29Z",
+      "authors": [
+        "Betelbuddy"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50958326",
+      "summary": "Article URL: https://arxiv.org/abs/2612.28930 Comments URL: https://news.ycombinator.com/item?id=50958326 Points: 39 # Comments: 1",
+      "published_raw": "Fri, 18 Dec 2026 22:32:29 +0000",
+      "updated_at": "2026-12-18T22:32:29Z",
+      "updated_raw": "Fri, 18 Dec 2026 22:32:29 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bd1df09dbaacd9f14713fc42a18d48dcb28fe57eb5f5379b6825b9dd62c53109",
+      "title": "Immich v4.0",
+      "url": "https://immich.app/blog/v4.0.0-release",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T21:51:46Z",
+      "authors": [
+        "crtasm"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957839",
+      "summary": "Article URL: https://immich.app/blog/v4.0.0-release Comments URL: https://news.ycombinator.com/item?id=50957839 Points: 172 # Comments: 63",
+      "published_raw": "Fri, 18 Dec 2026 21:51:46 +0000",
+      "updated_at": "2026-12-18T21:51:46Z",
+      "updated_raw": "Fri, 18 Dec 2026 21:51:46 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:07e049337fa247d26a9f3fca821d2a31beac2c552f462f180a0ed4d0b25bcfd6",
+      "title": "GTA VI Now Playable at 30 FPS on Linux",
+      "url": "https://portwatch-vi.xyz/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T21:47:17Z",
+      "authors": [
+        "notfried"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957790",
+      "summary": "Article URL: https://portwatch-vi.xyz/ Comments URL: https://news.ycombinator.com/item?id=50957790 Points: 245 # Comments: 225",
+      "published_raw": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "updated_at": "2026-12-18T21:47:17Z",
+      "updated_raw": "Fri, 18 Dec 2026 21:47:17 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f4d0b2cd9b063d3dab2228bf390e1e45965eb95dce03b52132c4330217aea005",
+      "title": "Muse Glimmer 1.5",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T21:24:54Z",
+      "authors": [
+        "giancarlostoro"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957517",
+      "summary": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B Comments URL: https://news.ycombinator.com/item?id=50957517 Points: 322 # Comments: 100",
+      "published_raw": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "updated_at": "2026-12-18T21:24:54Z",
+      "updated_raw": "Fri, 18 Dec 2026 21:24:54 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:7f7af3f971bdaa55875209d84e4c54e8624919f5749ddcdfcc0712c5d489ab10",
+      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T20:56:56Z",
+      "authors": [
+        "MadrasThorn"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957204",
+      "summary": "Article URL: https://knoxcall.com/blog/article/redis-github-breach-package-signing-key Comments URL: https://news.ycombinator.com/item?id=50957204 Points: 185 # Comments: 73",
+      "published_raw": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "updated_at": "2026-12-18T20:56:56Z",
+      "updated_raw": "Fri, 18 Dec 2026 20:56:56 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:bf8b2b6d30283af2ce9ab769328049fcb1a36740a06ea4d7b04c2cbcd21ad0bd",
+      "title": "PiSKuit: WPA2/WPA3 Bypasses (and More) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T20:51:03Z",
+      "authors": [
+        "hyproxia"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957129",
+      "summary": "Article URL: https://subjective.work/blog/piskuit/en.html Comments URL: https://news.ycombinator.com/item?id=50957129 Points: 38 # Comments: 1",
+      "published_raw": "Fri, 18 Dec 2026 20:51:03 +0000",
+      "updated_at": "2026-12-18T20:51:03Z",
+      "updated_raw": "Fri, 18 Dec 2026 20:51:03 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:d94db851118a239139089a5e204bcaa68cf7e4cfa17b9c6408008419a456c995",
+      "title": "New versions of CockroachDB are going to be closed source",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T20:50:26Z",
+      "authors": [
+        "aghuang"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50957123",
+      "summary": "Article URL: https://www.cockroachlabs.com/blog/source-code-protection/ Comments URL: https://news.ycombinator.com/item?id=50957123 Points: 228 # Comments: 148",
+      "published_raw": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "updated_at": "2026-12-18T20:50:26Z",
+      "updated_raw": "Fri, 18 Dec 2026 20:50:26 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:fc0b76e862e9f56dc4e42535702d325079d8129ab74f08623bf6342bebf063be",
+      "title": "Bongo Cat",
+      "url": "https://bongo.cat/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T20:06:49Z",
+      "authors": [
+        "colejohnson66"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50956647",
+      "summary": "Article URL: https://bongo.cat/ Comments URL: https://news.ycombinator.com/item?id=50956647 Points: 159 # Comments: 19",
+      "published_raw": "Fri, 18 Dec 2026 20:06:49 +0000",
+      "updated_at": "2026-12-18T20:06:49Z",
+      "updated_raw": "Fri, 18 Dec 2026 20:06:49 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0aa309827ae806760b5f07f5f6663136aaa252b98d2db7ba2f6d4ebad6c05b37",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T19:57:18Z",
+      "authors": [
+        "V3sr"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50956530",
+      "summary": "Article URL: https://github.com/V3sr/chonk.cpp Comments URL: https://news.ycombinator.com/item?id=50956530 Points: 214 # Comments: 76",
+      "published_raw": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "updated_at": "2026-12-18T19:57:18Z",
+      "updated_raw": "Fri, 18 Dec 2026 19:57:18 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e9e484d2afd665ece3765a8e23ddba0d440f5fa3d230a41934fb85c3bd29dce3",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "url": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T18:20:59Z",
+      "authors": [
+        "dp-hackernews"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50955223",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 373 # Comments: 73",
+      "published_raw": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "updated_at": "2026-12-18T18:20:59Z",
+      "updated_raw": "Fri, 18 Dec 2026 18:20:59 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:db86333aac2a2ad5e4c3e419eeed685bbb9d3449c360610ff04c03789c2c6512",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "url": "https://project-elyx.github.io/ATor/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T18:06:01Z",
+      "authors": [
+        "rendx"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50955002",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 901 # Comments: 279",
+      "published_raw": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "updated_at": "2026-12-18T18:06:01Z",
+      "updated_raw": "Fri, 18 Dec 2026 18:06:01 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:262d3162e2574d06041bc0c7e887d29645b0756f05a0c91eb51ae652ada27417",
+      "title": "Swarmholler: Search Anna's Archive and other book and paper catalogs offline",
+      "url": "https://github.com/emberian/swarmholler",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T18:04:36Z",
+      "authors": [
+        "rendx"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50954980",
+      "summary": "\"Swarmholler is a local search engine for books and papers. It builds SQLite indexes from Anna’s Archive database dumps and other catalogs. You can search them offline from a browser or terminal. When you pick a file, Swarmholler can look up which torrent contains it, fetch the pieces it needs, and check the result against the catalog hash. For papers with a DOI, it can also look for an open-access PDF via OpenAlex.\" Comments URL: https://news.ycombinator.com/item?id=50954980 Points: 210 # Comments: 15",
+      "published_raw": "Fri, 18 Dec 2026 18:04:36 +0000",
+      "updated_at": "2026-12-18T18:04:36Z",
+      "updated_raw": "Fri, 18 Dec 2026 18:04:36 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:022c9d9804c05a5690ea9691eae454872c86e699881adb49c87b5969043e4600",
+      "title": "Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini agent 預設模型",
+      "url": "https://www.blocktempo.com/google-gemini-helium-default-gemini-agent/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-18T17:46:29Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "AI 代理",
+        "Gemini",
+        "Gemini API",
+        "Gemini Helium",
+        "Gemini Hydrogen",
+        "Google",
+        "Google DeepMind",
+        "人工智慧"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574763",
+      "summary": "Google 推出新模型 Gemini Helium，在預設思考設定下追平上一代 Gemini Hydroge […] 〈 Google 推出新模型 Gemini Helium！預設思考追平 Hydrogen 最高分，並成為新 Gemini agent 預設模型 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Fri, 18 Dec 2026 17:46:29 +0000",
+      "updated_at": "2026-12-18T17:46:29Z",
+      "updated_raw": "Fri, 18 Dec 2026 17:46:29 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:65f07ed0be96b34b0a621399be3de230d1836a7b78219981b597c0ca7a9bd925",
+      "title": "Academic Conferences Are Overloaded. Peer Review Is Broken",
+      "url": "https://rohan.padhye.org/posts/peer-review-is-broken.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T16:48:29Z",
+      "authors": [
+        "jruohonen"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50953837",
+      "summary": "Article URL: https://rohan.padhye.org/posts/peer-review-is-broken.html Comments URL: https://news.ycombinator.com/item?id=50953837 Points: 101 # Comments: 75",
+      "published_raw": "Fri, 18 Dec 2026 16:48:29 +0000",
+      "updated_at": "2026-12-18T16:48:29Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:48:29 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2c6364f56b15c35df952e63aec6f9e47a23a6a92d9a44a9c6941c2780a64ae56",
+      "title": "OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線",
+      "url": "https://www.blocktempo.com/openai-gpt-live-1-2-full-duplex-live-video-chatgpt-voice/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-18T16:42:20Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "ChatGPT",
+        "GPT-Live-1.2",
+        "OpenAI",
+        "OpenAI API",
+        "Openai",
+        "全雙工",
+        "即時影片",
+        "語音模型"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574737",
+      "summary": "OpenAI 推出新一代語音模型 GPT-Live-1.2，把原本能同時聽和說的全雙工架構延伸到即時影片，讓 […] 〈 OpenAI 推出 GPT-Live-1.2！ChatGPT 語音能邊聽邊說邊看，即時影片與螢幕共享上線 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Fri, 18 Dec 2026 16:42:20 +0000",
+      "updated_at": "2026-12-18T16:42:20Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:42:20 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:3d37ca643e8f200b896a83415d15a5c57400c69c7c9249f5a4d2cdb4a912f6c5",
+      "title": "Coinbase 第三方身分驗證商 AU10TIX 出事！部分客戶資料受影響，已改由其他服務驗證",
+      "url": "https://www.blocktempo.com/coinbase-au10tix-identity-verification-security-incident/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-18T16:36:17Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "AU10TIX",
+        "Coinbase",
+        "KYC",
+        "交易所",
+        "客戶資料",
+        "第三方供應商",
+        "資安事件",
+        "資料外洩",
+        "身分驗證"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574732",
+      "summary": "Coinbase 通知一小群客戶，第三方身分驗證商 AU10TIX 發生安全事件，部分 Coinbase 客戶 […] 〈 Coinbase 第三方身分驗證商 AU10TIX 出事！部分客戶資料受影響，已改由其他服務驗證 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Fri, 18 Dec 2026 16:36:17 +0000",
+      "updated_at": "2026-12-18T16:36:17Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:36:17 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:db057029320a140caae631e5db9c60554c510fc61e8f3e8e015eafbbe3c3f8c0",
+      "title": "Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T16:33:12Z",
+      "authors": [
+        "_hmj"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50953587",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 624 # Comments: 496",
+      "published_raw": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "updated_at": "2026-12-18T16:33:12Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:33:12 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:dd44df783443dd14982798d1e85f4ab0e51684099a8055cfa9b4d655e57b2713",
+      "title": "德勤美國業務遭駭！員工薪資個資外洩影響近 38.9 萬人，社會安全碼與銀行帳號都在內",
+      "url": "https://www.blocktempo.com/deloitte-us-payroll-data-breach-389450-people/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-18T16:21:40Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "Deloitte",
+        "四大會計師事務所",
+        "安全",
+        "德勤",
+        "社會安全碼",
+        "美國",
+        "薪資資料",
+        "資安事件",
+        "資料外洩",
+        "駭客"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574725",
+      "summary": "四大會計師事務所德勤美國業務遭駭，389,450 人的薪資個資外洩，包括社會安全碼、出生日期、銀行帳戶與銀行路 […] 〈 德勤美國業務遭駭！員工薪資個資外洩影響近 38.9 萬人，社會安全碼與銀行帳號都在內 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Fri, 18 Dec 2026 16:21:40 +0000",
+      "updated_at": "2026-12-18T16:21:40Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:21:40 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:68927908e127555eb82868fa65e7c950ba0dbdb0b3650f429b8805ba1a5789a0",
+      "title": "做空機構 Culper 再轟輝達：Nvidia 正借錢給客戶買 GPU，我們仍選擇放空",
+      "url": "https://www.blocktempo.com/culper-short-nvidia-lending-amazon-buy-gpus-vendor-financing/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-18T16:17:44Z",
+      "authors": [
+        "Aspen"
+      ],
+      "categories": [
+        "AI",
+        "AI 晶片",
+        "Culper",
+        "GPU",
+        "亞馬遜",
+        "供應商融資",
+        "做空機構",
+        "甲骨文",
+        "輝達"
+      ],
+      "guid": "https://www.blocktempo.com/?p=574717",
+      "summary": "做空機構 Culper 重申仍放空輝達，指控輝達自己出錢借給客戶購買自家 GPU，並點名亞馬遜最高 800 億 […] 〈 做空機構 Culper 再轟輝達：Nvidia 正借錢給客戶買 GPU，我們仍選擇放空 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Fri, 18 Dec 2026 16:17:44 +0000",
+      "updated_at": "2026-12-18T16:17:44Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:17:44 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2d02a570ac95ef2dfa456f80043a9b20ca202c7d2a89b73395b7689089447cf9",
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-18T16:15:01Z",
+      "authors": [
+        "guybedo"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50953345",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 584 # Comments: 363",
+      "published_raw": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "updated_at": "2026-12-18T16:15:01Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:15:01 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:d64eb954f987976b2c96a90d77ff362c33962e4ea767cf550b2032677c1e2b54",
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "url": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-18T16:00:59Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 醫療",
+        "app",
+        "手機應用程式",
+        "生物科技",
+        "皮膚科",
+        "醫療科技",
+        "黑色素瘤"
+      ],
+      "guid": "https://technews.tw/?p=1659366",
+      "summary": "美國西北大學（Northwestern University）醫學團隊近期進行的一項研究指出，市面上 10 款 […]",
+      "published_raw": "Fri, 18 Dec 2026 16:00:59 +0000",
+      "updated_at": "2026-12-18T16:00:59Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:00:59 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f0ceb4b5916e8c33ee1c191d81ac336d423793fe4e2611a60cf0c5414abfab0e",
+      "title": "最年輕「死亡」星系仍藏大量氣體，恆星停產之謎加深",
+      "url": "https://technews.tw/2026/12/19/massive-gas-reserves-persist-around-a-dead-galaxy/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-18T16:00:25Z",
+      "authors": [
+        "台北 天文館"
+      ],
+      "categories": [
+        "ALMA",
+        "天文",
+        "恆星",
+        "自然科學",
+        "詹姆斯·韋伯太空望遠鏡",
+        "靜止星系"
+      ],
+      "guid": "https://technews.tw/?p=1665770",
+      "summary": "天文學家在目前已知最早停止形成恆星的星系周圍，發現了大量可用來形成新恆星的氣體。這個名為 RUBIES-UDS […]",
+      "published_raw": "Fri, 18 Dec 2026 16:00:25 +0000",
+      "updated_at": "2026-12-18T16:00:25Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:00:25 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:782d412b74f9aa62197c9c350c5356174d797b3a7f1b8aaea26c488fa3a168a8",
+      "title": "天王星與海王星磁極恐在數十年內劇烈漂移，電腦模擬揭冰巨星異常磁場之謎",
+      "url": "https://technews.tw/2026/12/19/uranus-neptune-magnetic-poles-drift-decades/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-18T16:00:05Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "冰巨星",
+        "天文",
+        "天王星",
+        "海王星",
+        "環境科學",
+        "磁場",
+        "自然科學"
+      ],
+      "guid": "https://technews.tw/?p=1664907",
+      "summary": "美國德州大學奧斯汀分校（UT Austin）等研究團隊的電腦模擬顯示，天王星與海王星內部的極端條件，可能讓兩顆 […]",
+      "published_raw": "Fri, 18 Dec 2026 16:00:05 +0000",
+      "updated_at": "2026-12-18T16:00:05Z",
+      "updated_raw": "Fri, 18 Dec 2026 16:00:05 +0000",
+      "language": "zh-TW"
+    }
+  ]
+}
