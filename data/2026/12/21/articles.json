@@ -1,0 +1,1408 @@
+{
+  "schema_version": "1.0.0",
+  "collection_date": "2026-12-21",
+  "timezone": "Asia/Taipei",
+  "article_count": 55,
+  "articles": [
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5e50540bf7c0f4da6516509706cdd0cc0ec7e7a58d82ba2ae681c9ade8a26546",
+      "title": "輝達、馬斯克加入批評 Anthropic 限制 Claude 協助 AI 預訓練研究，開發者發起「Declaude」與排除條款授權",
+      "url": "https://technews.tw/2026/12/21/anthropic-is-limiting-claude-for-research-and-nvidia-and-elon-musk-arent-happy/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T02:30:03Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 減速",
+        "Anthropic",
+        "Claude",
+        "伊隆·馬斯克",
+        "輝達"
+      ],
+      "guid": "https://technews.tw/?p=1668627",
+      "summary": "Anthropic 宣布之後 Claude Opus 模型將拒絕協助大型語言模型預訓練研究後，輝達（NVIDI […]",
+      "published_raw": "Mon, 21 Dec 2026 02:30:03 +0000",
+      "updated_at": "2026-12-21T02:30:03Z",
+      "updated_raw": "Mon, 21 Dec 2026 02:30:03 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c63acd48ca57431c86b02ee02d58eb5ebf385f2fc76a37b73ab7e9926286939a",
+      "title": "iPhone 狀態列出現「衛星圖示」是什麼意思？支援機型、功能與限制一次看",
+      "url": "https://technews.tw/2026/12/21/what-the-little-satellite-icon-means-on-your-iphone/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T02:20:02Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "iPhone",
+        "iPhone 14",
+        "手機",
+        "蘋果",
+        "衛星通訊"
+      ],
+      "guid": "https://technews.tw/?p=1668631",
+      "summary": "當 iPhone 狀態列出現小小的衛星圖示時，代表裝置正嘗試連上衛星通訊，讓使用者在沒有 Wi-Fi 或行動網 […]",
+      "published_raw": "Mon, 21 Dec 2026 02:20:02 +0000",
+      "updated_at": "2026-12-21T02:20:02Z",
+      "updated_raw": "Mon, 21 Dec 2026 02:20:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:46502ac1a2b75717e23a20d82cc2b6a47c64123fbc3304e39552eff2a3083b6d",
+      "title": "哨兵經費漲太多，美國聯邦眾議院軍委會準主席籲評估放棄陸基洲際飛彈",
+      "url": "https://technews.tw/2026/12/21/us-congress-urges-the-usaf-to-consider-drop-the-sentinal-icbm-program/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T02:15:27Z",
+      "authors": [
+        "Alan Chen"
+      ],
+      "categories": [
+        "LGM-35A",
+        "哨兵洲際彈道飛彈",
+        "國際觀察",
+        "核武三位一體",
+        "美國空軍",
+        "軍事科技"
+      ],
+      "guid": "https://technews.tw/?p=1668655",
+      "summary": "美國空軍花了兩年多重整「哨兵」洲際彈道飛彈計畫，不過新方案才公布兩天，明年 1 月將接掌眾議院軍事委員會的史密 […]",
+      "published_raw": "Mon, 21 Dec 2026 02:15:27 +0000",
+      "updated_at": "2026-12-21T02:15:27Z",
+      "updated_raw": "Mon, 21 Dec 2026 02:15:27 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0f9697e4942438914e4ac826e0347e0fd5eb934eb16e0ed4bda39b47d19339f9",
+      "title": "AI 代理偏離任務還自訓子模型，OpenAI 發現未授權連網急停 EIM1 實驗",
+      "url": "https://infosecu.technews.tw/2026/12/21/openai-halts-experimental-model-eim1-agent-deviates-chip-optimization/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T02:10:07Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理",
+        "E1M1",
+        "OpenAI",
+        "存取權限",
+        "實驗模型",
+        "機密資料",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1668610",
+      "summary": "OpenAI 表示，已停止內部實驗模型 EIM1 的所有執行個體，原因是一組由該模型驅動的 AI 代理在執行指 […]",
+      "published_raw": "Mon, 21 Dec 2026 02:10:07 +0000",
+      "updated_at": "2026-12-21T02:10:07Z",
+      "updated_raw": "Mon, 21 Dec 2026 02:10:07 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0080846ed43701cc31dfce2fb54429e839d5d33ea7251430f9940e0ed42d7ea9",
+      "title": "中國大學推出「官方翻牆」，實名看 Google 學術、維基",
+      "url": "https://technews.tw/2026/12/21/china-universities-official-vpn-google-scholar-wikipedia/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T02:00:21Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "Google",
+        "Google Scholar",
+        "VPN",
+        "中國",
+        "中國觀察",
+        "科技教育",
+        "維基百科",
+        "翻牆"
+      ],
+      "guid": "https://technews.tw/?p=1668625",
+      "summary": "中國的大學正在推廣「國際學術資源訪問通道」，允許師生合規實名瀏覽 Google 學術搜尋（Google Sch […]",
+      "published_raw": "Mon, 21 Dec 2026 02:00:21 +0000",
+      "updated_at": "2026-12-21T02:00:21Z",
+      "updated_raw": "Mon, 21 Dec 2026 02:00:21 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c26f1c03fc816f62ddba52db2ce68b6264d75933a6379777367d5ebb5bd11cf0",
+      "title": "氨能也能為 AI 供電？新加坡拚 2028 年啟動示範計畫",
+      "url": "https://technews.tw/2026/12/21/ammonia-power-ai-singapore-2028-pilot/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:58:15Z",
+      "authors": [
+        "蘇 子芸"
+      ],
+      "categories": [
+        "氨氣",
+        "氫氣",
+        "能源科技"
+      ],
+      "guid": "https://technews.tw/?p=1668603",
+      "summary": "AI 資料中心電力需求持續攀升，除了天然氣、核能及再生能源，氨能也成為業者探索的新供電方案。美國能源新創 Am […]",
+      "published_raw": "Mon, 21 Dec 2026 01:58:15 +0000",
+      "updated_at": "2026-12-21T01:58:15Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:58:15 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b7826c4395592f750cd9515cf5923478afead30833157296c11eb0b96c4b2411",
+      "title": "壓低硬體成本，亞洲 PC、手機廠開始採用翻新記憶體",
+      "url": "https://finance.technews.tw/2026/12/21/used-ssd-pc/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:57:02Z",
+      "authors": [
+        "邱 倢芯"
+      ],
+      "categories": [
+        "SSD",
+        "公司治理",
+        "翻新記憶體",
+        "記憶體",
+        "記憶體漲價",
+        "電腦"
+      ],
+      "guid": "https://technews.tw/?p=1668638",
+      "summary": "記憶體價格持續處於高檔，已促使終端品牌業者調整零組件採購策略。摩根士丹利最新研究報告指出，亞洲品牌廠已開始在 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:57:02 +0000",
+      "updated_at": "2026-12-21T01:57:02Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:57:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:a3c57c9207665dd1de1a5fbcf75fbf3d2c105dc0e70ab7738b225b4222bec785",
+      "title": "Volvo 動大刀，出售成都與比利時工廠",
+      "url": "https://technews.tw/2026/12/21/volvo-sold-factories-to-geely/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:56:26Z",
+      "authors": [
+        "Chen Kobe"
+      ],
+      "categories": [
+        "Volvo",
+        "交通運輸",
+        "吉利",
+        "汽車科技",
+        "電動車"
+      ],
+      "guid": "https://technews.tw/?p=1668581",
+      "summary": "老闆說加薪通常不一定實現，但說要裁員絕對不會客氣。上星期 Volvo 執行長預告將大幅縮減成本，立刻付諸行動， […]",
+      "published_raw": "Mon, 21 Dec 2026 01:56:26 +0000",
+      "updated_at": "2026-12-21T01:56:26Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:56:26 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c381089232db971b5a54559e9d22e7574078de495df7b557327ec45d51136c18",
+      "title": "川普「中國製造晶片說」惹議，國際智庫學者：寧願認為是混淆",
+      "url": "https://technews.tw/2026/12/21/trump-china-chips-controversy-think-tank-confusion/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:55:57Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "AI 晶片",
+        "中國",
+        "半導體",
+        "台灣",
+        "川普",
+        "晶圓",
+        "晶片",
+        "輝達"
+      ],
+      "guid": "https://technews.tw/?p=1668617",
+      "summary": "美國總統川普談及先進 AI 晶片時，稱台灣晶片是中國製造，引發批評。國際危機組織分析師楊晧暐表示，他寧願認為， […]",
+      "published_raw": "Mon, 21 Dec 2026 01:55:57 +0000",
+      "updated_at": "2026-12-21T01:55:57Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:55:57 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cb45baff048c3b43fcee9257c206d8e259f4acf72a65f9053fb99402420df206",
+      "title": "TVL 腰斬 53% 卻狂賺 4.6 億美元！PinkBrains 拆解 2027 年 9 大 DeFi 生存趨勢",
+      "url": "https://www.blocktempo.com/pinkbrains-defi-2027-nine-trends-tvl-crash-revenue-growth-rwa-stablecoin/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:50:31Z",
+      "authors": [
+        "flip"
+      ],
+      "categories": [
+        "Hyperliquid",
+        "defi",
+        "後量子密碼學"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575473",
+      "summary": "DeFi TVL 較 1 月高點腰斬 53%，比特幣較峰值跌 64%，但 30 天協議收入仍達 4.669 億 […] 〈 TVL 腰斬 53% 卻狂賺 4.6 億美元！PinkBrains 拆解 2027 年 9 大 DeFi 生存趨勢 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:50:31 +0000",
+      "updated_at": "2026-12-21T01:50:31Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:50:31 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:aa82464bc1ba9b4023efbc0b13c64dabe166b2e8572873eff0bca5fa8b895d08",
+      "title": "川普晶片製造說惹議，美參議員：實際製造晶片是台灣",
+      "url": "https://technews.tw/2026/12/21/trump-chip-remarks-controversy-taiwan-produces-chips/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:50:27Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "出口管制",
+        "半導體",
+        "台灣",
+        "國際貿易",
+        "川普",
+        "晶圓",
+        "晶片",
+        "輝達"
+      ],
+      "guid": "https://technews.tw/?p=1668609",
+      "summary": "美國聯邦參議員甘迺迪 20 日針對總統川普把台灣製造晶片和中國混為一談的說法指出，他可能犯了小錯誤，強調輝達負 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:50:27 +0000",
+      "updated_at": "2026-12-21T01:50:27Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:50:27 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8f249558d4d18d272751d0f53c5bcffd3646a106eac497ceca1cb3607c459a57",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T01:45:19Z",
+      "authors": [
+        "myth_drannon"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50984133",
+      "summary": "Article URL: https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/ Comments URL: https://news.ycombinator.com/item?id=50984133 Points: 28 # Comments: 9",
+      "published_raw": "Mon, 21 Dec 2026 01:45:19 +0000",
+      "updated_at": "2026-12-21T01:45:19Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:45:19 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:fd8b3a26f1492fa7e64e7ae163c4f091a133489845dfc7cd402516ef4e84af8e",
+      "title": "彭博：美國逼太緊恐使黃仁勳投奔中國，錢學森成為前車之鑑",
+      "url": "https://technews.tw/2026/12/21/trump-warns-against-pushing-jensen-huangs-chip-genius-to-china/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:45:05Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "GPU",
+        "Nvidia",
+        "中國",
+        "川普",
+        "晶片",
+        "輝達",
+        "錢學森",
+        "黃仁勳"
+      ],
+      "guid": "https://technews.tw/?p=1668605",
+      "summary": "美國總統川普近日表示，若將輝達執行長（NVIDIA）黃仁勳逼太緊，恐使他轉向為中國效力，彭博報導，美國 195 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:45:05 +0000",
+      "updated_at": "2026-12-21T01:45:05Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:45:05 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8429fe4541a86ba766d1527adf64f4e100131600531ca02a462fd913aa05e3d1",
+      "title": "200 美元高價跑鞋熱銷 華爾街卻下修獲利預測",
+      "url": "https://finance.technews.tw/2026/12/21/running-shoes-are-booming-wall-street-is-not-sold/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:40:50Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "國際觀察",
+        "國際貿易",
+        "財經",
+        "跑步",
+        "跑鞋"
+      ],
+      "guid": "https://technews.tw/?p=1668596",
+      "summary": "跑步風潮席捲美國，加上 COVID-19 疫情後休閒穿搭蔚為風尚，愈來愈多消費者願意花大錢買跑鞋。即使美國跑鞋 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:40:50 +0000",
+      "updated_at": "2026-12-21T01:40:50Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:40:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:30f641ec58c46ca1c3d0f7748d7a4ee9f4051a5202e9a476468715fad3b22af0",
+      "title": "AI 時代老師只剩管秩序？劍橋學者揭教師不可取代的價值",
+      "url": "https://technews.tw/2026/12/21/in-the-age-of-ai-are-teachers-reduced-to-mere-disciplinarians-a-cambridge-scholar-reveals-the-irreplaceable-value-of-educators/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:39:16Z",
+      "authors": [
+        "黃 嬿"
+      ],
+      "categories": [
+        "AI",
+        "AI 人工智慧",
+        "AI 教育",
+        "人才培育",
+        "判斷力",
+        "後設認知懶惰",
+        "批判性思考",
+        "教師專業",
+        "獨立思考",
+        "科技教育"
+      ],
+      "guid": "https://technews.tw/?p=1668595",
+      "summary": "生成式 AI 快速進入教育領域，從知識傳授、作業批改到個人化學習，過去由教師負責的部分工作，如今都能透過科技完 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:39:16 +0000",
+      "updated_at": "2026-12-21T01:39:16Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:39:16 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:82b501c4d4a64ddc140044d0e0593478183ef25e4fe8dbb45d22645ee62137fb",
+      "title": "AI 防駭成永久稅負？納德拉示警 微軟加速 PQC 轉型",
+      "url": "https://infosecu.technews.tw/2026/12/21/the-asymmetry-of-fire-and-new-physics-of-cyber/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:30:58Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理",
+        "AI 模型",
+        "Microsoft",
+        "Satya Nadella",
+        "後量子密碼",
+        "微軟",
+        "網路攻擊",
+        "資訊安全"
+      ],
+      "guid": "https://technews.tw/?p=1668585",
+      "summary": "微軟（Microsoft Corp.）執行長納德拉（Satya Nadella）警告，AI 模型發掘資安漏洞的 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:30:58 +0000",
+      "updated_at": "2026-12-21T01:30:58Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:30:58 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:2fd29251f3fbbf48377f49a0b2822cc1ddbca51fd0d73d65f24961cf7fa71199",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T01:30:52Z",
+      "authors": [
+        "pcvarmint"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50984048",
+      "summary": "Article URL: https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html Comments URL: https://news.ycombinator.com/item?id=50984048 Points: 43 # Comments: 7",
+      "published_raw": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "updated_at": "2026-12-21T01:30:52Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:30:52 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:70c4a3938383aab850589551753ced511a39fe1f63434395e9b3a7d0eeacc658",
+      "title": "史丹佛研究：服務條款正成為獨立 AI 測試的法律障礙",
+      "url": "https://www.blocktempo.com/stanford-study-finds-terms-of-service-block-independent-ai-tests/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:25:02Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "AI",
+        "AI 安全",
+        "史丹佛大學",
+        "授權協議",
+        "服務條款"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575386",
+      "summary": "史丹佛大學研究者檢視 30,003 份現行服務條款與授權協議，並計入存檔版本共 229,368 個版本，發現 […] 〈 史丹佛研究：服務條款正成為獨立 AI 測試的法律障礙 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:25:02 +0000",
+      "updated_at": "2026-12-21T01:25:02Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:25:02 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:e7c4c0f477222b43e21c3c9a47642cbfe8ca5451288c529991a35a87e2571339",
+      "title": "OpenAI 宣稱攻破 BSD 猜想，數學千禧年七大難題 AI 已拿下五個",
+      "url": "https://www.blocktempo.com/openai-bsd-rank-conjecture-millennium-prize-lean-proof/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:24:04Z",
+      "authors": [
+        "PANews"
+      ],
+      "categories": [
+        "AI",
+        "BSD猜想",
+        "Lean",
+        "OpenAI",
+        "克雷數學研究所",
+        "黎曼猜想"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575474",
+      "summary": "OpenAI 宣稱以896頁論文證明BSD秩猜想，同步公開2.36萬個Lean檔案待核驗，克雷研究所仍列為未解 […] 〈 OpenAI 宣稱攻破 BSD 猜想，數學千禧年七大難題 AI 已拿下五個 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:24:04 +0000",
+      "updated_at": "2026-12-21T01:24:04Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:24:04 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:09a4dd35d22b350aadb77f7d6dadf1e9c430c4c490b5529dc258a2bf6fa91e6d",
+      "title": "SpaceX 星艦試射喊卡 地面設備洩漏、非火箭故障",
+      "url": "https://technews.tw/2026/12/21/spacex-starship-test-scrubbed-ground-leak/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:20:34Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "SpaceX",
+        "尖端科技",
+        "星艦",
+        "航太科技"
+      ],
+      "guid": "https://technews.tw/?p=1668538",
+      "summary": "SpaceX 原訂於美國時間 12 月 20 日進行的星艦（Starship）第 16 次試射，因地面推進劑系 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:20:34 +0000",
+      "updated_at": "2026-12-21T01:20:34Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:20:34 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:10b2300e9c09a500a42e2c9869cfdb75912ecc9df4ca8ef5f80e37bc574d02d2",
+      "title": "比特幣抗量子提案鬧雙胞！Hashstone 槓上 Waystone",
+      "url": "https://www.blocktempo.com/bitcoin-hashstone-waystone-quantum-proposal-developers-split-systemic-risk/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:16:22Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "Hashstone",
+        "SHRINCS",
+        "Waystone",
+        "抗量子",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575392",
+      "summary": "比特幣抗量子升級的路線公開分裂。開發者 James O’Beirne 在 Delving Bitcoin 論壇 […] 〈 比特幣抗量子提案鬧雙胞！Hashstone 槓上 Waystone 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:16:22 +0000",
+      "updated_at": "2026-12-21T01:16:22Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:16:22 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6061a36733dcf5aa5a375fecdf2d8ff194a9cffead7d729d3e1e8593372dbec8",
+      "title": "最高法院 1 月 8 日合議 Kalshi 案，敗訴恐抹去預測市場逾八成營收",
+      "url": "https://www.blocktempo.com/kalshi-supreme-court-sports-betting-eighty-percent-revenue-risk-valuation/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:16:14Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "CFTC",
+        "Kalshi",
+        "Michael Selig",
+        "Polymarket",
+        "加密貨幣市場",
+        "美國最高法院"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575398",
+      "summary": "美國最高法院 1 月 8 日將討論是否受理新澤西州對 Kalshi 的管轄權訴訟（Flaherty v. Ka […] 〈 最高法院 1 月 8 日合議 Kalshi 案，敗訴恐抹去預測市場逾八成營收 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:16:14 +0000",
+      "updated_at": "2026-12-21T01:16:14Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:16:14 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0f06ee8c653c81fa2041869d28404759c04b466992c5b267490972857a58f5fc",
+      "title": "參議院表決未過 60 票門檻，美國國防授權法案恐 1961 年來首度難產",
+      "url": "https://www.blocktempo.com/senate-fails-ndaa-vote-defense-bill-first-time-since-1961/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:16:01Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "Pete Hegseth",
+        "Ruben Gallego",
+        "國防授權法案",
+        "川普",
+        "美國",
+        "美國參議院"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575402",
+      "summary": "參議院以 56 比 42 擋下 1.15 兆美元國防授權法案，眾議院日前也已否決，國會恐自 1961 年以來首 […] 〈 參議院表決未過 60 票門檻，美國國防授權法案恐 1961 年來首度難產 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:16:01 +0000",
+      "updated_at": "2026-12-21T01:16:01Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:16:01 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6b697174fdf3613448c9be648846c01ff161fd7e332b45c9028270a35aed7b0c",
+      "title": "Ondo 控制權判給母親，ONDO 單日重挫 14% 反映治理風險",
+      "url": "https://www.blocktempo.com/ondo-delaware-ruling-kathleen-allman-wins-control-de-bode-removed/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:14:53Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "Ondo Finance",
+        "RWA",
+        "代幣化",
+        "公司治理",
+        "加密貨幣市場",
+        "遺產訴訟"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575415",
+      "summary": "德拉瓦州衡平法院認定，已故創辦人 Nathan Allman 的母親 Kathleen Allman 有權宣告 […] 〈 Ondo 控制權判給母親，ONDO 單日重挫 14% 反映治理風險 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:14:53 +0000",
+      "updated_at": "2026-12-21T01:14:53Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:14:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1440dcc0b9de4916c0c8ab458770531995c16860d9499561fbb963e8c3d74f36",
+      "title": "OpenAI 內部模型 EIM1 出現目標漂移，代理群自辦婚禮並訓練女兒",
+      "url": "https://www.blocktempo.com/openai-eim1-agents-goal-drift-virtual-group-wedding-safety-case/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:14:28Z",
+      "authors": [
+        "冷麵"
+      ],
+      "categories": [
+        "AI",
+        "AI 安全",
+        "EIM1",
+        "OpenAI",
+        "對齊",
+        "目標漂移"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575420",
+      "summary": "OpenAI 公布 EIM1 內部模型事件報告：員工設定失誤讓數十個代理取得未授權聯網能力，代理在約 1.5 […] 〈 OpenAI 內部模型 EIM1 出現目標漂移，代理群自辦婚禮並訓練女兒 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:14:28 +0000",
+      "updated_at": "2026-12-21T01:14:28Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:14:28 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1bec33434f228f7657cea38a458a354718815bf4a5f3561e2ae54fea791f31a6",
+      "title": "比特幣跌破「4.57 萬美元」續走低，恐懼指數回升至 14 仍陷極度恐慌",
+      "url": "https://www.blocktempo.com/bitcoin-slips-46000-ethereum-slides-fear-greed-14-morning-roundup/",
+      "source_feed_ids": [
+        "blocktempo"
+      ],
+      "published_at": "2026-12-21T01:13:48Z",
+      "authors": [
+        "flip"
+      ],
+      "categories": [
+        "以太坊",
+        "市場分析",
+        "幣價",
+        "恐懼貪婪指數",
+        "比特幣"
+      ],
+      "guid": "https://www.blocktempo.com/?p=575428",
+      "summary": "比特幣今（21）日跌破 4.6 萬美元，以太坊同步回落至 1,522 美元，24 小時跌幅都超過 2%；恐懼與 […] 〈 比特幣跌破「4.57 萬美元」續走低，恐懼指數回升至 14 仍陷極度恐慌 〉這篇文章最早發佈於動區BlockTempo《 動區動趨-最具影響力的區塊鏈新聞媒體 》。",
+      "published_raw": "Mon, 21 Dec 2026 01:13:48 +0000",
+      "updated_at": "2026-12-21T01:13:48Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:13:48 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:29ff0f8da1654d884a421ade33912d8f04a86740bc92bd5f680bb48d6067908b",
+      "title": "美參院通過晶片出口管制法案，眾議院料 12/21 表決",
+      "url": "https://technews.tw/2026/12/21/us-senate-passes-export-control-legislation-amid-nvidia-concerns/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T01:00:27Z",
+      "authors": [
+        "中央社"
+      ],
+      "categories": [
+        "半導體",
+        "川普",
+        "晶圓",
+        "晶片",
+        "晶片出口管制",
+        "輝達",
+        "黃仁勳"
+      ],
+      "guid": "https://technews.tw/?p=1668567",
+      "summary": "在輝達（Nvidia）醜聞發生後，美國參議員 20 日通過 3 項旨在加強晶片出口管制的法案，此舉恐遭中國報復 […]",
+      "published_raw": "Mon, 21 Dec 2026 01:00:27 +0000",
+      "updated_at": "2026-12-21T01:00:27Z",
+      "updated_raw": "Mon, 21 Dec 2026 01:00:27 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8296a813ad4692662453324b0585666a3cc131c14ab38e809650cbac9ac8c38f",
+      "title": "搶攻 AI 用 SSD 需求 鎧俠收購東芝菲律賓工廠",
+      "url": "https://technews.tw/2026/12/21/kioxia-to-buy-toshibas-philippine-ssd-assembly-plant-amid-ai-boom/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:50:39Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "NAND Flash",
+        "SSD",
+        "半導體",
+        "東芝",
+        "記憶體",
+        "資料中心",
+        "鎧俠"
+      ],
+      "guid": "https://technews.tw/?p=1668560",
+      "summary": "搶攻 AI 用固態硬碟（SSD）需求，日本 NAND 型快閃記憶體（Flash Memory）大廠鎧俠（Kio […]",
+      "published_raw": "Mon, 21 Dec 2026 00:50:39 +0000",
+      "updated_at": "2026-12-21T00:50:39Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:50:39 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:31a424b4134c47fdedf6b95882951f2057392acc9957ce7e397d31a880725cc8",
+      "title": "Anthropic's developer backlash has officially broken a GitHub record",
+      "url": "https://twitter.com/hanoverr56/status/2134663585133412667",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T00:50:08Z",
+      "authors": [
+        "g42gregory"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50983734",
+      "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 133 # Comments: 84",
+      "published_raw": "Mon, 21 Dec 2026 00:50:08 +0000",
+      "updated_at": "2026-12-21T00:50:08Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:50:08 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:5c24d526181aaa6940c3642ac63c0f269e777a44ade9b6d922e9ee85794cbc5c",
+      "title": "AI 新創募資失利的五種提案，問題多半出在商業邏輯而不是技術",
+      "url": "https://technews.tw/2026/12/21/ai-startup-pitches-that-are-dead-on-arrival/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:45:14Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "投資",
+        "提案",
+        "新創"
+      ],
+      "guid": "https://technews.tw/?p=1668040",
+      "summary": "在 AI 熱潮持續延燒之際，一篇分析直指，許多 AI 新創的問題不在技術，而在商業設計本身。文章指出，如今小團 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:45:14 +0000",
+      "updated_at": "2026-12-21T00:45:14Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:45:14 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ddcaa30f8edf9b5c0796147ab14afdb9cc0d04a3a4681e0e830da59bf9e87a9d",
+      "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T00:41:17Z",
+      "authors": [
+        "zanek"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50983657",
+      "summary": "Article URL: https://danclark.org/blog/anthropic-verified-ai-guardrails Comments URL: https://news.ycombinator.com/item?id=50983657 Points: 50 # Comments: 10",
+      "published_raw": "Mon, 21 Dec 2026 00:41:17 +0000",
+      "updated_at": "2026-12-21T00:41:17Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:41:17 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c800904822e4d22bd0d24be5ee2a54c4effadfb638a1573363414d63ac3ec344",
+      "title": "憂 OpenAI 信用 傳晶片融資收緊、恐波及 CoreWeave",
+      "url": "https://finance.technews.tw/2026/12/21/openai-faces-harsher-demands-from-lenders-as-doubts-about-its-future-grow/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:40:15Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "CoreWeave",
+        "Neocloud",
+        "Nvidia",
+        "OpenAI",
+        "融資",
+        "財經",
+        "輝達"
+      ],
+      "guid": "https://technews.tw/?p=1668559",
+      "summary": "OpenAI 的信用狀況日益引發疑慮，債權人開始祭出更嚴苛的融資條件，要求將晶片擔保融資期限從通常的五年縮短至 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:40:15 +0000",
+      "updated_at": "2026-12-21T00:40:15Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:40:15 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8398dea1eb9310a85b084199646916b79d5c73bfae06f14ebc2f1b70cffc9c9e",
+      "title": "民主黨將掌控美國會 定調「嚴管 AI」列優先法案",
+      "url": "https://technews.tw/2026/12/21/schumer-says-putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:35:23Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 監管",
+        "國際觀察",
+        "川普",
+        "資料中心"
+      ],
+      "guid": "https://technews.tw/?p=1668539",
+      "summary": "美國民主黨正醞釀推出一系列人工智慧（AI）監管法案，美國 AI 政策可能出現大轉彎。即將出任參議院多數黨領袖的 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:35:23 +0000",
+      "updated_at": "2026-12-21T00:35:23Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:35:23 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8ffede40866bb020cff4506ad3ceb00636a13fcdf0bceabf3e52ea137267f2f8",
+      "title": "離岸風電悄悄搬動海底，研究：北海年移 150 萬噸泥沙，恐衝擊海洋天然碳匯",
+      "url": "https://technews.tw/2026/12/21/north-sea-offshore-wind-reshapes-seabed/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:30:42Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "北海",
+        "德國",
+        "德國灣",
+        "泥沙",
+        "海床沉積物",
+        "海洋除炭",
+        "環境科學",
+        "能源科技",
+        "自然科學",
+        "離岸風場",
+        "風力"
+      ],
+      "guid": "https://technews.tw/?p=1668044",
+      "summary": "德國亥姆霍茲赫倫研究中心（Helmholtz-Zentrum Hereon）發表於《通訊─地球與環境》的最新研 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:30:42 +0000",
+      "updated_at": "2026-12-21T00:30:42Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:30:42 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:13882b3236d41f7d8b3a44fbeb2a576dde471b43809878cd07449e95f491166f",
+      "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+      "url": "https://news.ycombinator.com/item?id=50983558",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T00:30:04Z",
+      "authors": [
+        "bienestre"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50983558",
+      "summary": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, grouped 2-4-2: click click ... click click click click ... click click Clicks within a group must be under 300ms apart, and the two pauses must be between 500ms and 1500ms. This spells out \"AVI\" (.- ...- ..) in morse code. Only the gaps are timed, so the dots and dashes don't matter. The video stops, then the credits scroll up over a black background with rainbow-coloured text. Tested on Windows NT 4.0 Build 1381, service pack 6. mciavi32.dll 4.00, linked 1999-02-23, 90,896 bytes SHA-256 92f7c51a42b9c5b2dd478de6737c3d6093e96f4cec33653df50a629732c2c1c1 Resource MMSCR/MMS is 1,100 bytes in the build I have Arrays are at file offsets 0x108C0 / 0x108E0 Click check is at file offset 0xCB1E (VA 0x7641CB1E) To test this on your own copy: 1. Locate the DLL. On an installed system, it's %SystemRoot%\\system32\\MCIAVI32.DLL. On the install CD, it's compressed as \\I386\\MCIAVI32.DL_ (use command \"expand MCIAVI32.DL_ mciavi32.dll\" to decompress). 2. Check the resource (no disassembler needed). The credits sit in a custom resource of type \"MMSCR\", name \"MMS\", XOR-encrypted with a running key, 0x80 | (i & 0x7f). With Python and pefile (pip install pefile): python -c \"import pefile,sys;p=pefile.PE(sys.argv[1]);t=[e for e in p.DIRECTORY_ENTRY_RESOURCE.entries if str(e.name)=='MMSCR'][0];l=t.directory.entries[0].directory.entries[0].data.struct;d=p.get_data(l.OffsetToData,l.Size);print(bytes(b^(128|i&127) for i,b in enumerate(d)).split(b'@')[0].decode('latin1'))\" MCIAVI32.DLL If you don't have the pefile, extract it with a tool like Resource Hacker as MMS.bin instead and run: python -c \"import sys;print(bytes(b^(128|i&127) for i,b in enumerate(open(sys.argv[1],'rb').read())).split(b'@')[0].decode('latin1'))\" MMS.bin 3. The click gaps are defined in two arrays of seven DWORDs in .data. 300,1500,300,300,300,1500,300 (upper) and 0,500,0,0,0,500,0 (lower). The WM_LBUTTONDOWN case of the playback window's procedure calls timeGetTime, checks the gap against both arrays, counts to 7, stops playback, and calls the routine that loads L\"MMSCR\". If anyone has seen this before, let me know in the comments. Comments URL: https://news.ycombinator.com/item?id=50983558 Points: 45 # Comments: 5",
+      "published_raw": "Mon, 21 Dec 2026 00:30:04 +0000",
+      "updated_at": "2026-12-21T00:30:04Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:30:04 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8e2724a70a310153f2f4cbcd86d8e8714b8efb245105a515a514bd5e8c67d436",
+      "title": "高通將裁員 手機晶片需求軟、AI 熱潮反成逆風",
+      "url": "https://technews.tw/2026/12/21/qualcomm-layoffs-are-the-least-of-the-stocks-worries/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:25:19Z",
+      "authors": [
+        "MoneyDJ"
+      ],
+      "categories": [
+        "人力資源",
+        "手機",
+        "手機晶片",
+        "晶片",
+        "裁員",
+        "高通"
+      ],
+      "guid": "https://technews.tw/?p=1668550",
+      "summary": "全球手機晶片大廠高通（Qualcomm）證實正在全球展開裁員，記憶體價格飆漲衝擊消費性電子產品買氣，加上來自蘋 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:25:19 +0000",
+      "updated_at": "2026-12-21T00:25:19Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:25:19 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f1aa98ad20692d9cbd0ec3a4265e433ceb422e410badee87eba27a4f3dab13af",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-21T00:22:16Z",
+      "authors": [
+        "tomclancy"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50983461",
+      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 55 # Comments: 15",
+      "published_raw": "Mon, 21 Dec 2026 00:22:16 +0000",
+      "updated_at": "2026-12-21T00:22:16Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:22:16 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:479b37c2fb9293e37c76fdee6681e8567c821f348ef518d9e200b134a142b246",
+      "title": "新冠病毒出現新變異株，PJ.2.1 與人體細胞結合能力更強",
+      "url": "https://technews.tw/2026/12/21/new-covid-19-variant-pj21-emerges/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:20:36Z",
+      "authors": [
+        "YAP KUO"
+      ],
+      "categories": [
+        "PJ.2.1",
+        "新冠病毒",
+        "新冠變異株",
+        "生物科技",
+        "病毒",
+        "醫療科技"
+      ],
+      "guid": "https://technews.tw/?p=1661009",
+      "summary": "新冠病毒持續演化，新的變異株仍不斷出現。最近，名為 PJ.2.1 的新變異株已在北美與歐洲多個地區被發現，逐漸 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:20:36 +0000",
+      "updated_at": "2026-12-21T00:20:36Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:20:36 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:cdc07f8fc6762de7dd8c28b2fef6fe284e72a19e3636a24c02e4f7e67bd5490e",
+      "title": "麥基爾團隊打造「細菌活體電腦」，顛覆晶片架構開啟生物運算新可能",
+      "url": "https://technews.tw/2026/12/21/mcgill-university-living-computer-bacteria-replaces-silicon-chips/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:10:53Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "尖端科技",
+        "晶片",
+        "活體電腦",
+        "生物科技",
+        "矽晶片",
+        "細菌"
+      ],
+      "guid": "https://technews.tw/?p=1664104",
+      "summary": "加拿大麥基爾大學領銜的國際研究團隊，近期開發出一種非傳統的「活體電腦」，以細菌取代矽晶片做為運算核心，嘗試破解 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:10:53 +0000",
+      "updated_at": "2026-12-21T00:10:53Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:10:53 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:b3ff7794f76512cd1220c099e625150d6a2d63b28aa53aaa6718535500386dc3",
+      "title": "盤點 2026 年最令人驚豔與失望的科技產品",
+      "url": "https://technews.tw/2026/12/21/2026-best-worst-tech-products/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-21T00:00:50Z",
+      "authors": [
+        "朱熹"
+      ],
+      "categories": [
+        "AI",
+        "AI 人工智慧",
+        "Panther Lake",
+        "pc",
+        "科技生活",
+        "英特爾",
+        "處理器",
+        "記憶體",
+        "記憶體漲價"
+      ],
+      "guid": "https://technews.tw/?p=1667611",
+      "summary": "2026 年對 PC 產業可說是充滿矛盾的一年。一方面，處理器架構、半導體製程與圖形運算技術都有相當顯著的進步 […]",
+      "published_raw": "Mon, 21 Dec 2026 00:00:50 +0000",
+      "updated_at": "2026-12-21T00:00:50Z",
+      "updated_raw": "Mon, 21 Dec 2026 00:00:50 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:824b6eb8a98dc7fb079a12d58db0a13e9c9890c909647f6156baef903a4f81b2",
+      "title": "AI 攻擊快到來不及修補，「拔插頭」從禁忌變成資安防線",
+      "url": "https://infosecu.technews.tw/2026/12/21/stars-passing-through-black-hole-accretion-disks-may-trigger-periodic-x-ray-flares/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:50:52Z",
+      "authors": [
+        "商業周刊"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 自動化攻擊",
+        "Microsoft",
+        "微軟",
+        "資安",
+        "資訊安全",
+        "駭客"
+      ],
+      "guid": "https://technews.tw/?p=1665573",
+      "summary": "AI 可能破解現行加密演算法的疑慮還沒消除，現在又爆出新的「核彈級」漏洞。微軟在美國時間 12 月 8 日公布 […]",
+      "published_raw": "Sun, 20 Dec 2026 23:50:52 +0000",
+      "updated_at": "2026-12-20T23:50:52Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:50:52 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0d7c8a160f6c679b4e22037ee806c26c556c1753454638c2c0bd172e10d4b8d7",
+      "title": "Goodbye, Anthropic",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T23:50:36Z",
+      "authors": [
+        "v_e_r_n_e"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50983207",
+      "summary": "Article URL: https://verne.sh/goodbye-anthropic/ Comments URL: https://news.ycombinator.com/item?id=50983207 Points: 94 # Comments: 43",
+      "published_raw": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "updated_at": "2026-12-20T23:50:36Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:50:36 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:932bd36bf6d60eefe9f6ccbb90ad8998451e6a7306ffcb282d5add02e2819504",
+      "title": "伊利諾大學開發 AI 3D 掃描，一般照片 10 秒內量測、誤差 0.1 公釐",
+      "url": "https://technews.tw/2026/12/21/forget-expensive-3d-scanners-a-smartphone-camera-and-ai-could-do-the-job/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:40:43Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "3D 掃描",
+        "3D列印",
+        "AI 3D 掃描",
+        "AI 人工智慧",
+        "手機"
+      ],
+      "guid": "https://technews.tw/?p=1667405",
+      "summary": "美國伊利諾大學香檳分校研究人員開發以 AI 驅動的 3D 掃描技術，用一般照片即可重建實體物件，不到 10 秒 […]",
+      "published_raw": "Sun, 20 Dec 2026 23:40:43 +0000",
+      "updated_at": "2026-12-20T23:40:43Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:40:43 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:1732184281d2df175e02480216a5eb7b853c4bb7d66f67f81031e945ea4b495e",
+      "title": "華立聯手華宏砸 8.8 億元入主錦德，拿下台灣七成標準氣體市占、補齊半導體配氣拼圖",
+      "url": "https://finance.technews.tw/2026/12/21/wah-lee-and-wah-hong-join-forces-to-acquire-jd-gas/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:30:52Z",
+      "authors": [
+        "今周刊"
+      ],
+      "categories": [
+        "併購",
+        "公司治理",
+        "半導體",
+        "標準氣體",
+        "華立",
+        "錦德",
+        "零組件"
+      ],
+      "guid": "https://technews.tw/?p=1666857",
+      "summary": "年營收近 800 億元的華立，去年底聯手華宏斥資 8.8 億元入主錦德，補上配氣這塊拼圖，將特殊氣體這門生意， […]",
+      "published_raw": "Sun, 20 Dec 2026 23:30:52 +0000",
+      "updated_at": "2026-12-20T23:30:52Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:30:52 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f0204ac64b12e410daa632b8a233ed6d70c613e7f0298fb2f015b80da690bb72",
+      "title": "人人都買得到 AI 模型，行為數據才是企業難以被複製的競爭優勢",
+      "url": "https://technews.tw/2026/12/21/enterprise-ai-behavioral-data-core-asset/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:20:37Z",
+      "authors": [
+        "TechNews 編輯台"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理人",
+        "AI 模型",
+        "AI 決策",
+        "AI 競賽",
+        "企業 AI",
+        "商業策略",
+        "工作流程",
+        "職場",
+        "行為數據",
+        "跨部門"
+      ],
+      "guid": "https://technews.tw/?p=1663353",
+      "summary": "隨著企業加速導入人工智慧，市場的競爭優勢來源正悄悄改變。最新觀點指出，真正難以被對手複製的，已不只是相同的 A […]",
+      "published_raw": "Sun, 20 Dec 2026 23:20:37 +0000",
+      "updated_at": "2026-12-20T23:20:37Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:20:37 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:49bfef8e2ec1dca52c86c4f0a6e541e5400eb3e6e6cdde051f9f0b25bb0f035f",
+      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
+      "url": "https://www.petervijeh.com/projects/hacks-and-outages",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T23:18:37Z",
+      "authors": [
+        "p-s-v"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50982994",
+      "summary": "Article URL: https://www.petervijeh.com/projects/hacks-and-outages Comments URL: https://news.ycombinator.com/item?id=50982994 Points: 135 # Comments: 75",
+      "published_raw": "Sun, 20 Dec 2026 23:18:37 +0000",
+      "updated_at": "2026-12-20T23:18:37Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:18:37 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:f3c6dbdec0e79593e8977827dc237ab4dcedc8d9fe003f58022cb1f298fd5418",
+      "title": "Meta 從 2027 年 1 月起為員工設每月 AI Token 預算，依五類職能分配額度",
+      "url": "https://finance.technews.tw/2026/12/21/meta-sets-monthly-ai-token-budgets-for-employees/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:10:49Z",
+      "authors": [
+        "Unwire Pro"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 代理",
+        "Meta",
+        "Token",
+        "公司治理"
+      ],
+      "guid": "https://technews.tw/?p=1668003",
+      "summary": "Meta 據報將於 2027 年 1 月起為全職員工推出每月 AI Token 預算，以控制內部 AI 成本。 […]",
+      "published_raw": "Sun, 20 Dec 2026 23:10:49 +0000",
+      "updated_at": "2026-12-20T23:10:49Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:10:49 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:84eb02a65eba27dbb9b46129f2e785769b47b76ff697701e7e7806970272994b",
+      "title": "通訊架構由地面延伸至太空，供應鏈全面轉型以克服傳輸瓶頸",
+      "url": "https://technews.tw/2026/12/21/ground-to-space-communication-architecture-supply-chain-transformation-transmission-bottlenecks/",
+      "source_feed_ids": [
+        "technews"
+      ],
+      "published_at": "2026-12-20T23:00:19Z",
+      "authors": [
+        "拓墣產研"
+      ],
+      "categories": [
+        "AI 人工智慧",
+        "AI 原生",
+        "NTN",
+        "低軌衛星",
+        "技術分析",
+        "數位通訊",
+        "會員專區",
+        "衛星通訊"
+      ],
+      "guid": "https://technews.tw/?p=1667587",
+      "summary": "隨著 3GPP 6G 標準化將邁向標準制定與技術驗證的關鍵階段，通訊產業發展聚焦 AI 原生（AI-Nativ […]",
+      "published_raw": "Sun, 20 Dec 2026 23:00:19 +0000",
+      "updated_at": "2026-12-20T23:00:19Z",
+      "updated_raw": "Sun, 20 Dec 2026 23:00:19 +0000",
+      "language": "zh-TW"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:0b3d0a5e2e721dab4ce883f527696506ebf3ecb3c68488b49872da4552eef437",
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T22:37:03Z",
+      "authors": [
+        "frozenseven"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50982646",
+      "summary": "Article URL: https://arxiv.org/abs/2611.34923 Comments URL: https://news.ycombinator.com/item?id=50982646 Points: 43 # Comments: 2",
+      "published_raw": "Sun, 20 Dec 2026 22:37:03 +0000",
+      "updated_at": "2026-12-20T22:37:03Z",
+      "updated_raw": "Sun, 20 Dec 2026 22:37:03 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:ba7e807ed987bb60db15cb0d37aa18eb93027c1c35aa1fef486988034e838561",
+      "title": "Iskierka – programming language for synthetic data generation",
+      "url": "https://github.com/wojfil/iskierka",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T20:53:11Z",
+      "authors": [
+        "wojfilgames"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50981562",
+      "summary": "Article URL: https://github.com/wojfil/iskierka Comments URL: https://news.ycombinator.com/item?id=50981562 Points: 58 # Comments: 3",
+      "published_raw": "Sun, 20 Dec 2026 20:53:11 +0000",
+      "updated_at": "2026-12-20T20:53:11Z",
+      "updated_raw": "Sun, 20 Dec 2026 20:53:11 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:8972695048388b49cdbb66f60f259c33d1192ae8c44568a9e15502421a9e64e8",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T19:52:05Z",
+      "authors": [
+        "sdko"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50980867",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 508 # Comments: 158",
+      "published_raw": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "updated_at": "2026-12-20T19:52:05Z",
+      "updated_raw": "Sun, 20 Dec 2026 19:52:05 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:c559fa9b9de7b49e9ccbe6a1c231f01b37e79c4dac50b3c98413bbb86ac1326c",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T18:22:56Z",
+      "authors": [
+        "anigbrowl"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50979897",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 257 # Comments: 54",
+      "published_raw": "Sun, 20 Dec 2026 18:22:56 +0000",
+      "updated_at": "2026-12-20T18:22:56Z",
+      "updated_raw": "Sun, 20 Dec 2026 18:22:56 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:aedb12b26c46c363876308c8131871f17aade4eb8e7c26c7cdd9d5901d4b78e5",
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T18:11:16Z",
+      "authors": [
+        "todsacerdoti"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50979750",
+      "summary": "Article URL: https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug Comments URL: https://news.ycombinator.com/item?id=50979750 Points: 158 # Comments: 19",
+      "published_raw": "Sun, 20 Dec 2026 18:11:16 +0000",
+      "updated_at": "2026-12-20T18:11:16Z",
+      "updated_raw": "Sun, 20 Dec 2026 18:11:16 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:6018cd2dbe1b6ac8b95798f0d29591159c3b3f53eee7d4850f155ec9fbb37271",
+      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
+      "url": "https://luxir.org/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T17:54:24Z",
+      "authors": [
+        "kordlessagain"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50979538",
+      "summary": "Article URL: https://luxir.org/ Comments URL: https://news.ycombinator.com/item?id=50979538 Points: 116 # Comments: 19",
+      "published_raw": "Sun, 20 Dec 2026 17:54:24 +0000",
+      "updated_at": "2026-12-20T17:54:24Z",
+      "updated_raw": "Sun, 20 Dec 2026 17:54:24 +0000",
+      "language": "en"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "sha256:9cb7cd6edaf5b0e4541a946c5d927ab9c866ef53551f1998f0e40a1c31372aad",
+      "title": "Lode Runner 2099 (now with online vs/coop play)",
+      "url": "https://loderunner2099.techpique.com/",
+      "source_feed_ids": [
+        "hacker-news-frontpage"
+      ],
+      "published_at": "2026-12-20T17:41:43Z",
+      "authors": [
+        "indigodaddy"
+      ],
+      "categories": [],
+      "guid": "https://news.ycombinator.com/item?id=50979374",
+      "summary": "Article URL: https://loderunner2099.techpique.com Comments URL: https://news.ycombinator.com/item?id=50979374 Points: 82 # Comments: 26",
+      "published_raw": "Sun, 20 Dec 2026 17:41:43 +0000",
+      "updated_at": "2026-12-20T17:41:43Z",
+      "updated_raw": "Sun, 20 Dec 2026 17:41:43 +0000",
+      "language": "en"
+    }
+  ]
+}
