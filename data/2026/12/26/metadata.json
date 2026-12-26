@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "run_id": "565b37d2-fbbc-4501-a99d-b8adb7d6e94b",
+  "collection_date": "2026-12-26",
+  "timezone": "Asia/Taipei",
+  "started_at": "2026-12-26T03:16:25Z",
+  "completed_at": "2026-12-26T03:16:29Z",
+  "duration_ms": 3712,
+  "status": "success",
+  "trigger": "local",
+  "feed_counts": {
+    "configured": 16,
+    "enabled": 6,
+    "disabled": 10,
+    "succeeded": 6,
+    "failed": 0
+  },
+  "entry_counts": {
+    "seen": 120,
+    "selected": 42,
+    "exported": 42,
+    "duplicate": 0,
+    "skipped_invalid_date": 78,
+    "skipped_invalid_entry": 0
+  },
+  "artifacts": {
+    "markdown": "data/2026/12/26/README.md",
+    "digest": "data/2026/12/26/articles.json",
+    "metadata": "data/2026/12/26/metadata.json",
+    "feed_health": "data/2026/12/26/feed_health.json"
+  },
+  "github_run_id": null,
+  "commit_sha_before": null,
+  "collector_version": "1.0.0"
+}
